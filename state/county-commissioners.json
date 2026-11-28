@@ -441,26 +441,6 @@
       "first_seen": 1794090807.8891,
       "activity_at": 1794090807.8891
     },
-    "lancaster-county-commissioners:3:3621:agenda": {
-      "id": "lancaster-county-commissioners:3:3621:agenda",
-      "category": "3",
-      "kind": "Agenda",
-      "date": "2026-05-27",
-      "url": "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Agenda/_05272026-3621",
-      "notice": "Amended by county: May 26, 2026 · 11:55 AM ET",
-      "first_seen": 1794090807.8891,
-      "activity_at": 1794090807.8891
-    },
-    "lancaster-county-commissioners:3:3621:minutes": {
-      "id": "lancaster-county-commissioners:3:3621:minutes",
-      "category": "3",
-      "kind": "Minutes",
-      "date": "2026-05-27",
-      "url": "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Minutes/_05272026-3621",
-      "notice": "",
-      "first_seen": 1794090807.8891,
-      "activity_at": 1794090807.8891
-    },
     "lancaster-county-commissioners:4:3740:agenda": {
       "id": "lancaster-county-commissioners:4:3740:agenda",
       "category": "4",

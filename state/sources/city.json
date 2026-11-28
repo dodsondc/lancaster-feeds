@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795809429.23491,
+  "checked_at": 1795892104.06656,
   "events": [
     {
       "source": "Visit Lancaster City",
@@ -15,40 +15,6 @@
       "price": "Not supplied by this calendar; check event details",
       "start": 1795221000,
       "end": 1798059600,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/1111/29930280/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1111",
-      "title": "Mayor's Tree Lighting",
-      "description": "Revel in the magic of the season as the Mayor’s Tree Lighting returns! Delight in the enchantment of the tree lighting, the arrival of Santa, and savor the captivating live entertainment of this festive occasion. Plus, Central Market will be open late! Say hi to Santa as he is escorted by the Lancaster City Bureau of Fire on the back of a firetruck, Join the Mayor in counting down the time-honored tradition of lighting a Christmas tree in Penn Square with a community sing-along, and experience the joy of the season with live performances and a DJ dance party playing all the holiday hits. This year you can enjoy food trucks on-site, check out vendors, warm up with hot cocoa in the Lancaster Marriott lobby, and keep the party going with a parranda to Bert and the Elephant! visitlancastercity.com/events/lancaster-city-for-the-holidays/mayors-tree-lighting/",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1111/1795816800000",
-      "location": "Penn Square, 38 Penn Square, Lancaster, PA 17603, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1795816800,
-      "end": 1795827600,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/805/29930430/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/805",
-      "title": "Annie",
-      "description": "Based on the popular comic strip by Harold Gray, Annie has become a worldwide phenomenon and was the winner of seven Tony Awards, including Best Musical. The beloved book and score by Tony Award winners, Thomas Meehan, Charles Strouse and Martin Charnin, features some of the greatest musical theatre hits ever written, including “Tomorrow.”",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/805/1795825800000",
-      "location": "Fulton Theatre, 12 North Prince Street, Lancaster, PA 17603, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1795825800,
-      "end": 1795836600,
       "all_day": false,
       "status": "CONFIRMED"
     },

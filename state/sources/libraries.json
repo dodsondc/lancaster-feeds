@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795809429.23491,
+  "checked_at": 1795892104.06656,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -25,29 +25,6 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "181456",
-      "series": "https://calendar.lancasterlibraries.org/series/find-your-voice-4-weeks-to-fearless-public-speaking-manheim-township",
-      "title": "Find Your Voice: 4 Weeks to Fearless Public Speaking",
-      "description": "Fear of public speaking holding you back? Change that in just four weeks! Presented by Conestoga Toastmasters, this hands-on workshop gives you the tools, practice, and practical feedback you need to speak with clarity and confidence-- in meetings, presentations, and everyday life. Workshop Schedule: Session 1: Nov 28 Session 2: Dec 5 Session 3: Dec 12 Session 4: Dec 19 Space is strictly limited. Registration is required, and participants must commit to all four sessions. Grab your spot today and take the first step toward effortless communication!",
-      "categories": "Business & Career",
-      "url": "https://calendar.lancasterlibraries.org/event/boost-your-public-speaking-conestoga-toastmasters-181456",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1795878000,
-      "end": 1795885200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Business & Career"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
       "source_id": "176666",
       "series": "https://calendar.lancasterlibraries.org/series/small-talk-a-novella-book-club-manheim-township",
       "title": "Small Talk: A Novella Book Club",
@@ -59,7 +36,7 @@
       "start": 1795894200,
       "end": 1795897800,
       "all_day": false,
-      "status": "CONFIRMED",
+      "status": "CANCELLED",
       "age_groups": [
         "Adults",
         "Seniors"
@@ -349,9 +326,9 @@
     {
       "source": "Lancaster Libraries",
       "source_id": "206598",
-      "series": "https://calendar.lancasterlibraries.org/series/adult-game-night-blood-on-the-clocktower-manheim-township",
-      "title": "Adult Game Night: Blood on the Clocktower",
-      "description": "Are you a fan of Dungeons & Dragons, murder mysteries, or social deduction games like Mafia and Werewolf? Join us in the Morgan Center for an evening of deception, logic, and strategy as we play Blood on the Clocktower! In this highly interactive, community-oriented game, players are divided into secret teams of good villagers and evil demons. You must use your wits, converse in secret huddles, and deduce who to trust- and who is lying to your face- before evil takes over the village. Whether you are a seasoned tabletop gamer or completely new to social deduction games, all skill levels are welcome! Experienced local players will act as the \"Storytellers\" to guide everyone through the rules and run the game. Registration is required as player slots are strictly limited to ensure a smooth game. Please register to secure your spot in the circle! This program is for ages +18",
+      "series": "https://calendar.lancasterlibraries.org/series/blood-on-the-clocktower-holiday-special-silent-night-deadly-night-manheim-township",
+      "title": "Blood on the Clocktower Holiday Special: Silent Night, Deadly Night 🩸❄️",
+      "description": "He sees you when you’re sleeping. He knows when you’re… the Demon. Join us at the library for a special holiday edition of Blood on the Clocktower! Whether Krampus is on the loose or someone is trying to steal Christmas, one thing is certain: you can't trust anyone in the circle. Gather around the town square, trade festive alibis, and work together to unmask the holiday villain before the clock strikes midnight. No experience is necessary—our Storyteller will teach you everything you need to know before the first night falls. Ugly holiday sweaters are strongly encouraged! Registration is required as player slots are strictly limited to ensure a smooth game. Please register to secure your spot in the circle! This program is for ages +18",
       "categories": "Gaming",
       "url": "https://calendar.lancasterlibraries.org/event/adult-game-night-blood-clocktower-206598",
       "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
@@ -2447,6 +2424,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "213938",
+      "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
+      "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
+      "description": "Got a new e-reader or tablet for the holidays? Learn how to borrow thousands of free e-books and audiobooks using your library card! We’ll help you get set up on your device and show you the ropes in a quiet one-on-one setting. No question is too weird! Please bring your charged device, your library card, and any app store passwords!",
+      "categories": "Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/unbox-your-e-reader-e-book-basics-drop-213938",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799247600,
+      "end": 1799254800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "165078",
       "series": "https://calendar.lancasterlibraries.org/series/morning-mahjong-manheim-township",
       "title": "Morning Mahjong",
@@ -2704,6 +2704,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "213939",
+      "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
+      "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
+      "description": "Got a new e-reader or tablet for the holidays? Learn how to borrow thousands of free e-books and audiobooks using your library card! We’ll help you get set up on your device and show you the ropes in a quiet one-on-one setting. No question is too weird! Please bring your charged device, your library card, and any app store passwords!",
+      "categories": "Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/unbox-your-e-reader-e-book-basics-drop-213939",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799852400,
+      "end": 1799859600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213580",
       "series": "https://calendar.lancasterlibraries.org/series/morning-mahjong-manheim-township",
       "title": "Morning Mahjong",
@@ -2883,6 +2906,29 @@
       ],
       "program_types": [
         "Book Club"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213940",
+      "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
+      "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
+      "description": "Got a new e-reader or tablet for the holidays? Learn how to borrow thousands of free e-books and audiobooks using your library card! We’ll help you get set up on your device and show you the ropes in a quiet one-on-one setting. No question is too weird! Please bring your charged device, your library card, and any app store passwords!",
+      "categories": "Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/unbox-your-e-reader-e-book-basics-drop-213940",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800457200,
+      "end": 1800464400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Technology Class"
       ],
       "branch": "Manheim Township"
     },
@@ -3117,6 +3163,29 @@
       ],
       "program_types": [
         "Book Club"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213941",
+      "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
+      "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
+      "description": "Got a new e-reader or tablet for the holidays? Learn how to borrow thousands of free e-books and audiobooks using your library card! We’ll help you get set up on your device and show you the ropes in a quiet one-on-one setting. No question is too weird! Please bring your charged device, your library card, and any app store passwords!",
+      "categories": "Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/unbox-your-e-reader-e-book-basics-drop-213941",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801062000,
+      "end": 1801069200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Technology Class"
       ],
       "branch": "Manheim Township"
     },
