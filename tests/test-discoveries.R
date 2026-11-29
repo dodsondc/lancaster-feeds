@@ -298,3 +298,20 @@ local({
 })
 unlink(tmp,recursive=TRUE)
 cat('Discovery tests passed\n')
+
+source("R/regional-arts.R")
+regional <- regional_arts_sources()
+stopifnot(regional$keystone$region == "west", regional$revival$region == "east")
+day <- as.Date("2026-11-29")
+range <- regional_range("Friday, Dec. 4–Sunday, December 6, 2026", day)
+stopifnot(range$start == publication_time("2026-12-04"),
+  range$end == publication_time("2026-12-07") - 1)
+symphony <- regional$hershey_symphony
+venue <- regional$hershey_theatre
+program <- regional_program(symphony, "Sounds of the Season", "https://example.org/symphony", range)
+duplicate <- regional_program(venue, "Hershey Symphony Presents: Sounds of the Season",
+  "https://example.org/sounds", range)
+unrelated <- regional_program(venue, "Touring Broadway Show", "https://example.org/broadway", range)
+companies <- setNames(list(symphony), symphony$name)
+stopifnot(regional_company_overlap(duplicate, list(program), companies),
+  !regional_company_overlap(unrelated, list(program), companies))
