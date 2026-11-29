@@ -90,6 +90,15 @@ jobs:
           if [ -f lancaster_performing_arts.xml ]; then
             git add lancaster_performing_arts.xml
           fi
+          for region in west east; do
+            feed="lancaster_performing_arts_${region}.xml"
+            if [ -f "$feed" ]; then
+              git add "$feed"
+            fi
+          done
+          if [ -f regional-arts-source-health.csv ]; then
+            git add regional-arts-source-health.csv
+          fi
           if [ -f source-health.csv ]; then
             git add source-health.csv
           fi
