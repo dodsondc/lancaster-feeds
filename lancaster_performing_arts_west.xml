@@ -1,0 +1,1652 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Performing Arts West</title>
+    <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/</link>
+    <description>A season grid for performing companies and individual events at presenting venues.</description>
+    <language>en-us</language>
+    <item>
+      <title>🎭 Performing Arts Season Grid</title>
+      <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html</link>
+      <guid isPermaLink="false">lancaster:performing-arts-west-season-grid</guid>
+      <pubDate>Sun, 29 Nov 2026 22:51:20 +0000</pubDate>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <a href="https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html">Open the grid in your browser</a>
+  </p>
+  <div style="overflow-x:auto; max-width:100%;">
+    <table style="border-collapse:collapse; text-align:left;">
+      <thead>
+        <tr>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Month</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Harrisburg Symphony Orchestra</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Hershey Symphony Orchestra</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Keystone Theatrics</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Lebanon Community Theatre</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Lebanon County Community Concert Association</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Little Theatre of Mechanicsburg</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Open Stage</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Oyster Mill Playhouse</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">Theatre Harrisburg</th>
+          <th scope="col" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">York Symphony Orchestra</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">November 2026</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f42725cedd51105a53d029">Junie B. in Jingle Bells, Batman Smells! · Nov 27–Dec 13</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Nov 29–Dec 23</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://theatreharrisburg.com/shows/the-wizard-of-oz/">The Wizard of Oz · Nov 20–Dec 13</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">December 2026</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd000009Om7xMAC">Unforgettable · Dec 12–13</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://hersheysymphony.org/event/sounds-of-the-season-evening-performance/">Sounds of the Season: Evening Performance · Dec 5</a>
+              </li>
+              <li>
+                <a href="https://hersheysymphony.org/event/sounds-of-the-season-matinee-performance/">Sounds of the Season: Matinee Performance · Dec 5</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2026season/">Miracle on 34th Street: A Live Musical Radio Play · Dec 3–6</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f42725cedd51105a53d029">Junie B. in Jingle Bells, Batman Smells! · Nov 27–Dec 13</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Nov 29–Dec 23</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/whosholiday27">Who's Holiday · Dec 3–22</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/efflive">EFF Live! · Dec 8</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/acc2026">A Christmas Carol · Dec 12–19</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/barpg">BaRPG · Dec 26</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://theatreharrisburg.com/shows/the-wizard-of-oz/">The Wizard of Oz · Nov 20–Dec 13</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">January 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd0000093ZqTMAU">Tchaikovsky and Higdon · Jan 9–10</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f42abfcedd51105a53e821">Little Acts at LTM! · Jan 22–Feb 7</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.oystermillplayhouse.com/agatha-christie-black-coffee">Agatha Christie Black Coffee · Jan 8–24</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://yorksymphony.org/event/john-williams-95th-birthday/">John Williams’ 95th Birthday! · Jan 23</a>
+              </li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">February 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd000009OmEPMA0">ICON: The Voices that Changed Music · Feb 6–7</a>
+              </li>
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd0000093ZvJMAU">Enigma Variations · Feb 13–14</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://hersheysymphony.org/event/american-rhapsody/">American Rhapsody · Feb 20</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">Nunsense · Feb 4–13</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f42abfcedd51105a53e821">Little Acts at LTM! · Jan 22–Feb 7</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/theguywhodidntlikemusicals">The Guy Who Didn't Like Musicals · Feb 13–Mar 6</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.oystermillplayhouse.com/pen-pals">Pen Pals · Feb 12–14</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://theatreharrisburg.com/shows/be-more-chill/">Be More Chill · Feb 5–21</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://yorksymphony.org/event/beethovens-heroes/">Beethoven’s Heroes · Feb 20</a>
+              </li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">March 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd0000093Uh8MAE">Beethoven 2 · Mar 6–7</a>
+              </li>
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd000009OmRJMA0">The Great British American Love Story · Mar 13–14</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://hersheysymphony.org/event/big-band-broadway/">Big Band Broadway · Mar 20</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.lebanoncommunitytheatre.org/cat-on-a-hot-tin-roof-auditions">CAT ON A HOT TIN ROOF · Mar 11–21</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f42df0b4d785106e7717e2">The Shark Is Broken · Mar 19–Apr 4</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/theguywhodidntlikemusicals">The Guy Who Didn't Like Musicals · Feb 13–Mar 6</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/jesuschristsuperstar27">Jesus Christ Superstar · Mar 19–21</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.oystermillplayhouse.com/neil-simon-rumors">Neil Simon Rumors · Mar 5–21</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://yorksymphony.org/event/beethoven-big-dreams/">Beethoven &amp; Big Dreams · Mar 13</a>
+              </li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">April 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd0000093aL7MAI">Songs of the Earth · Apr 10–11</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">The 25th Annual Putnam County Spelling Bee · Apr 1–10</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.lccca.net/copy-of-dreamboats-1">Through the Years · Apr 18</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f42df0b4d785106e7717e2">The Shark Is Broken · Mar 19–Apr 4</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/poirotinvestigates">Poirot Investigates! · Apr 23–May 7</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.oystermillplayhouse.com/crimes-of-the-heart">Crimes of the Heart · Apr 30–May 16</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://theatreharrisburg.com/shows/into-the-breeches/">Into the Breeches! · Apr 16–25</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://yorksymphony.org/event/star-wars-a-new-hope-2pm/">Star Wars: A New Hope in Concert · Apr 3</a>
+              </li>
+              <li>
+                <a href="https://yorksymphony.org/event/star-wars-a-new-hope-730pm/">Star Wars: A New Hope in Concert · Apr 3</a>
+              </li>
+              <li>
+                <a href="https://yorksymphony.org/event/beethovens-triple-concerto/">Beethoven’s Triple Concerto · Apr 24</a>
+              </li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">May 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd0000093aMkMAI">The Organ Symphony · May 1–2</a>
+              </li>
+              <li>
+                <a href="https://harrisburg-symphony-orchestra.my.salesforce-sites.com/ticket/#/events/a0SUd000009OmcbMAC">A Night at the Movies: John Williams &amp; Friends · May 15–16</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://hersheysymphony.org/event/east-meets-west/">East Meets West · May 8</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">Rodgers &amp; Hammerstein’s A Grand Night for Singing · May 15</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.lccca.net/copy-of-dreamboats">The New York Tenors · May 2</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.onthestage.tickets/show/little-theatre-of-mechanicsburg/69f430fbc1ed58790a095882">The Drowsy Chaperone · May 14–30</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/poirotinvestigates">Poirot Investigates! · Apr 23–May 7</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.oystermillplayhouse.com/crimes-of-the-heart">Crimes of the Heart · Apr 30–May 16</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://yorksymphony.org/event/beethovens-ninth/">Beethoven’s Ninth: A Legacy of Joy · May 15</a>
+              </li>
+            </ul>
+          </td>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">June 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/californiadreamin">California Dreamin' · Jun 4–27</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://theatreharrisburg.com/shows/almost-maine/">Almost, Maine · Jun 18–27</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">July 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">August 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">Never Can Say Goodbye: The 70s Beehive Musical · Aug 19–29</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">September 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">The 39 Steps · Sep 30–Oct 10</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">October 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">The 39 Steps · Sep 30–Oct 10</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">November 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+        <tr>
+          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">December 2027</th>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://keystonetheatrics.com/2027season/">The Santa Switch: A Holiday Jukebox Musical · Dec 9–19</a>
+              </li>
+            </ul>
+          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 26, 2027 — 📍 Hershey Theatre · Daughtry</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/daughtry/</link>
+      <guid isPermaLink="false">lancaster:discovery-b2081a9c399083077f041318712af32b</guid>
+      <pubDate>Fri, 27 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Feb 26, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Daughtry 2/26/2027 7:00 PM pin iconHershey Theatre Tickets for Daughtry on 2/26/2027 Info about Daughtry on 2/26/2027</p>
+  <p>Feb 26, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/daughtry/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 24, 2027 — 📍 Hershey Theatre · Joe Bonamassa</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/joe-bonamassa/</link>
+      <guid isPermaLink="false">lancaster:discovery-c4748bed027670809c92b6edb40dc2c2</guid>
+      <pubDate>Wed, 25 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Feb 24, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Joe Bonamassa 2/24/2027 8:00 PM pin iconHershey Theatre Tickets for Joe Bonamassa on 2/24/2027 Info about Joe Bonamassa on 2/24/2027</p>
+  <p>Feb 24, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/joe-bonamassa/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 23, 2027 to Feb 24, 2027 — 📍 Appell Center · THE BOOK OF MORMON – Glatfelter Insurance Broadway Series</title>
+      <link>https://appellcenter.org/show/the-book-of-mormon-2027-1/</link>
+      <guid isPermaLink="false">lancaster:discovery-2b60eecd47643ac27d52663e18cb3caa</guid>
+      <pubDate>Wed, 25 Nov 2026 00:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/BOM_Logo-Blk_NSP_CMYK.jpg" alt="Poster for THE BOOK OF MORMON – Glatfelter Insurance Broadway Series"/>
+  </p>
+  <p>Events: Feb 23, 2027 to Feb 24, 2027</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Feb 23, 2027 · 07:30 PM EST – 07:30 PM EST</p>
+  <p>Feb 24, 2027 · 07:30 PM EST – 07:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/the-book-of-mormon-2027-1/">Details: Appell Center</a>
+  </p>
+  <p>
+    <a href="https://appellcenter.org/show/the-book-of-mormon-2027-2/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 21, 2027 — 📍 Hershey Theatre · Twilight In Concert</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/twilight-in-concert/</link>
+      <guid isPermaLink="false">lancaster:discovery-585b7b195a1a8d98bb1e863d1dd84e39</guid>
+      <pubDate>Sun, 22 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Feb 21, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Twilight In Concert 2/21/2027 7:00 PM pin iconHershey Theatre Tickets for Twilight In Concert on 2/21/2027 Info about Twilight In Concert on 2/21/2027</p>
+  <p>Feb 21, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/twilight-in-concert/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 16, 2027 to Feb 18, 2027 — 📍 Hershey Theatre · Riverdance</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/riverdance/</link>
+      <guid isPermaLink="false">lancaster:discovery-17d19be8e4f6b4a1ced170ba0a788e76</guid>
+      <pubDate>Thu, 19 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Feb 16, 2027 to Feb 18, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Riverdance 2/16/2027 - 2/18/2027 Times Vary pin iconHershey Theatre Tickets for Riverdance on 2/16/2027 Info about Riverdance on 2/16-18/2027</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Feb 16, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/riverdance/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 18, 2027 — 📍 Appell Center · Flagship Music Productions Presents: ALL YOU NEED IS JOHN: A Celebration of the Music, Vision &amp; Legacy of John Lennon</title>
+      <link>https://appellcenter.org/show/all-you-need-is-john/</link>
+      <guid isPermaLink="false">lancaster:discovery-39b306a9e7db5d1fdbbc1da883db4c02</guid>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/JOHN_02_2027__1920x1005_FB_no_dates_banner-e1791815976948.jpg" alt="Poster for Flagship Music Productions Presents: ALL YOU NEED IS JOHN: A Celebration of the Music, Vision &amp; Legacy of John Lennon"/>
+  </p>
+  <p>Events: Feb 18, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Feb 18, 2027 · 07:00 PM EST – 07:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/all-you-need-is-john/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 17, 2027 — 📍 GIANT Center · Dancing with the Stars Live</title>
+      <link>https://www.hersheyentertainment.com/giant-center/events/dancing-with-the-stars-live-2027-02-17/</link>
+      <guid isPermaLink="false">lancaster:discovery-1d99111f6389c1ae69e1ff0f18222de7</guid>
+      <pubDate>Wed, 18 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Feb 17, 2027</p>
+  <p>Location: GIANT Center</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Dancing with the Stars Live 2/17/2027 7:30 PM pin iconGIANT Center Tickets for Dancing with the Stars Live on 2/17/2027 Info about Dancing with the Stars Live on 2/17/2027</p>
+  <p>Feb 17, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/giant-center/events/dancing-with-the-stars-live-2027-02-17/">Details: GIANT Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: GIANT Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 17, 2027 — 📍 Appell Center · WXPN Welcomes PUNCH BROTHERS &amp; JEFF TWEEDY: PB&amp;J 2027 Tour</title>
+      <link>https://appellcenter.org/show/punch-brothers-jeff-tweedy/</link>
+      <guid isPermaLink="false">lancaster:discovery-1d98e0d238da7c7898c342a87ee0d892</guid>
+      <pubDate>Wed, 18 Nov 2026 00:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/PBJ-16-9.png" alt="Poster for WXPN Welcomes PUNCH BROTHERS &amp; JEFF TWEEDY: PB&amp;J 2027 Tour"/>
+  </p>
+  <p>Events: Feb 17, 2027</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Feb 17, 2027 · 07:30 PM EST – 07:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/punch-brothers-jeff-tweedy/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 13, 2027 — 📍 Hershey Theatre · Richard Thomas in MARK TWAIN TONIGHT!</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/richard-thomas-in-mark-twain-tonight/</link>
+      <guid isPermaLink="false">lancaster:discovery-5b7e08646ca273aa183d5a4d852a90f8</guid>
+      <pubDate>Sat, 14 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Feb 13, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Richard Thomas in MARK TWAIN TONIGHT! 2/13/2027 7:00 PM pin iconHershey Theatre Tickets for Richard Thomas in MARK TWAIN TONIGHT! on 2/13/2027 Info about Richard Thomas in MARK TWAIN TONIGHT! on 2/13/2027</p>
+  <p>Feb 13, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/richard-thomas-in-mark-twain-tonight/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 13, 2027 — 📍 Appell Center · YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13</title>
+      <link>https://appellcenter.org/show/york-county-student-music-festival/</link>
+      <guid isPermaLink="false">lancaster:discovery-06c3e819947300885b776d449344861f</guid>
+      <pubDate>Fri, 13 Nov 2026 23:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Student-Music-Festival-202526.jpg" alt="Poster for YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13"/>
+  </p>
+  <p>Events: Feb 13, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Feb 13, 2027 · 06:00 PM EST – 06:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/york-county-student-music-festival/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 11, 2027 — 📍 Hershey Theatre · Gregory Alan Isakov</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/gregory-alan-isakov/</link>
+      <guid isPermaLink="false">lancaster:discovery-56a48433ab4c9fb3720c0001209e585b</guid>
+      <pubDate>Thu, 12 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Feb 11, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Gregory Alan Isakov 2/11/2027 8:00 PM pin iconHershey Theatre Tickets for Gregory Alan Isakov on 2/11/2027 Info about Gregory Alan Isakov on 2/11/2027</p>
+  <p>Feb 11, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/gregory-alan-isakov/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 03, 2027 to Feb 07, 2027 — 📍 Hershey Theatre · The Notebook</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/the-notebook/</link>
+      <guid isPermaLink="false">lancaster:discovery-33ece364f974be5594d94715a4baeb34</guid>
+      <pubDate>Sun, 08 Nov 2026 04:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Feb 03, 2027 to Feb 07, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>The Notebook 2/3/2027 - 2/7/2027 Times Vary pin iconHershey Theatre Tickets for The Notebook on 2/3/2027 Info about The Notebook on 2/3-7/2027</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Feb 03, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/the-notebook/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 06, 2027 — 📍 Appell Center · CAPLIVE: THE TULL PROJECT</title>
+      <link>https://appellcenter.org/show/caplive-the-tull-project/</link>
+      <guid isPermaLink="false">lancaster:discovery-24099ff0c512a64e2fe4a03d6049c504</guid>
+      <pubDate>Sat, 07 Nov 2026 00:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/TTP_LOGO_WH_BLK_A5.jpg" alt="Poster for CAPLIVE: THE TULL PROJECT"/>
+  </p>
+  <p>Events: Feb 06, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Feb 06, 2027 · 07:30 PM EST – 07:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/caplive-the-tull-project/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Feb 02, 2027 to Feb 03, 2027 — 📍 Appell Center · CREATIVE CAREERS!</title>
+      <link>https://appellcenter.org/show/creative-careers-2/</link>
+      <guid isPermaLink="false">lancaster:discovery-d423a43937f2c50270f529d17367967e</guid>
+      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/02-14-24-Creative-Careers-tf-4-scaled-e1771968095633.jpg" alt="Poster for CREATIVE CAREERS!"/>
+  </p>
+  <p>Events: Feb 02, 2027 to Feb 03, 2027</p>
+  <p>Location: Appell Center</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Feb 02, 2027 · 09:00 AM EST – 09:00 AM EST</p>
+  <p>Feb 03, 2027 · 09:00 AM EST – 09:00 AM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/creative-careers-2/">Details: Appell Center</a>
+  </p>
+  <p>
+    <a href="https://appellcenter.org/show/creative-careers/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 30, 2027 — 📍 Hershey Theatre · Get the Led Out</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/get-the-led-out/</link>
+      <guid isPermaLink="false">lancaster:discovery-144beb598fe61a1f04842a26d051cc62</guid>
+      <pubDate>Sat, 31 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 30, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Get the Led Out 1/30/2027 8:00 PM pin iconHershey Theatre Tickets for Get the Led Out on 1/30/2027 Info about Get the Led Out on 1/30/2027</p>
+  <p>Jan 30, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/get-the-led-out/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 30, 2027 — 📍 Appell Center · Pace Live Venues Presents: A TASTE OF IRELAND – The Irish Music &amp; Dance Sensation</title>
+      <link>https://appellcenter.org/show/a-taste-of-ireland/</link>
+      <guid isPermaLink="false">lancaster:discovery-3511dc5d9943b98fcc1fc92f712003db</guid>
+      <pubDate>Sat, 31 Oct 2026 00:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Socials-1920x1080px-without-venue-info.jpg" alt="Poster for Pace Live Venues Presents: A TASTE OF IRELAND – The Irish Music &amp; Dance Sensation"/>
+  </p>
+  <p>Events: Jan 30, 2027</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 30, 2027 · 07:30 PM EST – 07:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/a-taste-of-ireland/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 29, 2027 — 📍 Appell Center · BOTH SIDES NOW: A Joni Mitchell &amp; Leonard Cohen Story Concert</title>
+      <link>https://appellcenter.org/show/both-sides-now/</link>
+      <guid isPermaLink="false">lancaster:discovery-81552d782234efad3ee856594b3dbd45</guid>
+      <pubDate>Fri, 30 Oct 2026 00:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/BothSidesNowPREVIEW.jpg" alt="Poster for BOTH SIDES NOW: A Joni Mitchell &amp; Leonard Cohen Story Concert"/>
+  </p>
+  <p>Events: Jan 29, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 29, 2027 · 07:30 PM EST – 07:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/both-sides-now/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 27, 2027 — 📍 Hershey Theatre · Grace Potter</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/grace-potter/</link>
+      <guid isPermaLink="false">lancaster:discovery-93d87d046f3ff833d1770502e1d66e67</guid>
+      <pubDate>Wed, 28 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 27, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Grace Potter 1/27/2027 7:30 PM pin iconHershey Theatre Tickets for Grace Potter on 1/27/2027 Info about Grace Potter on 1/27/2027</p>
+  <p>Jan 27, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/grace-potter/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 23, 2027 — 📍 Hershey Theatre · Beyond the Footlights: A Wine &amp; Cheese Cabaret</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/beyond-the-footlights-a-wine-and-cheese-cabaret/</link>
+      <guid isPermaLink="false">lancaster:discovery-4470b700a62859e4ee2cd52a1f50492c</guid>
+      <pubDate>Sat, 24 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 23, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Beyond the Footlights: A Wine &amp; Cheese Cabaret 1/23/2027 4:30 PM pin iconHershey Theatre Tickets for Beyond the Footlights: A Wine &amp; Cheese Cabaret on 1/23/2027 Info about Beyond the Footlights: A Wine &amp; Cheese Cabaret on 1/23/2027</p>
+  <p>Jan 23, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/beyond-the-footlights-a-wine-and-cheese-cabaret/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 22, 2027 — 📍 Hershey Theatre · Gary Owen</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/gary-owen/</link>
+      <guid isPermaLink="false">lancaster:discovery-d3f13d9683c7a993b5ce43efc5bfc436</guid>
+      <pubDate>Fri, 23 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 22, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Gary Owen 1/22/2027 8:00 PM pin iconHershey Theatre Tickets for Gary Owen on 1/22/2027 Info about Gary Owen on 1/22/2027</p>
+  <p>Jan 22, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/gary-owen/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 21, 2027 — 📍 Hershey Theatre · Romeo + Juliet in Concert</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/romeo-juliet-in-concert/</link>
+      <guid isPermaLink="false">lancaster:discovery-00fea7529cb0dcab220bc28a7c9c8039</guid>
+      <pubDate>Thu, 22 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 21, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Romeo + Juliet in Concert 1/21/2027 7:30 PM pin iconHershey Theatre Tickets for Romeo + Juliet in Concert on 1/21/2027 Info about Romeo + Juliet in Concert on 1/21/2027</p>
+  <p>Jan 21, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/romeo-juliet-in-concert/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 18, 2027 — 📍 Hershey Theatre · Swan Lake by The United European Ballet Company</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/swan-lake-by-the-united-european-ballet-company/</link>
+      <guid isPermaLink="false">lancaster:discovery-0f32c603654d134999acac5161516857</guid>
+      <pubDate>Mon, 19 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 18, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Swan Lake by The United European Ballet Company 1/18/2027 5:00 PM pin iconHershey Theatre Tickets for Swan Lake by The United European Ballet Company on 1/18/2027 Info about Swan Lake by The United European Ballet Company on 1/18/2027</p>
+  <p>Jan 18, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/swan-lake-by-the-united-european-ballet-company/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 15, 2027 to Jan 17, 2027 — 📍 Appell Center · OTHELLO Presented by OrangeMite Shakespeare Company</title>
+      <link>https://appellcenter.org/show/othello-orangemite-27/</link>
+      <guid isPermaLink="false">lancaster:discovery-47c5c4cc7e6aaea0e308d058e1dea99c</guid>
+      <pubDate>Sat, 17 Oct 2026 20:00:00 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Othello-2000x1000-1.png" alt="Poster for OTHELLO Presented by OrangeMite Shakespeare Company"/>
+  </p>
+  <p>Engagements: Jan 15, 2027 to Jan 17, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Jan 15, 2027 · 07:00 PM EST – 07:00 PM EST</p>
+  <p>Jan 16, 2027 · 07:00 PM EST – 07:00 PM EST</p>
+  <p>Jan 17, 2027 · 03:00 PM EST – 03:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/othello-orangemite-27/">Details: Appell Center</a>
+  </p>
+  <p>
+    <a href="https://appellcenter.org/show/othello-orangemite-27-2/">Details: Appell Center</a>
+  </p>
+  <p>
+    <a href="https://appellcenter.org/show/othello-orangemite-27-3/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 14, 2027 — 📍 Hershey Theatre · Rob Thomas</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/rob-thomas/</link>
+      <guid isPermaLink="false">lancaster:discovery-958ef03fc9aa0c03087e37e155a368af</guid>
+      <pubDate>Thu, 15 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 14, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Rob Thomas 1/14/2027 7:30 PM pin iconHershey Theatre Tickets for Rob Thomas on 1/14/2027 Info about Rob Thomas on 1/14/2027</p>
+  <p>Jan 14, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/rob-thomas/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 09, 2027 — 📍 Hershey Theatre · Colin Mochrie &amp; Brad Sherwood</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/colin-mochrie-and-brad-sherwood/</link>
+      <guid isPermaLink="false">lancaster:discovery-fc378a5d3398cfd6b7cb950c4994d5d2</guid>
+      <pubDate>Sat, 10 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Jan 09, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Colin Mochrie &amp; Brad Sherwood NEW DATE: 1/9/2027 7:00 PM pin iconHershey Theatre Tickets for Colin Mochrie &amp; Brad Sherwood on 1/9/2027 Info about Colin Mochrie &amp; Brad Sherwood on 1/9/2027</p>
+  <p>Jan 09, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/colin-mochrie-and-brad-sherwood/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 09, 2027 — 📍 Appell Center · Unstoppable You Ministries Presents LOOK AGAIN</title>
+      <link>https://appellcenter.org/show/uym-look-again/</link>
+      <guid isPermaLink="false">lancaster:discovery-3841435a2cd772d20e95be6487b75860</guid>
+      <pubDate>Fri, 09 Oct 2026 20:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Look-Again_1920-X-960.jpg" alt="Poster for Unstoppable You Ministries Presents LOOK AGAIN"/>
+  </p>
+  <p>Events: Jan 09, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 09, 2027 · 03:00 PM EST – 03:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/uym-look-again/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 08, 2027 — 📍 Appell Center · JAZZ IN THE CITY: BUENA VISTA SOCIAL CLUB – Concert &amp; Film Screening</title>
+      <link>https://appellcenter.org/show/jazz-in-the-city-buena-vista/</link>
+      <guid isPermaLink="false">lancaster:discovery-aec196cb51b7b525f354a5e16daf86c1</guid>
+      <pubDate>Thu, 08 Oct 2026 22:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/JITCBVSCPREVIEW.jpg" alt="Poster for JAZZ IN THE CITY: BUENA VISTA SOCIAL CLUB – Concert &amp; Film Screening"/>
+  </p>
+  <p>Events: Jan 08, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 08, 2027 · 05:30 PM EST – 05:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/jazz-in-the-city-buena-vista/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 31, 2026 — 📍 West Shore Theatre · Countdown to Noon with The Artificial Wizards</title>
+      <link>https://www.westshoretheatre.org/tickets/#wizards</link>
+      <guid isPermaLink="false">lancaster:discovery-f1049a0d2afd400ed8f1d6e68a51d84c</guid>
+      <pubDate>Thu, 01 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 31, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Countdown to Noon with The Artificial Wizards Thursday, December 31 10:30 a.m. 10:30 a.m. Tickets</p>
+  <p>Dec 31, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#wizards">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 31, 2026 — 📍 West Shore Theatre · New Year’s Eve with The Martini Bros. and Opener Eli Gibb</title>
+      <link>https://www.westshoretheatre.org/tickets/#martini</link>
+      <guid isPermaLink="false">lancaster:discovery-e0e626f9ee0d24d9fbd3484e335bd4b5</guid>
+      <pubDate>Thu, 01 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 31, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>New Year’s Eve with The Martini Bros. and Opener Eli Gibb Thursday, December 31 7:30 p.m. 7:30 p.m. Tickets</p>
+  <p>Dec 31, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#martini">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 28, 2026 — 📍 West Shore Theatre · Steve Rudolph’s Holiday All-Star Big Band</title>
+      <link>https://www.westshoretheatre.org/tickets/#steve</link>
+      <guid isPermaLink="false">lancaster:discovery-d82f05eac6b10b2fdbfb0777ba5c5379</guid>
+      <pubDate>Mon, 28 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 28, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Steve Rudolph’s Holiday All-Star Big Band Monday, December 28 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 28, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#steve">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 22, 2026 — 📍 Hershey Theatre · Cirque Dreams Holidaze</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/cirque-dreams-holidaze/</link>
+      <guid isPermaLink="false">lancaster:discovery-121ddc5176da32f26deac4f7002cb83b</guid>
+      <pubDate>Tue, 22 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 22, 2026</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Cirque Dreams Holidaze 12/22/2026 7:30 PM pin iconHershey Theatre Tickets for Cirque Dreams Holidaze on 12/22/2026 Info about Cirque Dreams Holidaze on 12/22/2026</p>
+  <p>Dec 22, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/cirque-dreams-holidaze/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 19, 2026 to Dec 20, 2026 — 📍 Hershey Theatre · Central Pennsylvania Youth Ballet presents The Nutcracker</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/central-pennsylvania-youth-ballet-presents-the-nutcracker/</link>
+      <guid isPermaLink="false">lancaster:discovery-cb2aac9242efc8ef5900f7073129d492</guid>
+      <pubDate>Sun, 20 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Dec 19, 2026 to Dec 20, 2026</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Central Pennsylvania Youth Ballet presents The Nutcracker 12/19/2026 - 12/20/2026 Times Vary pin iconHershey Theatre Tickets for Central Pennsylvania Youth Ballet presents The Nutcracker on 12/19/2026 Info about Central Pennsylvania Youth Ballet presents The Nutcracker on 12/19-20/2026</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/central-pennsylvania-youth-ballet-presents-the-nutcracker/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 19, 2026 — 📍 Appell Center · ANTONIO’S IMAGINATION HOUR</title>
+      <link>https://appellcenter.org/show/antonios-imagination-hour-4/</link>
+      <guid isPermaLink="false">lancaster:discovery-78d9229b3ac83ede27b8473bdb126f8c</guid>
+      <pubDate>Fri, 18 Sep 2026 15:45:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg" alt="Poster for ANTONIO’S IMAGINATION HOUR"/>
+  </p>
+  <p>Events: Dec 19, 2026</p>
+  <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 19, 2026 · 10:45 AM EST – 10:45 AM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/antonios-imagination-hour-4/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 05, 2026 to Dec 19, 2026 — 📍 Appell Center · TOT ROCK</title>
+      <link>https://appellcenter.org/show/tot-rock-2/</link>
+      <guid isPermaLink="false">lancaster:discovery-9744a4c4d7f448db4081a868d262c448</guid>
+      <pubDate>Fri, 18 Sep 2026 15:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg" alt="Poster for TOT ROCK"/>
+  </p>
+  <p>Events: Dec 05, 2026 to Dec 19, 2026</p>
+  <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 05, 2026 · 10:00 AM EST – 10:00 AM EST</p>
+  <p>Dec 19, 2026 · 10:00 AM EST – 10:00 AM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/tot-rock-2/">Details: Appell Center</a>
+  </p>
+  <p>
+    <a href="https://appellcenter.org/show/tot-rock-3/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 18, 2026 — 📍 GIANT Center · Trans-Siberian Orchestra - The Ghosts of Christmas Eve</title>
+      <link>https://www.hersheyentertainment.com/giant-center/events/trans-siberian-orchestra-the-ghosts-of-christmas-eve-2026-12-18/</link>
+      <guid isPermaLink="false">lancaster:discovery-a9d2c67671cb1f3d045e4fbba0d9d5d7</guid>
+      <pubDate>Fri, 18 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 18, 2026</p>
+  <p>Location: GIANT Center</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Trans-Siberian Orchestra - The Ghosts of Christmas Eve 12/18/2026 Times Vary pin iconGIANT Center Tickets for Trans-Siberian Orchestra - The Ghosts of Christmas Eve on 12/18/2026 Info about Trans-Siberian Orchestra - The Ghosts of Christmas Eve on 12/18/2026</p>
+  <p>Dec 18, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/giant-center/events/trans-siberian-orchestra-the-ghosts-of-christmas-eve-2026-12-18/">Details: GIANT Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: GIANT Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 17, 2026 — 📍 Appell Center · PUBLIC DISCO PORCH: The Longest Night</title>
+      <link>https://appellcenter.org/show/public-disco-porch-longest-night/</link>
+      <guid isPermaLink="false">lancaster:discovery-fe16d0e949f9efe70f37465236f6e683</guid>
+      <pubDate>Thu, 17 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/PDP_ticket_banner-scaled.jpg" alt="Poster for PUBLIC DISCO PORCH: The Longest Night"/>
+  </p>
+  <p>Events: Dec 17, 2026</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 17, 2026 · 07:00 PM EST – 07:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/public-disco-porch-longest-night/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 15, 2026 — 📍 Appell Center · BEETLEJUICE – Glatfelter Insurance Broadway Series</title>
+      <link>https://appellcenter.org/show/beetlejuice/</link>
+      <guid isPermaLink="false">lancaster:discovery-4a17635cc31e05978d9172b4dc2bab99</guid>
+      <pubDate>Tue, 15 Sep 2026 00:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/BTL-KeyArt-6x4_Horizontal_RGB_FINAL_HANDOFF.jpg" alt="Poster for BEETLEJUICE – Glatfelter Insurance Broadway Series"/>
+  </p>
+  <p>Events: Dec 15, 2026</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 15, 2026 · 07:00 PM EST – 07:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/beetlejuice/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 13, 2026 — 📍 Appell Center · THE HIP NUT – Dance It Forward</title>
+      <link>https://appellcenter.org/show/hip-nut-2026/</link>
+      <guid isPermaLink="false">lancaster:discovery-daf98b00db82208d354600a1d8e527ee</guid>
+      <pubDate>Sat, 12 Sep 2026 21:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/1200-x-600-Hip-Nut.jpg" alt="Poster for THE HIP NUT – Dance It Forward"/>
+  </p>
+  <p>Events: Dec 13, 2026</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 13, 2026 · 04:00 PM EST – 04:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/hip-nut-2026/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 12, 2026 — 📍 Appell Center · THE NUTCRACKER BALLET – Dance It Forward</title>
+      <link>https://appellcenter.org/show/nutcracker-ballet-2026/</link>
+      <guid isPermaLink="false">lancaster:discovery-0109fa5c3bdc13aa7d1782e6a60f071a</guid>
+      <pubDate>Fri, 11 Sep 2026 20:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Nutcracker-horizontal-image-1200x600-pxl.jpg" alt="Poster for THE NUTCRACKER BALLET – Dance It Forward"/>
+  </p>
+  <p>Events: Dec 12, 2026</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 12, 2026 · 03:00 PM EST – 03:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/nutcracker-ballet-2026/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 11, 2026 — 📍 West Shore Theatre · Jeff Krick, Jr. Returns for Christmas with Elvis</title>
+      <link>https://www.westshoretheatre.org/tickets/#elvis</link>
+      <guid isPermaLink="false">lancaster:discovery-a5363be551fc0786de5a1107e9f376c1</guid>
+      <pubDate>Fri, 11 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 11, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Jeff Krick, Jr. Returns for Christmas with Elvis Friday, December 11 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 11, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#elvis">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 09, 2026 to Dec 11, 2026 — 📍 Hershey Theatre · Mrs. Doubtfire</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/mrs-doubtfire/</link>
+      <guid isPermaLink="false">lancaster:discovery-453517fa40cf3bdcc5159fd873aaca46</guid>
+      <pubDate>Fri, 11 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Dec 09, 2026 to Dec 11, 2026</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Mrs. Doubtfire 12/9/2026 - 12/11/2026 Times Vary pin iconHershey Theatre Tickets for Mrs. Doubtfire on 12/9/2026 Info about Mrs. Doubtfire on 12/9-11/2026</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Dec 09, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/mrs-doubtfire/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 10, 2026 — 📍 Appell Center · THE OUTLET: MUSIC &amp; POETRY OPEN MIC</title>
+      <link>https://appellcenter.org/show/the-outlet-dec-26/</link>
+      <guid isPermaLink="false">lancaster:discovery-8caf4dc981b9836adf5f37307da77b28</guid>
+      <pubDate>Wed, 09 Sep 2026 23:45:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg" alt="Poster for THE OUTLET: MUSIC &amp; POETRY OPEN MIC"/>
+  </p>
+  <p>Events: Dec 10, 2026</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 10, 2026 · 06:45 PM EST – 06:45 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/the-outlet-dec-26/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 08, 2026 — 📍 West Shore Theatre · Harrisburg Jazz Collective</title>
+      <link>https://www.westshoretheatre.org/tickets/#jazz</link>
+      <guid isPermaLink="false">lancaster:discovery-733d962fd27401cb74e016d80f5446c4</guid>
+      <pubDate>Tue, 08 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 08, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Harrisburg Jazz Collective Tuesday, December 8 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 08, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#jazz">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 06, 2026 — 📍 Hershey Theatre · Straight No Chaser</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/straight-no-chaser/</link>
+      <guid isPermaLink="false">lancaster:discovery-e7aa97639c24065063dca791240f5253</guid>
+      <pubDate>Sun, 06 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 06, 2026</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Straight No Chaser 12/6/2026 Times Vary pin iconHershey Theatre Tickets for Straight No Chaser on 12/6/2026 Info about Straight No Chaser on 12/6/2026</p>
+  <p>Dec 06, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/straight-no-chaser/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 06, 2026 — 📍 West Shore Theatre · Oxymorons Ugly Christmas Sweater Show</title>
+      <link>https://www.westshoretheatre.org/tickets/#oxy</link>
+      <guid isPermaLink="false">lancaster:discovery-290fa798c44c6347dddd1ec9ec0252ee</guid>
+      <pubDate>Sun, 06 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 06, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Oxymorons Ugly Christmas Sweater Show Sunday, December 6 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 06, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#oxy">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 04, 2026 — 📍 Appell Center · JAZZ IN THE CITY – Swingin’ in the Holidays</title>
+      <link>https://appellcenter.org/show/jazz-in-the-city-swingin-holidays/</link>
+      <guid isPermaLink="false">lancaster:discovery-2fa8f2f54c7f1d2b8bc864df08803ed7</guid>
+      <pubDate>Thu, 03 Sep 2026 22:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/JazzInTheCityPREVIEW3-scaled.jpg" alt="Poster for JAZZ IN THE CITY – Swingin’ in the Holidays"/>
+  </p>
+  <p>Events: Dec 04, 2026</p>
+  <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Dec 04, 2026 · 05:30 PM EST – 05:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/jazz-in-the-city-swingin-holidays/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+  </channel>
+</rss>

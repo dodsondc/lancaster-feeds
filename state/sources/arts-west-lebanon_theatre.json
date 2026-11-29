@@ -1,0 +1,24 @@
+{
+  "checked_at": 1795992680.99287,
+  "events": [
+    {
+      "source": "Lebanon Community Theatre",
+      "source_id": "https://www.lebanoncommunitytheatre.org/cat-on-a-hot-tin-roof-auditions cat on a hot tin roof",
+      "series": "https://www.lebanoncommunitytheatre.org/cat-on-a-hot-tin-roof-auditions cat on a hot tin roof",
+      "title": "CAT ON A HOT TIN ROOF",
+      "url": "https://www.lebanoncommunitytheatre.org/cat-on-a-hot-tin-roof-auditions",
+      "description": "PERFORMANCES: MARCH 11TH-21ST, 2027",
+      "categories": "",
+      "start": 1804741200,
+      "end": 1805687999,
+      "location": "Lebanon Community Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company"
+    }
+  ],
+  "scheduled": true
+}

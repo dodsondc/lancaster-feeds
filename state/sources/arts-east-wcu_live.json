@@ -1,0 +1,42 @@
+{
+  "checked_at": 1795992680.99287,
+  "events": [
+    {
+      "source": "WCU Live!",
+      "source_id": "https://www.wcupa.edu/OCA/wcu-Live/default.aspx the sharpe family singers",
+      "series": "https://www.wcupa.edu/OCA/wcu-Live/default.aspx the sharpe family singers",
+      "title": "The Sharpe Family Singers",
+      "url": "https://www.wcupa.edu/OCA/wcu-Live/default.aspx",
+      "description": "Saturday, November 21, 2026",
+      "categories": "",
+      "start": 1795237200,
+      "end": 1795323599,
+      "location": "WCU Live!",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue"
+    },
+    {
+      "source": "WCU Live!",
+      "source_id": "https://www.wcupa.edu/OCA/wcu-Live/default.aspx so good the neil diamond experience",
+      "series": "https://www.wcupa.edu/OCA/wcu-Live/default.aspx so good the neil diamond experience",
+      "title": "So Good: The Neil Diamond Experience",
+      "url": "https://www.wcupa.edu/OCA/wcu-Live/default.aspx",
+      "description": "Saturday, February 13, 2027",
+      "categories": "",
+      "start": 1802494800,
+      "end": 1802581199,
+      "location": "WCU Live!",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue"
+    }
+  ],
+  "scheduled": true
+}

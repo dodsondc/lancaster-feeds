@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795988723.61992,
+  "checked_at": 1795992477.49197,
   "events": [
     {
       "source": "Dutch Apple Dinner Theatre",
@@ -250,6 +250,25 @@
     },
     {
       "source": "Dutch Apple Dinner Theatre",
+      "source_id": "https://dutchapple.com/shows/decades-of-country/",
+      "series": "https://dutchapple.com/shows/decades-of-country/",
+      "title": "Decades of Country",
+      "url": "https://dutchapple.com/shows/decades-of-country/",
+      "description": "",
+      "categories": "",
+      "start": 1830229200,
+      "end": 1830315599,
+      "location": "Dutch Apple Dinner Theatre, 510 Centerville Rd, Lancaster, PA",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "season_url": "https://dutchapple.com/our-shows/concerts-2027/",
+      "poster": "https://dutchapple.com/wp-content/uploads/2026/04/Decades-of-Country-web-square-768x768.jpg"
+    },
+    {
+      "source": "Dutch Apple Dinner Theatre",
       "source_id": "https://dutchapple.com/shows/december-63/",
       "series": "https://dutchapple.com/shows/december-63/",
       "title": "December ’63",
@@ -285,25 +304,6 @@
       "direct": true,
       "season_url": "https://dutchapple.com/our-shows/concerts-2027/",
       "poster": "https://dutchapple.com/wp-content/uploads/2026/04/One-of-These-Nights-web-square-768x768.jpg"
-    },
-    {
-      "source": "Dutch Apple Dinner Theatre",
-      "source_id": "https://dutchapple.com/shows/decades-of-country/",
-      "series": "https://dutchapple.com/shows/decades-of-country/",
-      "title": "Decades of Country",
-      "url": "https://dutchapple.com/shows/decades-of-country/",
-      "description": "",
-      "categories": "",
-      "start": 1830229200,
-      "end": 1830315599,
-      "location": "Dutch Apple Dinner Theatre, 510 Centerville Rd, Lancaster, PA",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "season_url": "https://dutchapple.com/our-shows/concerts-2027/",
-      "poster": "https://dutchapple.com/wp-content/uploads/2026/04/Decades-of-Country-web-square-768x768.jpg"
     },
     {
       "source": "Dutch Apple Dinner Theatre",

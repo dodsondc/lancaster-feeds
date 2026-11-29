@@ -1,0 +1,42 @@
+{
+  "checked_at": 1795992680.99287,
+  "events": [
+    {
+      "source": "Lebanon County Community Concert Association",
+      "source_id": "https://www.lccca.net/copy-of-dreamboats the new york tenors",
+      "series": "https://www.lccca.net/copy-of-dreamboats the new york tenors",
+      "title": "The New York Tenors",
+      "url": "https://www.lccca.net/copy-of-dreamboats",
+      "description": "Sunday, May 2, 2027",
+      "categories": "",
+      "start": 1809230400,
+      "end": 1809316799,
+      "location": "William Starr Auditorium, Lebanon High School",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company"
+    },
+    {
+      "source": "Lebanon County Community Concert Association",
+      "source_id": "https://www.lccca.net/copy-of-dreamboats-1 through the years",
+      "series": "https://www.lccca.net/copy-of-dreamboats-1 through the years",
+      "title": "Through the Years",
+      "url": "https://www.lccca.net/copy-of-dreamboats-1",
+      "description": "Sunday, April 18, 2027",
+      "categories": "",
+      "start": 1808020800,
+      "end": 1808107199,
+      "location": "William Starr Auditorium, Lebanon High School",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company"
+    }
+  ],
+  "scheduled": true
+}

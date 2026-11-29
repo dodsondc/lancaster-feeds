@@ -1,0 +1,24 @@
+{
+  "checked_at": 1795992680.99287,
+  "events": [
+    {
+      "source": "Genesius Theatre",
+      "source_id": "https://genesiusdifference.org/lesmiserables/ les miserables",
+      "series": "https://genesiusdifference.org/lesmiserables/ les miserables",
+      "title": "Les Misérables",
+      "url": "https://genesiusdifference.org/lesmiserables/",
+      "description": "Genesius Theatre presents Les Misérables. Promotional poster featuring June 18–27, 2027 performance dates and French flag-inspired artwork.",
+      "categories": "",
+      "start": 1813291200,
+      "end": 1814155199,
+      "location": "Genesius Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company"
+    }
+  ],
+  "scheduled": true
+}

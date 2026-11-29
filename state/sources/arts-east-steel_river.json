@@ -1,0 +1,24 @@
+{
+  "checked_at": 1795992680.99287,
+  "events": [
+    {
+      "source": "Steel River Playhouse",
+      "source_id": "https://www.steelriver-playhouse.org/ miracle on 34th street",
+      "series": "https://www.steelriver-playhouse.org/ miracle on 34th street",
+      "title": "Miracle on 34th Street",
+      "url": "https://www.steelriver-playhouse.org/",
+      "description": "Miracle on 34th Street: December 4th thru 20th",
+      "categories": "",
+      "start": 1796360400,
+      "end": 1797829199,
+      "location": "Steel River Playhouse",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company"
+    }
+  ],
+  "scheduled": true
+}
