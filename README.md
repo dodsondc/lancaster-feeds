@@ -344,3 +344,18 @@ GitHub’s `state/` directory with an older local copy when uploading this updat
 
 Run all seven scripts under `tests/test-*.R`, including
 `Rscript tests/test-direct-sources.R`, for offline regression checks.
+
+### Regional performing arts
+
+Performing Arts West follows York, Harrisburg, Hershey, Lebanon, and the
+West Shore. Performing Arts East follows Reading, Phoenixville, Pottstown,
+Coatesville, and West Chester. Both feeds use a weekly refresh, a grid of
+upcoming company productions, and a 90-day window for venue events sorted by
+descending end date. When a production is listed by a company and a host
+venue, the company grid takes precedence.
+
+The source list is in `R/regional-arts.R`. Check
+`regional-arts-source-health.csv` for blocked or changed calendars and sources
+with no dated listings. A failed source keeps its last successful schedule.
+Subscribe to `lancaster_performing_arts_west.xml` or
+`lancaster_performing_arts_east.xml` after the GitHub refresh publishes them.
