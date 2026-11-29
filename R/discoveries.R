@@ -417,6 +417,22 @@ discovery_when <- function(e) {
 
 community_feed_base_url <- "https://dodsondc.github.io/lancaster-feeds/"
 
+order_events_by_end_date <- function(events, now) {
+  if (!length(events)) return(events)
+  ends <- vapply(events, `[[`, numeric(1), "end")
+  ids <- vapply(events, `[[`, character(1), "id")
+  indices <- order(ends, ids, decreasing = TRUE)
+
+  # NetNewsWire discards publication dates too far ahead. Shift all event
+  # dates back equally, with extra room when an engagement outlasts the window.
+  day <- 86400
+  offset <- max((discovery_preferences$horizon_days + 2) * day,
+    ceiling((max(ends) - now) / day) * day)
+  ordered <- events[indices]
+  for (i in seq_along(ordered)) ordered[[i]]$feed_sort_time <- ends[indices[i]] - offset
+  ordered
+}
+
 write_discovery_rss <- function(events,path,root,performing=FALSE,
                                 season_table=NULL, now=as.numeric(Sys.time())) {
   old_locale<-Sys.getlocale("LC_TIME")
@@ -434,7 +450,7 @@ write_discovery_rss <- function(events,path,root,performing=FALSE,
   xml_add_child(channel,"link",paste0(community_feed_base_url,page))
   xml_add_child(channel,"description",description)
   xml_add_child(channel,"language","en-us")
-  ordered<-order_feed_records(events,function(e)e$start)
+  ordered <- order_events_by_end_date(events, now)
   if (performing && !is.null(season_table)) {
     grid_url <- paste0(community_feed_base_url, "performing-arts/seasons.html")
     item <- xml_add_child(channel, "item")
@@ -633,7 +649,7 @@ collect_discoveries <- function(root,now=as.numeric(Sys.time()),
   discovery_tmp <- tempfile(tmpdir = root)
   performing_tmp <- tempfile(tmpdir = root)
   on.exit(unlink(c(discovery_tmp, performing_tmp)), add = TRUE)
-  write_discovery_rss(built$events[!performing], discovery_tmp, root)
+  write_discovery_rss(built$events[!performing], discovery_tmp, root, now = now)
   write_discovery_rss(built$events[performing & !covered], performing_tmp, root,
     performing = TRUE, season_table = season_table, now = now)
   if (!file.rename(performing_tmp, performing_path)) stop("Cannot replace Performing Arts RSS")
