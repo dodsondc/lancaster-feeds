@@ -434,13 +434,14 @@ order_events_by_end_date <- function(events, now) {
 }
 
 write_discovery_rss <- function(events,path,root,performing=FALSE,
-                                season_table=NULL, now=as.numeric(Sys.time())) {
+                                season_table=NULL, now=as.numeric(Sys.time()), page=NULL, feed_title=NULL) {
   old_locale<-Sys.getlocale("LC_TIME")
   on.exit(Sys.setlocale("LC_TIME",old_locale),add=TRUE)
   Sys.setlocale("LC_TIME","C")
   rss<-xml_new_root("rss",version="2.0");channel<-xml_add_child(rss,"channel")
   title <- if (performing) "Lancaster Performing Arts" else "Lancaster Discoveries — Events & Engagements"
-  page <- if (performing) "performing-arts/" else "discoveries/"
+  if (!is.null(feed_title)) title <- feed_title
+  if (is.null(page)) page <- if (performing) "performing-arts/" else "discoveries/"
   description <- if (performing) {
     "A season grid for performing companies and individual events at presenting venues."
   } else {
@@ -452,11 +453,11 @@ write_discovery_rss <- function(events,path,root,performing=FALSE,
   xml_add_child(channel,"language","en-us")
   ordered <- order_events_by_end_date(events, now)
   if (performing && !is.null(season_table)) {
-    grid_url <- paste0(community_feed_base_url, "performing-arts/seasons.html")
+    grid_url <- paste0(community_feed_base_url, page, "seasons.html")
     item <- xml_add_child(channel, "item")
     xml_add_child(item, "title", "🎭 Performing Arts Season Grid")
     xml_add_child(item, "link", grid_url)
-    xml_add_child(item, "guid", "lancaster:performing-arts-season-grid", isPermaLink = "false")
+    xml_add_child(item, "guid", paste0("lancaster:", sub("/$", "", page), "-season-grid"), isPermaLink = "false")
     latest <- vapply(ordered, `[[`, numeric(1), "feed_sort_time")
     xml_add_child(item, "pubDate", rss_date(max(now, latest + 1)))
     body <- xml_new_root("div")
@@ -521,7 +522,8 @@ write_discovery_rss <- function(events,path,root,performing=FALSE,
   if(!file.rename(tmp,path))stop("Cannot replace discovery RSS")
 }
 
-write_company_season_grid <- function(records, companies, prefs, today, path) {
+write_company_season_grid <- function(records, companies, prefs, today, path,
+    feed_title = "Lancaster Performing Arts", assets = "") {
   local_day <- function(time) as.Date(as.POSIXct(time, origin = "1970-01-01",
     tz = "America/New_York"), tz = "America/New_York")
   month_label <- function(date) paste(month.abb[as.integer(format(date, "%m"))],
@@ -556,10 +558,10 @@ write_company_season_grid <- function(records, companies, prefs, today, path) {
   xml_add_child(head, "meta", charset = "utf-8")
   xml_add_child(head, "meta", name = "viewport", content = "width=device-width, initial-scale=1")
   xml_add_child(head, "title", "Performing Arts Season Grid")
-  xml_add_child(head, "link", rel = "stylesheet", href = "seasons.css")
-  xml_add_child(head, "link", rel = "icon", type = "image/png", href = "icon.png")
+  xml_add_child(head, "link", rel = "stylesheet", href = paste0(assets, "seasons.css"))
+  xml_add_child(head, "link", rel = "icon", type = "image/png", href = paste0(assets, "icon.png"))
   main <- xml_add_child(xml_add_child(html, "body"), "main")
-  xml_add_child(xml_add_child(main, "p"), "a", "Lancaster Performing Arts", href = "./")
+  xml_add_child(xml_add_child(main, "p"), "a", feed_title, href = "./")
   xml_add_child(main, "h1", "Performing Arts Season Grid")
   xml_add_child(main, "p", "Blank cells have no listed program. Runs spanning months appear in each month.")
   region <- xml_add_child(main, "div", class = "grid-scroll", tabindex = "0",

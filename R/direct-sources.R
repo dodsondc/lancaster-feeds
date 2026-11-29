@@ -91,7 +91,9 @@ parse_direct_squarespace <- function(x,cfg) {
 fetch_direct_tec <- function(cfg,today,through,get_json) {
   result<-list();page<-1L
   repeat {
-    url<-(request(cfg$url)|>req_url_query(per_page=50,page=page,start_date=as.character(today),end_date=as.character(through)))$url
+    req <- request(cfg$url) |> req_url_query(per_page=50,page=page,start_date=as.character(today))
+    if (!is.null(through)) req <- req_url_query(req, end_date=as.character(through))
+    url <- req$url
     x<-get_json(url)
     if(is.null(x$events)||is.null(x$total_pages))stop("Unrecognized calendar API: ",cfg$url)
     es<-parse_discovery_pa(x$events)
