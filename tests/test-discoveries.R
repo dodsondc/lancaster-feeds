@@ -50,6 +50,29 @@ span<-fixture('History Exhibition',start='2026-10-01T10:00:00-04:00',end='2026-1
 b<-build_discoveries(list(span),p,now);stopifnot(b$events[[1]]$kind=='Engagements')
 tmp<-tempfile();dir.create(tmp);write_discovery_rss(b$events,file.path(tmp,'feed.xml'),tmp)
 stopifnot(!length(list.files(file.path(tmp,'docs','calendar'))))
+# The RSS timeline follows the last event date across discovery days.
+later_end <- b$events[[1]]
+later_end$end <- publication_time("2027-03-01")
+nearer <- build_discoveries(list(e), p, now + 86400)$events[[1]]
+write_discovery_rss(list(nearer, later_end), file.path(tmp, "ordered.xml"), tmp, now = now)
+items <- xml_find_all(read_xml(file.path(tmp, "ordered.xml")), "/rss/channel/item")
+stamps <- xml_text(xml_find_first(items, "pubDate"))
+published <- as.numeric(as.POSIXct(stamps, format = "%a, %d %b %Y %H:%M:%S %z", tz = "UTC"))
+stopifnot(identical(xml_text(xml_find_first(items, "guid")), paste0("lancaster:", c(later_end$id, nearer$id))),
+  published[1] > published[2], all(published <= now),
+  published[1] - published[2] == later_end$end - nearer$end)
+# Performing Arts uses the same sort keys, with the Season Grid above events.
+later_end$arts_role <- nearer$arts_role <- "venue"
+later_end$arts_organization <- nearer$arts_organization <- "Example Venue"
+grid <- xml_new_root("table")
+write_discovery_rss(list(nearer, later_end), file.path(tmp, "ordered-arts.xml"), tmp,
+  performing = TRUE, season_table = grid, now = now)
+arts_items <- xml_find_all(read_xml(file.path(tmp, "ordered-arts.xml")), "/rss/channel/item")
+arts_stamps <- xml_text(xml_find_first(arts_items, "pubDate"))
+stopifnot(identical(xml_text(xml_find_first(arts_items, "guid")),
+  c("lancaster:performing-arts-season-grid", paste0("lancaster:", c(later_end$id, nearer$id)))),
+  identical(arts_stamps[-1], stamps),
+  as.numeric(as.POSIXct(arts_stamps[1], format = "%a, %d %b %Y %H:%M:%S %z", tz = "UTC")) > published[1])
 # Timed occurrences get discrete calendar entries, correct Eastern->UTC conversion.
 b<-build_discoveries(repeaters,p,now);write_discovery_rss(b$events,file.path(tmp,'feed.xml'),tmp)
 headline<-xml_text(xml_find_first(read_xml(file.path(tmp,'feed.xml')), '//item/title'))
@@ -133,6 +156,47 @@ reinstated <- build_discoveries(list(venue_only), p, now, arts_sources = sources
 stopifnot(length(reinstated$events) == 1L)
 merged_arts <- build_discoveries(list(lso, lso_tourism), p, now, arts_sources = sources)
 stopifnot(length(merged_arts$events) == 1L, length(merged_arts$events[[1]]$sources) == 2L)
+# The enabled American Music Theatre source is a venue, and its tourism
+# listings identify the same venue even with the US spelling of Theater.
+amt <- direct_source_registry()["american_music_theatre"]
+stopifnot(names(amt) %in% p$direct_sources, identical(amt[[1]]$arts_role, "venue"))
+amt_tourism <- fixture("Winter Wonderland Concert", "Discover Lancaster", "amt-tourism",
+  venue = "American Music Theater, 2425 Lincoln Highway East")
+amt_direct <- fixture("Winter Wonderland", amt[[1]]$name, "amt-direct",
+  venue = "American Music Theatre, 2425 Lincoln Highway East")
+amt_direct$arts_role <- amt[[1]]$arts_role
+amt_direct$direct <- TRUE
+amt_result <- build_discoveries(list(amt_tourism, amt_direct), p, now, arts_sources = amt)
+stopifnot(length(amt_result$events) == 1L,
+  identical(amt_result$events[[1]]$arts_role, "venue"),
+  amt_result$audit$reason[1] == "Covered by Performing Arts")
+# Compound venue names and possessive billing still identify a covered company.
+fulton <- direct_source_registry()["fulton"]
+story <- fixture("Fulton Theatre's Holiday Story Time and Sing-a-long", series = "story",
+  venue = "Castagna Hall in the Fulton Theatre, 12 North Prince Street")
+room_only <- fixture("Chamber Music Concert", series = "room",
+  venue = "Castagna Hall in the Fulton Theater, 12 North Prince Street")
+billing_only <- fixture("Fulton Theater’s Holiday Concert", series = "billing", venue = "Other Hall")
+result <- build_discoveries(list(story, room_only, billing_only), p, now, arts_sources = fulton)
+stopifnot(!length(result$events), all(result$audit$reason == "Covered by Performing Arts"))
+
+# Matching individual program URLs can link differently titled listings,
+# provided the advertised dates overlap.
+official <- fixture("Official Show Name", "Example Company", "official", venue = "Main Hall")
+official$url <- "https://example.org/shows/official-show/"
+official$arts_role <- "company"
+official$direct <- TRUE
+alternate <- fixture("Chamber Music Concert", series = "alternate", venue = "Main Stage")
+alternate$website <- "https://www.example.org/shows/official-show?utm_source=calendar"
+later <- alternate
+later$series <- "later"
+later$url <- "https://example.org/calendar/later"
+later$start <- later$start + 7 * 86400
+later$end <- later$end + 7 * 86400
+result <- build_discoveries(list(alternate, official, later), p, now)
+stopifnot(length(result$events) == 2L,
+  any(vapply(result$events, function(e) length(e$sources) == 2L && identical(e$arts_role, "company"), logical(1))),
+  any(vapply(result$events, function(e) is.null(e$arts_role) && e$start == later$start, logical(1))))
 # Discover Lancaster reads the public calendar search and keeps date ranges.
 index_page <- read_html('<div data-listings=""></div>')
 listing <- html_element(index_page, "[data-listings]")
@@ -194,13 +258,24 @@ local({
   dir.create(root)
   company$source <- "Fulton Theatre"
   venue$title <- "Venue-only Concert"
+  company_at_venue <- venue
+  company_at_venue$title <- "Guest Performance"
+  company_at_venue$series <- "guest"
+  company_at_venue$url <- "https://example.org/guest"
+  venue_calendar_copy <- company_at_venue
+  venue_calendar_copy$source <- "Discover Lancaster"
+  venue_calendar_copy$series <- "guest-tourism"
+  venue_calendar_copy$url <- "https://example.org/guest-tourism"
+  venue_calendar_copy$arts_role <- NULL
+  venue_calendar_copy$direct <- FALSE
+  venue_calendar_copy$organizers <- list("Fulton Theatre")
   direct_source_registry <- function() list(fulton = list(arts_role = "company", name = company$source))
   collect_source_safely <- function(id, name, root, now, collect) {
-    list(events = if (id == "city") list(tourism, other) else list(),
+    list(events = if (id == "city") list(tourism, other) else if (id == "discover_lancaster") list(venue_calendar_copy) else list(),
       health = data.frame(source_id = id, source = name, status = "ok"))
   }
   collect_direct_sources <- function(root, today, through, now, force) {
-    list(fulton = list(events = list(company, venue),
+    list(fulton = list(events = list(company, venue, company_at_venue),
       health = data.frame(source_id = "fulton", source = company$source, status = "ok")))
   }
   collect <- collect_discoveries
@@ -210,7 +285,8 @@ local({
   items <- xml_find_all(arts, "/rss/channel/item")
   stopifnot(length(items) == 2L,
     xml_text(xml_find_first(items[[1]], "guid")) == "lancaster:performing-arts-season-grid",
-    grepl("Venue-only Concert", xml_text(xml_find_first(items[[2]], "title")), fixed = TRUE))
+    grepl("Venue-only Concert", xml_text(xml_find_first(items[[2]], "title")), fixed = TRUE),
+    !any(grepl("Guest Performance", xml_text(xml_find_all(arts, "//item/title")), fixed = TRUE)))
   article <- read_html(xml_text(xml_find_first(items[[1]], "description")))
   table <- html_element(article, "table")
   stopifnot(!inherits(table, "xml_missing"),
