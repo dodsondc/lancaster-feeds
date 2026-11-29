@@ -1,51 +1,6 @@
 {
-  "checked_at": 1795892104.06656,
+  "checked_at": 1795979661.23155,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "199469",
-      "series": "https://calendar.lancasterlibraries.org/series/books-bags-silent-auction-manheim-township",
-      "title": "Books & Bags Silent Auction",
-      "description": "Join us for a silent auction featuring gift-ready pairings of books and bags. Creator of the brand Small Batch Bags has designed a line of unique hand-crafted pieces that we have paired with books from every genre for a one-of-a kind gift-buying experience! Starting November 23, bid at our Books & Bags Gift Silent Auction! This pop-up silent auction opens Monday, November 23 and bidding is available throughout all library hours until noon on Saturday, December 5.",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/books-bags-silent-auction-199469",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1795874400,
-      "end": 1795899600,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "176666",
-      "series": "https://calendar.lancasterlibraries.org/series/small-talk-a-novella-book-club-manheim-township",
-      "title": "Small Talk: A Novella Book Club",
-      "description": "Small books. Big conversations. 2nd Saturdays from 2:30-3:30. Most book clubs are a marathon-- this is a sprint! We exclusively read books under 300 pages: perfect for the busy reader who wants all the discussion without the 500-page commitment. Join us for sharp conversation that's short, sweet, and gets straight to the point! June 13: The Heart in Winter by Kevin Barry July 11: Convenience Store Woman by Sayaka Murata August 8: The Employees by Olga Ravn September 12: The Most by Jessica Anthony October 24: Comfort Me with Apples by Catherynne M. Valente November 28: Thornhedge by T. Kingfisher December 12: Clear by Carys Davies",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/small-talk-novella-book-club-176666",
-      "location": "Manheim Township Library, MTP Study Room #119, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1795894200,
-      "end": 1795897800,
-      "all_day": false,
-      "status": "CANCELLED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "187745",

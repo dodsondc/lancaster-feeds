@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-be8e9af8e47a352bea2a7b6d92720e36-20270227T200000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261129T191421Z
+LAST-MODIFIED:20261129T191421Z
+SEQUENCE:0
+DTSTART:20270227T200000Z
+SUMMARY:Milo the Magnificent
+DESCRIPTION:Saturday\, February 27\, 2027 • 3 PM • Steinman Hall A Jim 
+ Henson Foundation–grant-awarded production by Alex & Olmsted\, Milo the 
+ Magnificent is a delightful and highly physical puppet play about an aspir
+ ing magician. This wordless comedy draws inspiration from turn-of-the-cent
+ ury vaudeville\, showcasing stunningly innovative puppetry as Milo attempt
+ s a series of magic tricks—which don’t always go as planned. 2 PM • 
+ Lobby • Free kids’ activities and crafts! Tickets: Adults $15 • Stud
+ ents: $10\n\nPrice: $10 to $15\n\nSchedule listed: Feb 27\, 2027 · 03:00 
+ PM EST — end time not published\n\nSchedule supplied by Ware / Millersvi
+ lle\n\nTimes converted from America/New_York to UTC for calendar compatibi
+ lity.\n\nNo ending time is published\; your calendar may apply its own def
+ ault duration.\n\nRegistration: https://artsmu.com/event/milo-the-magnific
+ ent/the-ware-center/\n\nAdding this calendar item does not register you. C
+ heck the original listing for changes\; imported events do not automatical
+ ly stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/milo-the-magnificent/the-ware-center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

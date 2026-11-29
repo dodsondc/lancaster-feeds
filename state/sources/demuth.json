@@ -1,24 +1,6 @@
 {
-  "checked_at": 1795892104.06656,
+  "checked_at": 1795979661.23155,
   "events": [
-    {
-      "source": "Demuth Museum",
-      "source_id": "6a03420aedb1ba6aa75ec312",
-      "series": "https://www.demuth.org/events/demuth-guided-tours-2026-summer",
-      "title": "Demuth on King Guided Tours",
-      "url": "https://www.demuth.org/events/demuth-guided-tours-2026-summer",
-      "description": "Visit the Demuth Museum of Art on King second and fourth Saturdays at 1 pm for a guided tour! Our Demuth docents will guide you through the home and studio of Charles Demuth and talk about his life and work as they relate to each room of the house. Tours are by donation - recommended donation is $10. Summer/Fall 2026 Tour Dates: June 13 July 11 & 25 August 8 & 22 September 12 & 26 October 10 & 24 November 14 & 28",
-      "categories": "",
-      "start": 1781370000,
-      "end": 1795896000,
-      "location": "Demuth on King | 120 East King Street, 120 East King Street, Lancaster, PA, 17602",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1764687804860-3DOUSVMPA5U8OSVLTURL/Demuth%2BMuseum%2BLegacy%2BGallery.jpg"
-    },
     {
       "source": "Demuth Museum",
       "source_id": "6ae34e3dbafb3c6f7ada0417",
@@ -198,6 +180,24 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1786042949295-CX9FX9TKU8BVO9WU9TYM/unsplash-image-Ak5c5VTch5E.jpg"
+    },
+    {
+      "source": "Demuth Museum",
+      "source_id": "6a03420aedb1ba6aa75ec312",
+      "series": "https://www.demuth.org/events/demuth-guided-tours-2026-summer",
+      "title": "Demuth on King Guided Tours",
+      "url": "https://www.demuth.org/events/demuth-guided-tours-2026-summer",
+      "description": "Visit the Demuth Museum of Art on King second and fourth Saturdays at 1 pm for a guided tour! Our Demuth docents will guide you through the home and studio of Charles Demuth and talk about his life and work as they relate to each room of the house. Tours are by donation - recommended donation is $10. Summer/Fall 2026 Tour Dates: June 13 July 11 & 25 August 8 & 22 September 12 & 26 October 10 & 24 November 14 & 28",
+      "categories": "",
+      "start": 1781370000,
+      "end": 1795896000,
+      "location": "Demuth on King | 120 East King Street, 120 East King Street, Lancaster, PA, 17602",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1764687804860-3DOUSVMPA5U8OSVLTURL/Demuth%2BMuseum%2BLegacy%2BGallery.jpg"
     },
     {
       "source": "Demuth Museum",
