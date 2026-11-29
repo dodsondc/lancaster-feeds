@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795400264.33731,
+  "checked_at": 1795988723.61992,
   "events": [
     {
       "source": "Ware / Millersville",
@@ -198,24 +198,6 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://artsmu.com/wp-content/uploads/2026/08/2026.12.04-McCaskey.jpg"
-    },
-    {
-      "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/overshare-i-did-this-for-me-by-shauna-l-yorty/the-ware-center/",
-      "series": "https://artsmu.com/event/overshare-i-did-this-for-me-by-shauna-l-yorty/the-ware-center/",
-      "title": "Overshare: I Did This for Me by Shauna L Yorty",
-      "url": "https://artsmu.com/event/overshare-i-did-this-for-me-by-shauna-l-yorty/the-ware-center/",
-      "description": "November 6–24 • Regitz Gallery Opening Reception: Friday, November 6, 2026 • 5–8 p.m. Artist Talk: 6 p.m. Overshare: I Did This for Me is a raw, intimate body of work by Lancaster-based artist Shauna L Yorty, created over three years of survival, transformation, and self-discovery. Through cardboard collages and mixed media artwork, including dimensional pieces, Yorty explores the messy, hopeful, and deeply personal process of making art as a means of moving through difficult experiences. Yorty describes the exhibition as a culmination of three years of “survival, process, and expression in service of love.” The works are made from humble, everyday materials and embrace an intentionally raw, handmade aesthetic. Bright colors, bold forms, layered textures, and dimensional elements transform discarded materials into expressive works of contemporary art. Rather than creating art for perfection or approval, Yorty makes art as a way to process, connect, and keep moving forward. Overshare: I Did This for Me invites viewers to consider their own stories, vulnerabilities, and creative processes, while finding connection with others through artistic expression. About the Artist Shauna L Yorty is a Lancaster-based artist whose bright, bold artwork tells powerful stories of hope and healing. Working from a systems-thinking perspective, Yorty draws connections between a lifetime of experiences, passions, and joys to create opportunities for people to connect with themselves, one another, and their own stories through the process of making art together. Yorty’s artistic practice centers on participation, storytelling, and connection. Their work encourages people to own, tell, and participate in their own stories, reflecting a belief in art as a tool for personal expression, healing, and community.",
-      "categories": "Gallery Exhibit",
-      "start": 1793941200,
-      "end": 1795582799,
-      "location": "The Ware Center",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/2026.11.06-Shauna-Yorty.jpg"
     },
     {
       "source": "Ware / Millersville",
@@ -503,11 +485,11 @@
     },
     {
       "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/glorious-sounds-of-the-season-13/winter-visual-performing-arts-center/",
-      "series": "https://artsmu.com/event/glorious-sounds-of-the-season-13/winter-visual-performing-arts-center/",
-      "title": "Glorious Sounds of the Season",
-      "url": "https://artsmu.com/event/glorious-sounds-of-the-season-13/winter-visual-performing-arts-center/",
-      "description": "This is the 21st annual performance of Glorious Sounds of the Season, a festive fundraiser presented by over 250 students and faculty from MU’s Tell School of Music. Proceeds support student scholarships and program development. Traditional holiday favorites are presented alongside a diverse and varied selection of world music. To create musical momentum and excitement, the concert is presented in a unique kaleidoscopic format. Performers are placed throughout the hall — with no applause between selections — creating seamless transitions and continuous music-making. This Millersville tradition is the perfect way to get into the holiday spirit! Be sure to purchase your tickets early, as performances often sell out. Ticket PricesAdvanced: $30.00 Day Of: $34.00 MU Student w/ID: $5.00* *MU Students will receive up to one (1) discounted ticket with a valid MU ID. MU discounts are NOT available online and must be made in-person or by calling any box office location. MU discount tickets are subject to availability on the day of the event.Advanced ticket reservations are strongly encouraged.",
+      "source_id": "https://artsmu.com/event/sold-out-glorious-sounds-of-the-season-2/winter-visual-performing-arts-center/",
+      "series": "https://artsmu.com/event/sold-out-glorious-sounds-of-the-season-2/winter-visual-performing-arts-center/",
+      "title": "SOLD OUT – Glorious Sounds of the Season",
+      "url": "https://artsmu.com/event/sold-out-glorious-sounds-of-the-season-2/winter-visual-performing-arts-center/",
+      "description": "This performance is sold out. This is the 21st annual performance of Glorious Sounds of the Season, a festive fundraiser presented by over 250 students and faculty from MU’s Tell School of Music. Proceeds support student scholarships and program development. Traditional holiday favorites are presented alongside a diverse and varied selection of world music. To create musical momentum and excitement, the concert is presented in a unique kaleidoscopic format. Performers are placed throughout the hall — with no applause between selections — creating seamless transitions and continuous music-making. This Millersville tradition is the perfect way to get into the holiday spirit! Be sure to purchase your tickets early, as performances often sell out. Ticket PricesAdvanced: $30.00 Day Of: $34.00 MU Student w/ID: $5.00* *MU Students will receive up to one (1) discounted ticket with a valid MU ID. MU discounts are NOT available online and must be made in-person or by calling any box office location. MU discount tickets are subject to availability on the day of the event.Advanced ticket reservations are strongly encouraged.",
       "categories": "",
       "start": 1796504400,
       "end": 1796504400,
@@ -517,8 +499,7 @@
       "end_known": false,
       "status": "CONFIRMED",
       "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/07/etix-Glorious_593211752669932.jpg",
-      "ticket_url": "https://www.etix.com/ticket/p/77607860/glorious-sounds-of-the-season-millersville-winter-visual-performing-arts-center?partner_id=100"
+      "poster": "https://artsmu.com/wp-content/uploads/2026/07/etix-Glorious_593211752669932.jpg"
     },
     {
       "source": "Ware / Millersville",
@@ -617,24 +598,6 @@
     },
     {
       "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/concert-band-wind-ensemble-11/winter-visual-performing-arts-center/",
-      "series": "https://artsmu.com/event/concert-band-wind-ensemble-11/winter-visual-performing-arts-center/",
-      "title": "Concert Band & Wind Ensemble",
-      "url": "https://artsmu.com/event/concert-band-wind-ensemble-11/winter-visual-performing-arts-center/",
-      "description": "MU Students can receive up to one (1) free ticket with a valid MU ID. MU discounts are NOT available online and must be made in-person or by calling any box office location. Advanced ticket reservations are strongly encouraged. MU discount tickets are subject to availability on the day of the event.",
-      "categories": "",
-      "start": 1795375800,
-      "end": 1795375800,
-      "location": "Winter Visual & Performing Arts Center",
-      "price": "Not supplied by this source; check event details",
-      "all_day": false,
-      "end_known": false,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/01/etix-Concert_592871752661752.jpg"
-    },
-    {
-      "source": "Ware / Millersville",
       "source_id": "https://artsmu.com/event/taikoproject/the-ware-center/",
       "series": "https://artsmu.com/event/taikoproject/the-ware-center/",
       "title": "TAIKOPROJECT",
@@ -725,7 +688,7 @@
       "end_known": false,
       "status": "CONFIRMED",
       "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/milo-the-magnificent.jpg",
+      "poster": "https://artsmu.com/wp-content/uploads/2026/11/milo-the-magnificent.jpg",
       "ticket_url": "https://www.etix.com/ticket/p/57686638/milo-the-magnificent-lancaster-ware-center-for-the-arts?partner_id=100"
     },
     {
