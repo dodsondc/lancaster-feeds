@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-0bef35e4a19aafc772be0f743b63375f-20270228T193000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261201T000402Z
+LAST-MODIFIED:20261201T000402Z
+SEQUENCE:0
+DTSTART:20270228T193000Z
+SUMMARY:Spring Choral Concert
+DESCRIPTION:MU Students can receive up to one (1) free ticket with a valid 
+ MU ID. MU discounts are NOT available online and must be made in-person or
+  by calling any box office location. Advanced ticket reservations are stro
+ ngly encouraged. MU discount tickets are subject to availability on the da
+ y of the event.\n\nPrice: 10.00\n\nSchedule listed: Feb 28\, 2027 · 02:30
+  PM EST — end time not published\n\nSchedule supplied by Ware / Millersv
+ ille\n\nTimes converted from America/New_York to UTC for calendar compatib
+ ility.\n\nNo ending time is published\; your calendar may apply its own de
+ fault duration.\n\nRegistration: https://artsmu.com/event/spring-choral-co
+ ncert-2/winter-visual-performing-arts-center/\n\nAdding this calendar item
+  does not register you. Check the original listing for changes\; imported 
+ events do not automatically stay in sync.
+LOCATION:Winter Visual & Performing Arts Center
+URL:https://artsmu.com/event/spring-choral-concert-2/winter-visual-performi
+ ng-arts-center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

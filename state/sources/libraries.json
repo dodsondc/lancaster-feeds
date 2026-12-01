@@ -1,28 +1,6 @@
 {
-  "checked_at": 1795992477.49197,
+  "checked_at": 1796083442.7259,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187745",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187745",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796047200,
-      "end": 1796076000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "199471",
@@ -689,30 +667,6 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "153584",
-      "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
-      "title": "Health Insurance Q&A Table",
-      "description": "Do you have questions about health insurance? Stop by the library to speak with an expert from RN Insurance Navigators. Their representatives can steer you through the confusing world of health insurance plans, Medicare, Medicaid, and Pennie to help you find the right coverage to meet your health and financial needs. Consultations are FREE - Walk-ins are welcome!",
-      "categories": "Community, Health & Wellness",
-      "url": "https://calendar.lancasterlibraries.org/event/health-insurance-qa-table-153584",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796482800,
-      "end": 1796493600,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Health & Wellness"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
       "source_id": "198217",
       "series": "https://calendar.lancasterlibraries.org/series/life-size-candy-land-lancaster",
       "title": "Life-Size Candy Land",
@@ -1231,30 +1185,6 @@
       ],
       "program_types": [
         "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "153013",
-      "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
-      "title": "Health Insurance Q&A Table",
-      "description": "Do you have questions about health insurance? Stop by the library to speak with an expert from RN Insurance Navigators. Their representatives can steer you through the confusing world of health insurance plans, Medicare, Medicaid, and Pennie to help you find the right coverage to meet your health and financial needs. Consultations are FREE - Walk-ins are welcome!",
-      "categories": "Community, Health & Wellness",
-      "url": "https://calendar.lancasterlibraries.org/event/health-insurance-qa-table-153013",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797271200,
-      "end": 1797282000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Health & Wellness"
       ],
       "branch": "Lancaster"
     },
