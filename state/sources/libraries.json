@@ -1,170 +1,6 @@
 {
-  "checked_at": 1796083442.7259,
+  "checked_at": 1796201906.95612,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "199471",
-      "series": "https://calendar.lancasterlibraries.org/series/books-bags-silent-auction-manheim-township",
-      "title": "Books & Bags Silent Auction",
-      "description": "Join us for a silent auction featuring gift-ready pairings of books and bags. Creator of the brand Small Batch Bags has designed a line of unique hand-crafted pieces that we have paired with books from every genre for a one-of-a kind gift-buying experience! Starting November 23, bid at our Books & Bags Gift Silent Auction! This pop-up silent auction opens Monday, November 23 and bidding is available throughout all library hours until noon on Saturday, December 5.",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/books-bags-silent-auction-199471",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796050800,
-      "end": 1796086800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "176856",
-      "series": "https://calendar.lancasterlibraries.org/series/swoon-squad-a-romance-tbr-book-club-manheim-township",
-      "title": "Swoon Squad: A Romance TBR Book Club",
-      "description": "Swoon Squad is a romance-centered book club with a twist. Instead of everyone reading the same assigned title, we choose a monthly trope and invite you to pick any book that fits the theme! Whether you're into sweet contemporary rom-coms, high-heat historical reads, or paranormal romance, there's a seat for you at our table! How it Works: Pick Your Own Adventure: We announce the month's trope, and you choose a book from your own TBR pile or the library shelves that features it. Low Pressure, High Fun: No more scrambling to finish a specific book you might not even like. Read at your own pace and bring your honest thoughts! The Discussion: We gather to swap recommendations, vent about our favorite (and least favorite) clichés, and discover new authors through each other's picks. Come ready to share your pick, discuss the tropes, and meet fellow romance fans in a comfortable library setting ❤️ June 29 - ⚔️Enemies to Lovers ⚔️ July 27 - 🥰😠Grumpy/Sunshine😠🥰 August 31 - 🏆Sports Romance🏆 September 28 - 📖Academic Romance📖 October 26 - 🧛Paranormal Romance🧛 November 30 - 🛏️Forced Proximity🛏️ December 28 - 🎁Holiday Romance🎁",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/swoon-squad-romance-tbr-book-club-176856",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796079600,
-      "end": 1796086800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "152990",
-      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152990",
-      "title": "CareerLink Q&A Table",
-      "description": "Get help with your job search by visiting the CareerLink table in the library lobby every Tuesday between 10AM and 5PM. A CareerLink representative will be on site to help patrons with their career and job search n",
-      "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152990",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796101200,
-      "end": 1796187599,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "199472",
-      "series": "https://calendar.lancasterlibraries.org/series/books-bags-silent-auction-manheim-township",
-      "title": "Books & Bags Silent Auction",
-      "description": "Join us for a silent auction featuring gift-ready pairings of books and bags. Creator of the brand Small Batch Bags has designed a line of unique hand-crafted pieces that we have paired with books from every genre for a one-of-a kind gift-buying experience! Starting November 23, bid at our Books & Bags Gift Silent Auction! This pop-up silent auction opens Monday, November 23 and bidding is available throughout all library hours until noon on Saturday, December 5.",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/books-bags-silent-auction-199472",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796137200,
-      "end": 1796173200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "147888",
-      "series": "https://calendar.lancasterlibraries.org/series/short-story-discussion-group-lancaster",
-      "title": "Short Story Discussion Group",
-      "description": "Join us on the first Tuesday of each month as we read and discuss works in the Short Story genre! From classic to contemporary, we’ll cover a variety of authors and stories to help us explore well-known works and introduce us to new favorites. 2026 Reading List: January 6: “A Very Old Man with Enormous Wings” by Gabriel García Márquez February 3: “A Sound of Thunder” by Ray Bradbury March 3: “A Biography” by Penelope Lively April 7: “Better Living Through Algorithms” by Naomi Kritzer May 5: “A Temporary Matter” and “Mrs. Sen’s” by Jhumpa Lahiri June 2: “The Harvest” by Amy Hempel July 7: “Mr. Death” by Alix E. Harrow August 4: “The Sniper” by Liam O’Flaherty September 1: “How to Pronounce Knife,” “Chick-A-Chee,” and “Edge of the World” by Souvankham Thammavongsa November 3: “The Lottery Ticket” by Anton Chekhov and “Contents of the Dead Man’s Pocket” by Jack Finney December 1: “The Burglar’s Christmas” by Willa Cather (under the pseudonym “Elizabeth L. Seymour”) For assistance finding copies of each story, please contact the library at 717-394-2651 ext. 1350 or askus@lancasterpubliclibrary.org. Registration is encouraged but not required!",
-      "categories": "Book Club, Discussion",
-      "url": "https://calendar.lancasterlibraries.org/event/short-story-discussion-group-147888",
-      "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Free",
-      "start": 1796151600,
-      "end": 1796155200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club",
-        "Discussion"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "179804",
-      "series": "https://calendar.lancasterlibraries.org/event/yarn-circle-179804",
-      "title": "Yarn Circle",
-      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
-      "categories": "Arts & Crafts, Community",
-      "url": "https://calendar.lancasterlibraries.org/event/yarn-circle-179804",
-      "location": "Strasburg-Heisler Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796101200,
-      "end": 1796187599,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults",
-        "Seniors",
-        "Everyone"
-      ],
-      "program_types": [
-        "Arts & Crafts",
-        "Community"
-      ],
-      "branch": "Strasburg-Heisler"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "209239",
-      "series": "https://calendar.lancasterlibraries.org/series/grave-concern-historic-cemetery-preservation-in-lancaster-county-manheim-township",
-      "title": "Grave Concern: Historic Cemetery Preservation in Lancaster County",
-      "description": "Discover the hidden history right beneath our feet! Join Sam Mecum and Kenn Lefever from Grave Concern, Inc. for an engaging look at the historic burial grounds of Lancaster County and Manheim Township. From forgotten family plots to recent preservation efforts at the Meister cemetery near the Lancaster Airport, learn how local historians protect these vital pieces of our community's heritage-- and what happens when modern development meets historic sites. Registration is encouraged!",
-      "categories": "Community, Discussion, Presentation",
-      "url": "https://calendar.lancasterlibraries.org/event/grave-concern-preservation-historic-cemeteries-lancaster-county-209239",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796166000,
-      "end": 1796173200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Discussion",
-        "Presentation"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "187746",
@@ -1448,6 +1284,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "215398",
+      "series": "https://calendar.lancasterlibraries.org/series/mahjong-after-dark-manheim-township",
+      "title": "Mahjong After Dark",
+      "description": "🀄️️🌙 Join us for an evening of strategy, skill, and socializing! 🀄️🌙 Whether you are a seasoned pro or a newcomer looking to practice, come unwind and enjoy the classic game of tiles in a friendly, community-led atmosphere, every Wednesday from 5:30-7:45 PM in the MTPL's Morgan Center. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines: Be Welcoming: We all started as beginners! Please be patient with those still learning to play. The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play. Fair Play: Tables are available on a first-come, first-served basis. Please keep talk inclusive and the atmosphere kind. Evening Pace: To ensure everyone finishes smoothly before closing, no new games should start after 7:25 PM. Registration is Required for this event! This program is for adults ages +18.",
+      "categories": "Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/mahjong-after-dark-215398",
+      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1797460200,
+      "end": 1797468300,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "157249",
       "series": "https://calendar.lancasterlibraries.org/series/toastmasters-international-manheim-township",
       "title": "Toastmasters International",
@@ -1772,33 +1631,6 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "211850",
-      "series": "https://calendar.lancasterlibraries.org/event/celebrate-season-movie-screening-polar-express-211850",
-      "title": "Celebrate the Season with a Movie Screening of The Polar Express",
-      "description": "Join us for a magical morning as we celebrate the season with The Polar Express movie! Get cozy in your pajamas, bring your favorite blanket and pillow, and step into the holiday spirit. Event Highlights:",
-      "categories": "Movie & Film",
-      "url": "https://calendar.lancasterlibraries.org/event/celebrate-season-movie-screening-polar-express-211850",
-      "location": "Manheim Township Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797829200,
-      "end": 1797915599,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Babies",
-        "Toddlers",
-        "Children",
-        "Tweens",
-        "Teens",
-        "Adults"
-      ],
-      "program_types": [
-        "Movie & Film"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
       "source_id": "154556",
       "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-our-town-brewery-lancaster",
       "title": "Silent Book Club at Our Town Brewery!",
@@ -1947,6 +1779,30 @@
       "price": "Free",
       "start": 1798135200,
       "end": 1798146000,
+      "all_day": false,
+      "status": "CANCELLED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "214124",
+      "series": "https://calendar.lancasterlibraries.org/series/pinochle-club-manheim-township",
+      "title": "Pinochle Club!",
+      "description": "Ready to bid, meld, and take tricks? Join the library’s new Pinochle Club! This is a casual drop-in meetup for players looking for some friendly competition. Registration is encouraged!",
+      "categories": "Community, Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/pinochle-club-214124",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1798210800,
+      "end": 1798225200,
       "all_day": false,
       "status": "CANCELLED",
       "age_groups": [
@@ -2566,6 +2422,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "215254",
+      "series": "https://calendar.lancasterlibraries.org/series/staying-warm-and-going-green-lancaster",
+      "title": "Staying Warm and Going Green",
+      "description": "Energy Efficiency and Electrification Basics Does your home feel cold this winter? Is your heating bill higher than it should be? Are you looking for ways to live in ways that are gentler on Planet Earth? Join Andrew Pauls-Thomas, Director of Energy Solutions at RegenAll for an overview of energy efficiency basics as well as ideas for reducing or eliminating fossil fuel use in your home. Andrew will touch on solutions to match every budget and every home – from simple DIY caulking to full replacement of your heating system. Ages 18+ Space is limited · Registration is highly recommended This program is presented in partnership with RegenAll, an organization that is committed to resilience and climate work done with communities, not for them.",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/staying-warm-and-going-green-215254",
+      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Free",
+      "start": 1799794800,
+      "end": 1799798400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213769",
       "series": "https://calendar.lancasterlibraries.org/series/mtpl-book-discussion-group-manheim-township",
       "title": "MTPL Book Discussion Group",
@@ -2670,7 +2549,7 @@
       "start": 1799881200,
       "end": 1799886600,
       "all_day": false,
-      "status": "CONFIRMED",
+      "status": "CANCELLED",
       "age_groups": [
         "Adults"
       ],
@@ -2840,6 +2719,29 @@
         "Gaming"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "215255",
+      "series": "https://calendar.lancasterlibraries.org/series/before-a-crisis-lancaster",
+      "title": "Before a Crisis",
+      "description": "Make Your Wishes Known and Protect Your Independence Older adults, caregivers, and families are encouraged to attend this workshop to learn practical ways communicate personal wishes, organize important information, identify trusted contacts, and consider future support needs. Through guided discussion and accessible planning tools, this program empowers older adults and caregivers to take an active role in planning for the future. Led by author and healthcare advocate Josie Dorlus, the workshop offers clear first steps toward a personal independence plan. Ages 18+ Space is limited · Registration is highly recommended Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/crisis-215255",
+      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Free",
+      "start": 1800464400,
+      "end": 1800468000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3934,6 +3836,54 @@
       "program_types": [
         "Community",
         "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "214058",
+      "series": "https://calendar.lancasterlibraries.org/series/family-history-for-beginners-a-6-week-course-manheim-township",
+      "title": "Family History for Beginners: A 6-Week Course",
+      "description": "Ever wanted to trace your roots but didn't know where to start? Join our new 6-Week Beginning Genealogy Course! Led by an experienced volunteer instructor, this hands-on workshop takes you from filling out a basic paper chart all the way to exploring historical census records, understanding DNA results, and using AI as a research assistant. Weeks 1–2: Standardizing family data, interviewing relatives, and verifying sources so your tree is built on facts, not guesswork. Weeks 3–4: Mastering the backbone of genealogy—U.S. Census records, historical newspapers, and major online databases like FamilySearch and Ancestry. Weeks 5–6: Demystifying autosomal DNA and ethnicity estimates, plus how to use AI tools to transcribe old handwriting, translate records, and summarize documents. What to bring: Family tree chart, plus a notebook or laptop/tablet.",
+      "categories": "Community, Discussion, Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/family-history-beginners-6-week-course-214058",
+      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1803942000,
+      "end": 1803949200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Discussion",
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "211272",
+      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-stoner-grille-manheim-township",
+      "title": "Silent Book Club at Stoner Grille 🤫📖",
+      "description": "Love reading, but hate group discussions and assigned reading lists? Join Manheim Township Public Library for a Silent Book Club at Stoner Grille-- all the community of a book club with none of the social pressure! Bring whatever you're currently reading (book, e-reader, graphic novel, or audiobook with headphones), grab a bite or a drink from Stoner Grille, and enjoy an hour of quiet reading alongside fellow book lovers. Schedule: 6:30 – 6:50pm: Arrive, order food/drinks, and settle in (optional casual chat!) 6:50 – 7:50pm: Silent reading hour 7:50 – 8:00pm: Wrap up & optional book sharing RSVP requested so we can reserve table space with the restaurant, but walk-ins are welcome! Attendees are responsible for purchasing their own food and drinks.",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/mtpl-silent-book-club-stoner-grille-211272",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1803943800,
+      "end": 1803949200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
       ],
       "branch": "Manheim Township"
     }

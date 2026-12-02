@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-7b619d188acf67917e009f8eb8934b98-20270120T170000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261202T085826Z
+LAST-MODIFIED:20261202T085826Z
+SEQUENCE:0
+DTSTART:20270120T170000Z
+DTEND:20270120T180000Z
+SUMMARY:Before a Crisis
+DESCRIPTION:Make Your Wishes Known and Protect Your Independence Older adul
+ ts\, caregivers\, and families are encouraged to attend this workshop to l
+ earn practical ways communicate personal wishes\, organize important infor
+ mation\, identify trusted contacts\, and consider future support needs. Th
+ rough guided discussion and accessible planning tools\, this program empow
+ ers older adults and caregivers to take an active role in planning for the
+  future. Led by author and healthcare advocate Josie Dorlus\, the workshop
+  offers clear first steps toward a personal independence plan. Ages 18+ Sp
+ ace is limited · Registration is highly recommended Health Literacy\n\nPr
+ ice: Free\n\nSchedule listed: Jan 20\, 2027 · 12:00 PM EST – 01:00 PM E
+ ST\n\nSchedule supplied by Lancaster Libraries\n\nTimes converted from Ame
+ rica/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: http
+ s://calendar.lancasterlibraries.org/event/crisis-215255\n\nAdding this cal
+ endar item does not register you. Check the original listing for changes\;
+  imported events do not automatically stay in sync.
+LOCATION:Lancaster Library\, LPL Community Room\, 151 North Queen Street\, 
+ Lancaster\, PA\, 17603
+URL:https://calendar.lancasterlibraries.org/event/crisis-215255
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

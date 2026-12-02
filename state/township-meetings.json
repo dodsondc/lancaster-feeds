@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": 1796083437.76607,
+  "last_checked": 1796201901.72202,
   "items": {
     "Board of Supervisors|2026-10-12|Agenda|https://www.twp.lancaster.pa.us/10-12-2026%20BoS%20Public%20Mtg%20Agenda.pdf": {
       "id": "Board of Supervisors|2026-10-12|Agenda|https://www.twp.lancaster.pa.us/10-12-2026%20BoS%20Public%20Mtg%20Agenda.pdf",
@@ -621,6 +621,16 @@
       "page_url": "https://www.twp.lancaster.pa.us/government/boards___commissions/zoning_hearing_board/agendas___minutes.php",
       "row_label": "11/24/26 Zoning Hearing Board Meeting",
       "first_seen": 1795371080.20036
+    },
+    "Planning Commission|2026-12-15|Agenda|https://www.twp.lancaster.pa.us/12-15-26%20LTPC%20Agenda.pdf": {
+      "id": "Planning Commission|2026-12-15|Agenda|https://www.twp.lancaster.pa.us/12-15-26%20LTPC%20Agenda.pdf",
+      "entity": "Planning Commission",
+      "meeting_date": "2026-12-15",
+      "type": "Agenda",
+      "url": "https://www.twp.lancaster.pa.us/12-15-26%20LTPC%20Agenda.pdf?t=202612010946260",
+      "page_url": "https://www.twp.lancaster.pa.us/government/boards___commissions/planning_commission/agendas___minutes.php",
+      "row_label": "12/15/26",
+      "first_seen": 1796201901.72202
     }
   }
 }
