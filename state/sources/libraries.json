@@ -1,190 +1,6 @@
 {
-  "checked_at": 1796201906.95612,
+  "checked_at": 1796304074.73105,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187746",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187746",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796220000,
-      "end": 1796248800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "148298",
-      "series": "https://calendar.lancasterlibraries.org/event/literary-council-qa-table-148298",
-      "title": "Literary Council Q&A Table",
-      "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including reading/writing/math classes for adults, English Language Acquisition classes, GED/HiSET prep, and more. Consultati",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/literary-council-qa-table-148298",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796187600,
-      "end": 1796273999,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "165073",
-      "series": "https://calendar.lancasterlibraries.org/series/morning-mahjong-manheim-township",
-      "title": "Morning Mahjong",
-      "description": "🀄️✨Join us for a morning of strategy, skill, and socializing! 🀄️✨ Whether you are a seasoned pro or a newcomer looking to practice, come enjoy the classic game of tiles in a friendly, community-led atmosphere, every Wednesday from 10-1 in Morgan Center C. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event! This program is for adults ages +18",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/morning-mahjong-165073",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796223600,
-      "end": 1796234400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "199473",
-      "series": "https://calendar.lancasterlibraries.org/series/books-bags-silent-auction-manheim-township",
-      "title": "Books & Bags Silent Auction",
-      "description": "Join us for a silent auction featuring gift-ready pairings of books and bags. Creator of the brand Small Batch Bags has designed a line of unique hand-crafted pieces that we have paired with books from every genre for a one-of-a kind gift-buying experience! Starting November 23, bid at our Books & Bags Gift Silent Auction! This pop-up silent auction opens Monday, November 23 and bidding is available throughout all library hours until noon on Saturday, December 5.",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/books-bags-silent-auction-199473",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796223600,
-      "end": 1796259600,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "206598",
-      "series": "https://calendar.lancasterlibraries.org/series/blood-on-the-clocktower-holiday-special-silent-night-deadly-night-manheim-township",
-      "title": "Blood on the Clocktower Holiday Special: Silent Night, Deadly Night 🩸❄️",
-      "description": "He sees you when you’re sleeping. He knows when you’re… the Demon. Join us at the library for a special holiday edition of Blood on the Clocktower! Whether Krampus is on the loose or someone is trying to steal Christmas, one thing is certain: you can't trust anyone in the circle. Gather around the town square, trade festive alibis, and work together to unmask the holiday villain before the clock strikes midnight. No experience is necessary—our Storyteller will teach you everything you need to know before the first night falls. Ugly holiday sweaters are strongly encouraged! Registration is required as player slots are strictly limited to ensure a smooth game. Please register to secure your spot in the circle! This program is for ages +18",
-      "categories": "Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/adult-game-night-blood-clocktower-206598",
-      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796250600,
-      "end": 1796258700,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Gaming"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "210030",
-      "series": "https://calendar.lancasterlibraries.org/series/mahjong-after-dark-manheim-township",
-      "title": "Mahjong After Dark",
-      "description": "🀄️️🌙 Join us for an evening of strategy, skill, and socializing! 🀄️🌙 Whether you are a seasoned pro or a newcomer looking to practice, come unwind and enjoy the classic game of tiles in a friendly, community-led atmosphere, every Wednesday from 5:30-7:45 PM in the MTPL's Morgan Center. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines: Be Welcoming: We all started as beginners! Please be patient with those still learning to play. The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play. Fair Play: Tables are available on a first-come, first-served basis. Please keep talk inclusive and the atmosphere kind. Evening Pace: To ensure everyone finishes smoothly before closing, no new games should start after 7:25 PM. Registration is Required for this event! This program is for adults ages +18.",
-      "categories": "Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/mahjong-after-dark-210030",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796250600,
-      "end": 1796258700,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Gaming"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "198219",
-      "series": "https://calendar.lancasterlibraries.org/series/game-of-tomes-fantasy-book-club-lancaster",
-      "title": "Game of Tomes Fantasy Book Club",
-      "description": "Escape into another world with our fantasy book club! This book club is for anyone who enjoys fantasy or is looking to explore the genre for the first time. Read the book then join us for a lively discussion on the first Wednesday of every month. 2026 Reading List: November 4: The Buried Giant by Kazuo Ishiguro December 2: Nettle & Bone by T. Kingfisher 2027 Reading List: January 6: The Everlasting by Alix E. Harrow February 3: All the Seas of the World by Guy Gavriel Kay March 3: The Water Dancer by Ta-Nehisi Coates April 7: The Unicorn Hunters by Katherine Arden May 5: A Short Walk Through a Wide World by Douglas Westerbeke June 2: The Cloisters by Katy Hays July 7: The Poet Empress by Shen Tao August 4: The Hacienda by Isabel Canas September 1: No Gods, No Monsters by Cadwell Turnbull October 6: The Golem and the Jinni by Helene Wecker November 2027: Songs of the Dead by Brandon Sanderson and Peter Orullian December 2027: The Elsewhere Express by Samantha Sotto-Yambao Ages 18+ Walk-ins welcome",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/game-tomes-fantasy-book-club-198219",
-      "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Free",
-      "start": 1796252400,
-      "end": 1796257800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "157248",
-      "series": "https://calendar.lancasterlibraries.org/series/toastmasters-international-manheim-township",
-      "title": "Toastmasters International",
-      "description": "Afraid of public speaking? Looking to improve your communication skills at work? Come join us as we improve our speaking and leadership skills in a friendly, supportive environment! The Conestoga Toastmasters Club meets the first, third, and fifth Wednesday of each month from 6:30 p.m. to 7:45 p.m. New members and guests are always welcome to observe or participate.",
-      "categories": "Business & Career, Discussion",
-      "url": "https://calendar.lancasterlibraries.org/event/toastmasters-international-157248",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796254200,
-      "end": 1796258700,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Business & Career",
-        "Discussion"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "187672",
@@ -3886,6 +3702,76 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213587",
+      "series": "https://calendar.lancasterlibraries.org/series/morning-mahjong-manheim-township",
+      "title": "Morning Mahjong",
+      "description": "🀄️✨Join us for a morning of strategy, skill, and socializing! 🀄️✨ Whether you are a seasoned pro or a newcomer looking to practice, come enjoy the classic game of tiles in a friendly atmosphere, every Wednesday from 10-1. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event! This program is for adults ages +18",
+      "categories": "Community, Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/morning-mahjong-213587",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804086000,
+      "end": 1804096800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213646",
+      "series": "https://calendar.lancasterlibraries.org/series/mahjong-after-dark-manheim-township",
+      "title": "Mahjong After Dark",
+      "description": "🀄️️🌙 Join us for an evening of strategy, skill, and socializing! 🀄️🌙 Whether you are a seasoned pro or a newcomer looking to practice, come unwind and enjoy the classic game of tiles in a friendly, community-led atmosphere, every Wednesday from 5:30-7:45 PM in the MTPL's Morgan Center. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines: Be Welcoming: We all started as beginners! Please be patient with those still learning to play. The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play. Fair Play: Tables are available on a first-come, first-served basis. Please keep talk inclusive and the atmosphere kind. Evening Pace: To ensure everyone finishes smoothly before closing, no new games should start after 7:25 PM. Registration is Required for this event! This program is for adults ages +18.",
+      "categories": "Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/mahjong-after-dark-213646",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804113000,
+      "end": 1804121100,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "198222",
+      "series": "https://calendar.lancasterlibraries.org/series/game-of-tomes-fantasy-book-club-lancaster",
+      "title": "Game of Tomes Fantasy Book Club",
+      "description": "Escape into another world with our fantasy book club! This book club is for anyone who enjoys fantasy or is looking to explore the genre for the first time. Read the book then join us for a lively discussion on the first Wednesday of every month. 2026 Reading List: November 4: The Buried Giant by Kazuo Ishiguro December 2: Nettle & Bone by T. Kingfisher 2027 Reading List: January 6: The Everlasting by Alix E. Harrow February 3: All the Seas of the World by Guy Gavriel Kay March 3: The Water Dancer by Ta-Nehisi Coates April 7: The Unicorn Hunters by Katherine Arden May 5: A Short Walk Through a Wide World by Douglas Westerbeke June 2: The Cloisters by Katy Hays July 7: The Poet Empress by Shen Tao August 4: The Hacienda by Isabel Canas September 1: No Gods, No Monsters by Cadwell Turnbull October 6: The Golem and the Jinni by Helene Wecker November 2027: Songs of the Dead by Brandon Sanderson and Peter Orullian December 2027: The Elsewhere Express by Samantha Sotto-Yambao Ages 18+ Walk-ins welcome",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/game-tomes-fantasy-book-club-198222",
+      "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Free",
+      "start": 1804114800,
+      "end": 1804120200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
+      ],
+      "branch": "Lancaster"
     }
   ],
   "scheduled": false
