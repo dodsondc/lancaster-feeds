@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-ab9f4d4993e75abbe68da6a386feee76-20270121T000000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261204T194331Z
+LAST-MODIFIED:20261204T194331Z
+SEQUENCE:1
+DTSTART:20270121T000000Z
+DTEND:20270121T030000Z
+SUMMARY:A Long Way to Go
+DESCRIPTION:Join us at the Ware Center for a free screening of the film A L
+ ong Way to Go—plus a community discussion panel and a Q&A with the filmm
+ aker. Following three nurses from India\, the Philippines\, and Ghana who 
+ migrated to the United States\, this moving film explores the real human s
+ tories of migrant nurses who strengthen our communities with their skills 
+ while pursuing better lives for themselves and their families. 6:15 PM •
+  Pre-show community panel discussion Post-show • Q&A with director Carol
+ yn Jones\n\nPrice: Not supplied by this calendar\; check event details\n\n
+ Schedule listed: Jan 20\, 2027 · 07:00 PM EST – 10:00 PM EST\n\nSchedul
+ e supplied by Visit Lancaster City\n\nTimes converted from America/New_Yor
+ k to UTC for calendar compatibility.\n\n\n\nRegistration: https://calendar
+ .visitlancastercity.com/visitlancastercity/detail/1178/1800489600000\n\nAd
+ ding this calendar item does not register you. Check the original listing 
+ for changes\; imported events do not automatically stay in sync.
+LOCATION:Ware Center for the Arts\, 42 North Prince Street\, Lancaster\, PA
+  17603\, USA
+URL:https://calendar.visitlancastercity.com/visitlancastercity/detail/1178/
+ 1800489600000
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

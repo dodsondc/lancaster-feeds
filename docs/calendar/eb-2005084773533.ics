@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eb-2005084773533@lancaster-feeds.dodsondc.github.io
+DTSTAMP:20261204T194329Z
+LAST-MODIFIED:20261204T194329Z
+SEQUENCE:0
+DTSTART:20270106T230000Z
+DTEND:20270107T000000Z
+SUMMARY:Nature Hour: What Does It Mean to Love a Forest?
+DESCRIPTION:Join us for this virtual presentation with author Ethan Tapper 
+ to discuss what it means to care for forests and other ecosystems.\n\nPric
+ e: Free\n\nSchedule listed: Wednesday\, January 6\, 6:00 – 7:00 PM\n\nDa
+ te and time from public registration data\n\nTimes converted from America/
+ New_York to UTC for calendar compatibility.\n\n\n\nRegistration: https://w
+ ww.eventbrite.com/e/nature-hour-what-does-it-mean-to-love-a-forest-tickets
+ -2005084773533\n\nAdding this calendar item does not register you. Check t
+ he original listing for changes\; imported events do not automatically sta
+ y in sync.
+LOCATION:Location not published\; check registration
+URL:https://www.eventbrite.com/e/nature-hour-what-does-it-mean-to-love-a-fo
+ rest-tickets-2005084773533
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

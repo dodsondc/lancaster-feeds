@@ -1,6 +1,16 @@
 {
   "version": 1,
   "items": {
+    "lancaster-county-commissioners:3:3746:agenda": {
+      "id": "lancaster-county-commissioners:3:3746:agenda",
+      "category": "3",
+      "kind": "Agenda",
+      "date": "2026-12-09",
+      "url": "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Agenda/_12092026-3746",
+      "notice": "Posted by county: Dec 04, 2026 · 2:12 PM ET",
+      "first_seen": 1796413408.09353,
+      "activity_at": 1796413408.09353
+    },
     "lancaster-county-commissioners:3:3741:agenda": {
       "id": "lancaster-county-commissioners:3:3741:agenda",
       "category": "3",
@@ -431,25 +441,15 @@
       "first_seen": 1794090807.8891,
       "activity_at": 1794090807.8891
     },
-    "lancaster-county-commissioners:3:3624:agenda": {
-      "id": "lancaster-county-commissioners:3:3624:agenda",
-      "category": "3",
+    "lancaster-county-commissioners:4:3745:agenda": {
+      "id": "lancaster-county-commissioners:4:3745:agenda",
+      "category": "4",
       "kind": "Agenda",
-      "date": "2026-06-03",
-      "url": "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Agenda/_06032026-3624",
-      "notice": "Amended by county: Jun 02, 2026 · 11:08 AM ET",
-      "first_seen": 1794090807.8891,
-      "activity_at": 1794090807.8891
-    },
-    "lancaster-county-commissioners:3:3624:minutes": {
-      "id": "lancaster-county-commissioners:3:3624:minutes",
-      "category": "3",
-      "kind": "Minutes",
-      "date": "2026-06-03",
-      "url": "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Minutes/_06032026-3624",
-      "notice": "",
-      "first_seen": 1794090807.8891,
-      "activity_at": 1794090807.8891
+      "date": "2026-12-08",
+      "url": "https://www.co.lancaster.pa.us/AgendaCenter/ViewFile/Agenda/_12082026-3745",
+      "notice": "Posted by county: Dec 04, 2026 · 2:08 PM ET",
+      "first_seen": 1796413408.09353,
+      "activity_at": 1796413408.09353
     },
     "lancaster-county-commissioners:4:3740:agenda": {
       "id": "lancaster-county-commissioners:4:3740:agenda",

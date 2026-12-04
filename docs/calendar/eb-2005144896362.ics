@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eb-2005144896362@lancaster-feeds.dodsondc.github.io
+DTSTAMP:20261204T194329Z
+LAST-MODIFIED:20261204T194329Z
+SEQUENCE:0
+DTSTART:20270120T230000Z
+DTEND:20270121T000000Z
+SUMMARY:Nature Hour: Restoring Ancient Wetlands for Climate Resiliency
+DESCRIPTION:Join us for this virtual presentation with Land Studies' Kelly 
+ Gutshall to discuss the effects of restoring ancient floodplain systems.\n
+ \nPrice: Free\n\nSchedule listed: Wednesday\, January 20\, 6:00 – 7:00 P
+ M\n\nDate and time from public registration data\n\nTimes converted from A
+ merica/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: ht
+ tps://www.eventbrite.com/e/nature-hour-restoring-ancient-wetlands-for-clim
+ ate-resiliency-tickets-2005144896362\n\nAdding this calendar item does not
+  register you. Check the original listing for changes\; imported events do
+  not automatically stay in sync.
+LOCATION:Location not published\; check registration
+URL:https://www.eventbrite.com/e/nature-hour-restoring-ancient-wetlands-for
+ -climate-resiliency-tickets-2005144896362
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

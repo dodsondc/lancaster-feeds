@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": 1796304074.57774,
+  "last_checked": 1796413409.42217,
   "items": {
     "lc-trail-fest": {
       "id": "lc-trail-fest",
@@ -109,6 +109,42 @@
       "updated_at": 1792274404.96939,
       "sequence": 1,
       "signature": "{\"id\":\"eb-1998971633968\",\"title\":\"Phenology Hike at Mill Creek Falls Nature Preserve\",\"event_date\":\"2026-11-21\",\"raw_date\":\"Saturday, November 21 9am-11:30am\\n\",\"description\":\"Contribute to Lancaster Conservancy's phenology project through community-based scientific observations.\",\"url\":\"https://www.eventbrite.com/e/phenology-hike-at-mill-creek-falls-nature-preserve-tickets-1998971633968\",\"location\":\"Mill Creek Falls Nature Preserve, 318 East Telegraph Road, Airville, PA 17302, Airville, PA\",\"price\":\"USD 7.18\",\"start\":1795269600,\"end\":1795278600,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1792274375.72098}"
+    },
+    "eb-2005084773533": {
+      "id": "eb-2005084773533",
+      "title": "Nature Hour: What Does It Mean to Love a Forest?",
+      "event_date": "2027-01-06",
+      "raw_date": "Wednesday, January 6, 6:00 – 7:00 PM",
+      "description": "Join us for this virtual presentation with author Ethan Tapper to discuss what it means to care for forests and other ecosystems.",
+      "url": "https://www.eventbrite.com/e/nature-hour-what-does-it-mean-to-love-a-forest-tickets-2005084773533",
+      "location": "Location not published; check registration",
+      "price": "Free",
+      "start": 1799276400,
+      "end": 1799280000,
+      "date_source": "Date and time from public registration data",
+      "status": "CONFIRMED",
+      "first_seen": 1796413409.42217,
+      "updated_at": 1796413409.42217,
+      "sequence": 0,
+      "signature": "{\"id\":\"eb-2005084773533\",\"title\":\"Nature Hour: What Does It Mean to Love a Forest?\",\"event_date\":\"2027-01-06\",\"raw_date\":\"Wednesday, January 6, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation with author Ethan Tapper to discuss what it means to care for forests and other ecosystems.\",\"url\":\"https://www.eventbrite.com/e/nature-hour-what-does-it-mean-to-love-a-forest-tickets-2005084773533\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1799276400,\"end\":1799280000,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796413409.42217}"
+    },
+    "eb-2005144896362": {
+      "id": "eb-2005144896362",
+      "title": "Nature Hour: Restoring Ancient Wetlands for Climate Resiliency",
+      "event_date": "2027-01-20",
+      "raw_date": "Wednesday, January 20, 6:00 – 7:00 PM",
+      "description": "Join us for this virtual presentation with Land Studies' Kelly Gutshall to discuss the effects of restoring ancient floodplain systems.",
+      "url": "https://www.eventbrite.com/e/nature-hour-restoring-ancient-wetlands-for-climate-resiliency-tickets-2005144896362",
+      "location": "Location not published; check registration",
+      "price": "Free",
+      "start": 1800486000,
+      "end": 1800489600,
+      "date_source": "Date and time from public registration data",
+      "status": "CONFIRMED",
+      "first_seen": 1796413409.42217,
+      "updated_at": 1796413409.42217,
+      "sequence": 0,
+      "signature": "{\"id\":\"eb-2005144896362\",\"title\":\"Nature Hour: Restoring Ancient Wetlands for Climate Resiliency\",\"event_date\":\"2027-01-20\",\"raw_date\":\"Wednesday, January 20, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation with Land Studies' Kelly Gutshall to discuss the effects of restoring ancient floodplain systems.\",\"url\":\"https://www.eventbrite.com/e/nature-hour-restoring-ancient-wetlands-for-climate-resiliency-tickets-2005144896362\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1800486000,\"end\":1800489600,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796413409.42217}"
     }
   }
 }
