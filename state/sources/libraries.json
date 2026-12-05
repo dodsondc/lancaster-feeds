@@ -1,118 +1,6 @@
 {
-  "checked_at": 1796413411.98012,
+  "checked_at": 1796498092.83093,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "199477",
-      "series": "https://calendar.lancasterlibraries.org/series/books-bags-silent-auction-manheim-township",
-      "title": "Books & Bags Silent Auction",
-      "description": "Join us for a silent auction featuring gift-ready pairings of books and bags. Creator of the brand Small Batch Bags has designed a line of unique hand-crafted pieces that we have paired with books from every genre for a one-of-a kind gift-buying experience! Starting November 23, bid at our Books & Bags Gift Silent Auction! This pop-up silent auction opens Monday, November 23 and bidding is available throughout all library hours until noon on Saturday, December 5.",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/books-bags-silent-auction-199477",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796396400,
-      "end": 1796418000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "198216",
-      "series": "https://calendar.lancasterlibraries.org/series/life-size-candy-land-lancaster",
-      "title": "Life-Size Candy Land",
-      "description": "Challenge your family and friends to a game of life-size Candy Land! Follow the path and make your way through the Peppermint Forest, over the Gumdrop Mountains, and escape the Chocolate Swamp! All ages · Drop-ins welcome!",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/life-size-candy-land-198216",
-      "location": "Lancaster Library, LPL Program Room A + B, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796418000,
-      "end": 1796432400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "189392",
-      "series": "https://calendar.lancasterlibraries.org/series/book-swap-lancaster",
-      "title": "Book Swap!",
-      "description": "Want to get rid of your old books sustainably? Come swap your pre-loved books for a new-to-you book from the Juliana Bookstore! Stop by the table outside the Juliana Bookstore to start your swap. For each book you bring in, you'll receive a ticket to swap for one item from the bookstore that evening. Books brought to the exchange should be: Gently used or new Adult or children's fiction or nonfiction No magazines or reference books Limit of 10 items to swap",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/book-swap-189392",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796421600,
-      "end": 1796432400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "152913",
-      "series": "https://calendar.lancasterlibraries.org/series/lpl-open-late-first-friday-lancaster",
-      "title": "LPL Open Late: First Friday",
-      "description": "Make Lancaster Public Library a stop on your First Friday culture crawl! Downtown Lancaster springs to life on the First Friday of each month. Art galleries, studios, museums, restaurants, shops, and attractions in downtown Lancaster stay open late while people head out to enjoy the festive atmosphere, dining, art, and entertainment. Stop by the library to check out some books, browse the Juliana Bookstore, or find a quiet spot to sit and take it all in. We're open until 8PM on the following First Fridays: May 1 June 5 August 7 September 4 October 2 December 4",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/lpl-open-late-first-friday-152913",
-      "location": "Lancaster Library, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796421600,
-      "end": 1796432400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "195904",
-      "series": "https://calendar.lancasterlibraries.org/series/vince-guaraldi-the-man-and-music-behind-a-charlie-brown-christmas-lancaster",
-      "title": "Vince Guaraldi: The Man and Music Behind \"A Charlie Brown Christmas\"",
-      "description": "Join us for an interactive program of live music, learning, and even a little dancing! Patrick Kerssen and the band will trace the musical career of Vince Guaraldi through in-depth musical analysis, slideshows, audience participation, and a live musical performance of the entire Charlie Brown Christmas soundtrack. Come out and listen to some of your favorite holiday music and learn about one of jazz’s most listened to musicians! All ages welcome · Registration is recommended",
-      "categories": "Music, Presentation",
-      "url": "https://calendar.lancasterlibraries.org/event/vince-guaraldi-man-and-music-behind-charlie-brown-christmas-195904",
-      "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Free",
-      "start": 1796427000,
-      "end": 1796430600,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Music",
-        "Presentation"
-      ],
-      "branch": "Lancaster"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "154849",
@@ -135,28 +23,6 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "199478",
-      "series": "https://calendar.lancasterlibraries.org/series/books-bags-silent-auction-manheim-township",
-      "title": "Books & Bags Silent Auction",
-      "description": "Join us for a silent auction featuring gift-ready pairings of books and bags. Creator of the brand Small Batch Bags has designed a line of unique hand-crafted pieces that we have paired with books from every genre for a one-of-a kind gift-buying experience! Starting November 23, bid at our Books & Bags Gift Silent Auction! This pop-up silent auction opens Monday, November 23 and bidding is available throughout all library hours until noon on Saturday, December 5.",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/books-bags-silent-auction-199478",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796479200,
-      "end": 1796490000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
       "source_id": "186343",
       "series": "https://calendar.lancasterlibraries.org/series/baubles-bling-sale-lancaster",
       "title": "Baubles & Bling Sale",
@@ -174,52 +40,6 @@
       ],
       "program_types": [
         "Fundraiser"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "181457",
-      "series": "https://calendar.lancasterlibraries.org/series/find-your-voice-4-weeks-to-fearless-public-speaking-manheim-township",
-      "title": "Find Your Voice: 4 Weeks to Fearless Public Speaking",
-      "description": "Fear of public speaking holding you back? Change that in just four weeks! Presented by Conestoga Toastmasters, this hands-on workshop gives you the tools, practice, and practical feedback you need to speak with clarity and confidence-- in meetings, presentations, and everyday life. Workshop Schedule: Session 1: Nov 28 Session 2: Dec 5 Session 3: Dec 12 Session 4: Dec 19 Space is strictly limited. Registration is required, and participants must commit to all four sessions. Grab your spot today and take the first step toward effortless communication!",
-      "categories": "Business & Career",
-      "url": "https://calendar.lancasterlibraries.org/event/boost-your-public-speaking-conestoga-toastmasters-181457",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796482800,
-      "end": 1796490000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Business & Career"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "198217",
-      "series": "https://calendar.lancasterlibraries.org/series/life-size-candy-land-lancaster",
-      "title": "Life-Size Candy Land",
-      "description": "Challenge your family and friends to a game of life-size Candy Land! Follow the path and make your way through the Peppermint Forest, over the Gumdrop Mountains, and escape the Chocolate Swamp! All ages · Drop-ins welcome!",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/life-size-candy-land-198217",
-      "location": "Lancaster Library, LPL Program Room A + B, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796482800,
-      "end": 1796497200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
       ],
       "branch": "Lancaster"
     },
@@ -3702,6 +3522,29 @@
         "Book Club"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213969",
+      "series": "https://calendar.lancasterlibraries.org/series/common-thread-crafting-club-manheim-township",
+      "title": "Common Thread Crafting Club",
+      "description": "Unravel your creativity and connect at Common Thread Crafting Club! Whether you’re a master of the needles or just starting your first row, join our bimonthly gathering for all things crafty. From knitting and crochet to felting and cross-stitch, bring your current project and enjoy an afternoon of shared patterns, helpful tips, and great conversation. No matter your craft, we’re all tied together by a love for making. Drop in anytime, registration is not required!",
+      "categories": "Arts & Crafts",
+      "url": "https://calendar.lancasterlibraries.org/event/common-thread-crafting-club-213969",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804258800,
+      "end": 1804266000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Arts & Crafts"
+      ],
+      "branch": "Manheim Township"
     }
   ],
   "scheduled": false

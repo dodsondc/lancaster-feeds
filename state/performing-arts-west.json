@@ -6377,6 +6377,124 @@
       "updated_at": 1795992680.99287,
       "sequence": 0,
       "signature": "{\"title\":\"New Year’s Eve with The Martini Bros. and Opener Eli Gibb\",\"description\":\"New Year’s Eve with The Martini Bros. and Opener Eli Gibb Thursday, December 31 7:30 p.m. 7:30 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#martini new years eve with the martini bros and opener eli gibb\",\"series\":\"https://www.westshoretheatre.org/tickets/#martini new years eve with the martini bros and opener eli gibb\",\"title\":\"New Year’s Eve with The Martini Bros. and Opener Eli Gibb\",\"url\":\"https://www.westshoretheatre.org/tickets/#martini\",\"description\":\"New Year’s Eve with The Martini Bros. and Opener Eli Gibb Thursday, December 31 7:30 p.m. 7:30 p.m. Tickets\",\"categories\":\"\",\"start\":1798693200,\"end\":1798779599,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#martini\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-02e69d324a1e38f94459f429dddf9d65": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams",
+      "title": "Zach Williams",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/",
+      "description": "Zach Williams 3/5/2027 7:00 PM pin iconHershey Theatre Tickets for Zach Williams on 3/5/2027 Info about Zach Williams on 3/5/2027",
+      "categories": "",
+      "start": 1804222800,
+      "end": 1804309199,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-02e69d324a1e38f94459f429dddf9d65",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams",
+          "title": "Zach Williams",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/",
+          "description": "Zach Williams 3/5/2027 7:00 PM pin iconHershey Theatre Tickets for Zach Williams on 3/5/2027 Info about Zach Williams on 3/5/2027",
+          "categories": "",
+          "start": 1804222800,
+          "end": 1804309199,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/"
+        }
+      ],
+      "first_seen": 1796498312.96167,
+      "updated_at": 1796498312.96167,
+      "sequence": 0,
+      "signature": "{\"title\":\"Zach Williams\",\"description\":\"Zach Williams 3/5/2027 7:00 PM pin iconHershey Theatre Tickets for Zach Williams on 3/5/2027 Info about Zach Williams on 3/5/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/ zach williams\",\"title\":\"Zach Williams\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/\",\"description\":\"Zach Williams 3/5/2027 7:00 PM pin iconHershey Theatre Tickets for Zach Williams on 3/5/2027 Info about Zach Williams on 3/5/2027\",\"categories\":\"\",\"start\":1804222800,\"end\":1804309199,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-b83b2c669c8483f6738b70f782f24aeb": {
+      "source": "GIANT Center",
+      "source_id": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin",
+      "series": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin",
+      "title": "Breaking Benjamin",
+      "url": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/",
+      "description": "Breaking Benjamin 3/5/2027 6:30 PM pin iconGIANT Center Tickets for Breaking Benjamin on 3/5/2027 Info about Breaking Benjamin on 3/5/2027",
+      "categories": "",
+      "start": 1804222800,
+      "end": 1804309199,
+      "location": "GIANT Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: GIANT Center",
+      "venue_key": "giant center",
+      "arts_organization": "GIANT Center",
+      "covered_company": false,
+      "id": "discovery-b83b2c669c8483f6738b70f782f24aeb",
+      "member_keys": [
+        "GIANT Center|https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "GIANT Center",
+          "source_id": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin",
+          "series": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin",
+          "title": "Breaking Benjamin",
+          "url": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/",
+          "description": "Breaking Benjamin 3/5/2027 6:30 PM pin iconGIANT Center Tickets for Breaking Benjamin on 3/5/2027 Info about Breaking Benjamin on 3/5/2027",
+          "categories": "",
+          "start": 1804222800,
+          "end": 1804309199,
+          "location": "GIANT Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: GIANT Center",
+          "venue_key": "giant center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GIANT Center",
+          "url": "https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/"
+        }
+      ],
+      "first_seen": 1796498312.96167,
+      "updated_at": 1796498312.96167,
+      "sequence": 0,
+      "signature": "{\"title\":\"Breaking Benjamin\",\"description\":\"Breaking Benjamin 3/5/2027 6:30 PM pin iconGIANT Center Tickets for Breaking Benjamin on 3/5/2027 Info about Breaking Benjamin on 3/5/2027\",\"occurrences\":[{\"source\":\"GIANT Center\",\"source_id\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin\",\"series\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin\",\"title\":\"Breaking Benjamin\",\"url\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/\",\"description\":\"Breaking Benjamin 3/5/2027 6:30 PM pin iconGIANT Center Tickets for Breaking Benjamin on 3/5/2027 Info about Breaking Benjamin on 3/5/2027\",\"categories\":\"\",\"start\":1804222800,\"end\":1804309199,\"location\":\"GIANT Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: GIANT Center\",\"venue_key\":\"giant center\"}],\"sources\":[{\"name\":\"GIANT Center\",\"url\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

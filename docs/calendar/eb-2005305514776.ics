@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eb-2005305514776@lancaster-feeds.dodsondc.github.io
+DTSTAMP:20261205T191450Z
+LAST-MODIFIED:20261205T191450Z
+SEQUENCE:0
+DTSTART:20270303T230000Z
+DTEND:20270304T000000Z
+SUMMARY:Nature Hour: Acts of Restorative Kindness to the Earth
+DESCRIPTION:Join us for this virtual presentation from author and activist 
+ Mary Reynolds to learn how we can restore the Earth\, patch by patch.\n\nP
+ rice: Free\n\nSchedule listed: Wednesday\, March 3\, 6:00 – 7:00 PM\n\nD
+ ate and time from public registration data\n\nTimes converted from America
+ /New_York to UTC for calendar compatibility.\n\n\n\nRegistration: https://
+ www.eventbrite.com/e/nature-hour-acts-of-restorative-kindness-to-the-earth
+ -tickets-2005305514776\n\nAdding this calendar item does not register you.
+  Check the original listing for changes\; imported events do not automatic
+ ally stay in sync.
+LOCATION:Location not published\; check registration
+URL:https://www.eventbrite.com/e/nature-hour-acts-of-restorative-kindness-t
+ o-the-earth-tickets-2005305514776
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

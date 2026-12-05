@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eb-2005146289529@lancaster-feeds.dodsondc.github.io
+DTSTAMP:20261205T191450Z
+LAST-MODIFIED:20261205T191450Z
+SEQUENCE:0
+DTSTART:20270203T230000Z
+DTEND:20270204T000000Z
+SUMMARY:Nature Hour: Prescribed Burns for Grassland Habitat Health
+DESCRIPTION:Join us for this virtual presentation with Lancaster Conservanc
+ y's Forester Eric Roper to discuss the role of fire in ecological restorat
+ ion\n\nPrice: Free\n\nSchedule listed: Wednesday\, February 3\, 6:00 – 7
+ :00 PM\n\nDate and time from public registration data\n\nTimes converted f
+ rom America/New_York to UTC for calendar compatibility.\n\n\n\nRegistratio
+ n: https://www.eventbrite.com/e/nature-hour-prescribed-burns-for-grassland
+ -habitat-health-tickets-2005146289529\n\nAdding this calendar item does no
+ t register you. Check the original listing for changes\; imported events d
+ o not automatically stay in sync.
+LOCATION:Location not published\; check registration
+URL:https://www.eventbrite.com/e/nature-hour-prescribed-burns-for-grassland
+ -habitat-health-tickets-2005146289529
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

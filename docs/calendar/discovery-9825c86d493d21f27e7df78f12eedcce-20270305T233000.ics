@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-9825c86d493d21f27e7df78f12eedcce-20270305T233000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261205T191452Z
+LAST-MODIFIED:20261205T191452Z
+SEQUENCE:0
+DTSTART:20270305T233000Z
+SUMMARY:Inheriting Nina: Her Voice. Our Legacy. – FREE
+DESCRIPTION:Make the Ware Center part of your Lancaster First Friday route!
+  6:30 pm • Steinman Hall A moving theatrical concert that blends song\, 
+ storytelling\, and personal reflection to celebrate the life and legacy of
+  Nina Simone. Through unforgettable music and compelling narrative\, Kelli
+ e C. Turner explores how Nina’s voice continues to inspire generations t
+ oday. Admission: Free and open to the public!\n\nPrice: Not supplied by th
+ is source\; check event details\n\nSchedule listed: Mar 05\, 2027 · 06:30
+  PM EST — end time not published\n\nSchedule supplied by Ware / Millersv
+ ille\n\nTimes converted from America/New_York to UTC for calendar compatib
+ ility.\n\nNo ending time is published\; your calendar may apply its own de
+ fault duration.\n\nRegistration: https://artsmu.com/event/inheriting-nina-
+ her-voice-our-legacy/the-ware-center/\n\nAdding this calendar item does no
+ t register you. Check the original listing for changes\; imported events d
+ o not automatically stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/inheriting-nina-her-voice-our-legacy/the-ware-
+ center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eb-2005102436363@lancaster-feeds.dodsondc.github.io
+DTSTAMP:20261205T191450Z
+LAST-MODIFIED:20261205T191450Z
+SEQUENCE:0
+DTSTART:20270317T220000Z
+DTEND:20270317T230000Z
+SUMMARY:Nature Hour: Discovering Our Spring Ephemeral Wildflowers
+DESCRIPTION:Join us for this virtual presentation to learn all about these 
+ natural beauties that light up our woods in the springtime!\n\nPrice: Free
+ \n\nSchedule listed: Wednesday\, March 17\, 6:00 – 7:00 PM\n\nDate and t
+ ime from public registration data\n\nTimes converted from America/New_York
+  to UTC for calendar compatibility.\n\n\n\nRegistration: https://www.event
+ brite.com/e/nature-hour-discovering-our-spring-ephemeral-wildflowers-ticke
+ ts-2005102436363\n\nAdding this calendar item does not register you. Check
+  the original listing for changes\; imported events do not automatically s
+ tay in sync.
+LOCATION:Location not published\; check registration
+URL:https://www.eventbrite.com/e/nature-hour-discovering-our-spring-ephemer
+ al-wildflowers-tickets-2005102436363
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

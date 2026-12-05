@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:eb-2005306790592@lancaster-feeds.dodsondc.github.io
+DTSTAMP:20261205T191450Z
+LAST-MODIFIED:20261205T191450Z
+SEQUENCE:0
+DTSTART:20270217T230000Z
+DTEND:20270218T000000Z
+SUMMARY:Nature Hour: The Seasonal Secrets of Vernal Pools
+DESCRIPTION:Join us for this virtual presentation with wildlife ecologist A
+ ndy Adams on the secret springtime antics of amphibians.\n\nPrice: Free\n\
+ nSchedule listed: Wednesday\, February 17\, 6:00 – 7:00 PM\n\nDate and t
+ ime from public registration data\n\nTimes converted from America/New_York
+  to UTC for calendar compatibility.\n\n\n\nRegistration: https://www.event
+ brite.com/e/nature-hour-the-seasonal-secrets-of-vernal-pools-tickets-20053
+ 06790592\n\nAdding this calendar item does not register you. Check the ori
+ ginal listing for changes\; imported events do not automatically stay in s
+ ync.
+LOCATION:Location not published\; check registration
+URL:https://www.eventbrite.com/e/nature-hour-the-seasonal-secrets-of-vernal
+ -pools-tickets-2005306790592
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

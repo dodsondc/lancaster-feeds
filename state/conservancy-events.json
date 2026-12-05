@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": 1796413409.42217,
+  "last_checked": 1796498090.3753,
   "items": {
     "lc-trail-fest": {
       "id": "lc-trail-fest",
@@ -145,6 +145,78 @@
       "updated_at": 1796413409.42217,
       "sequence": 0,
       "signature": "{\"id\":\"eb-2005144896362\",\"title\":\"Nature Hour: Restoring Ancient Wetlands for Climate Resiliency\",\"event_date\":\"2027-01-20\",\"raw_date\":\"Wednesday, January 20, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation with Land Studies' Kelly Gutshall to discuss the effects of restoring ancient floodplain systems.\",\"url\":\"https://www.eventbrite.com/e/nature-hour-restoring-ancient-wetlands-for-climate-resiliency-tickets-2005144896362\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1800486000,\"end\":1800489600,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796413409.42217}"
+    },
+    "eb-2005146289529": {
+      "id": "eb-2005146289529",
+      "title": "Nature Hour: Prescribed Burns for Grassland Habitat Health",
+      "event_date": "2027-02-03",
+      "raw_date": "Wednesday, February 3, 6:00 – 7:00 PM",
+      "description": "Join us for this virtual presentation with Lancaster Conservancy's Forester Eric Roper to discuss the role of fire in ecological restoration",
+      "url": "https://www.eventbrite.com/e/nature-hour-prescribed-burns-for-grassland-habitat-health-tickets-2005146289529",
+      "location": "Location not published; check registration",
+      "price": "Free",
+      "start": 1801695600,
+      "end": 1801699200,
+      "date_source": "Date and time from public registration data",
+      "status": "CONFIRMED",
+      "first_seen": 1796498090.3753,
+      "updated_at": 1796498090.3753,
+      "sequence": 0,
+      "signature": "{\"id\":\"eb-2005146289529\",\"title\":\"Nature Hour: Prescribed Burns for Grassland Habitat Health\",\"event_date\":\"2027-02-03\",\"raw_date\":\"Wednesday, February 3, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation with Lancaster Conservancy's Forester Eric Roper to discuss the role of fire in ecological restoration\",\"url\":\"https://www.eventbrite.com/e/nature-hour-prescribed-burns-for-grassland-habitat-health-tickets-2005146289529\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1801695600,\"end\":1801699200,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796498090.3753}"
+    },
+    "eb-2005306790592": {
+      "id": "eb-2005306790592",
+      "title": "Nature Hour: The Seasonal Secrets of Vernal Pools",
+      "event_date": "2027-02-17",
+      "raw_date": "Wednesday, February 17, 6:00 – 7:00 PM",
+      "description": "Join us for this virtual presentation with wildlife ecologist Andy Adams on the secret springtime antics of amphibians.",
+      "url": "https://www.eventbrite.com/e/nature-hour-the-seasonal-secrets-of-vernal-pools-tickets-2005306790592",
+      "location": "Location not published; check registration",
+      "price": "Free",
+      "start": 1802905200,
+      "end": 1802908800,
+      "date_source": "Date and time from public registration data",
+      "status": "CONFIRMED",
+      "first_seen": 1796498090.3753,
+      "updated_at": 1796498090.3753,
+      "sequence": 0,
+      "signature": "{\"id\":\"eb-2005306790592\",\"title\":\"Nature Hour: The Seasonal Secrets of Vernal Pools\",\"event_date\":\"2027-02-17\",\"raw_date\":\"Wednesday, February 17, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation with wildlife ecologist Andy Adams on the secret springtime antics of amphibians.\",\"url\":\"https://www.eventbrite.com/e/nature-hour-the-seasonal-secrets-of-vernal-pools-tickets-2005306790592\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1802905200,\"end\":1802908800,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796498090.3753}"
+    },
+    "eb-2005305514776": {
+      "id": "eb-2005305514776",
+      "title": "Nature Hour: Acts of Restorative Kindness to the Earth",
+      "event_date": "2027-03-03",
+      "raw_date": "Wednesday, March 3, 6:00 – 7:00 PM",
+      "description": "Join us for this virtual presentation from author and activist Mary Reynolds to learn how we can restore the Earth, patch by patch.",
+      "url": "https://www.eventbrite.com/e/nature-hour-acts-of-restorative-kindness-to-the-earth-tickets-2005305514776",
+      "location": "Location not published; check registration",
+      "price": "Free",
+      "start": 1804114800,
+      "end": 1804118400,
+      "date_source": "Date and time from public registration data",
+      "status": "CONFIRMED",
+      "first_seen": 1796498090.3753,
+      "updated_at": 1796498090.3753,
+      "sequence": 0,
+      "signature": "{\"id\":\"eb-2005305514776\",\"title\":\"Nature Hour: Acts of Restorative Kindness to the Earth\",\"event_date\":\"2027-03-03\",\"raw_date\":\"Wednesday, March 3, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation from author and activist Mary Reynolds to learn how we can restore the Earth, patch by patch.\",\"url\":\"https://www.eventbrite.com/e/nature-hour-acts-of-restorative-kindness-to-the-earth-tickets-2005305514776\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1804114800,\"end\":1804118400,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796498090.3753}"
+    },
+    "eb-2005102436363": {
+      "id": "eb-2005102436363",
+      "title": "Nature Hour: Discovering Our Spring Ephemeral Wildflowers",
+      "event_date": "2027-03-17",
+      "raw_date": "Wednesday, March 17, 6:00 – 7:00 PM",
+      "description": "Join us for this virtual presentation to learn all about these natural beauties that light up our woods in the springtime!",
+      "url": "https://www.eventbrite.com/e/nature-hour-discovering-our-spring-ephemeral-wildflowers-tickets-2005102436363",
+      "location": "Location not published; check registration",
+      "price": "Free",
+      "start": 1805320800,
+      "end": 1805324400,
+      "date_source": "Date and time from public registration data",
+      "status": "CONFIRMED",
+      "first_seen": 1796498090.3753,
+      "updated_at": 1796498090.3753,
+      "sequence": 0,
+      "signature": "{\"id\":\"eb-2005102436363\",\"title\":\"Nature Hour: Discovering Our Spring Ephemeral Wildflowers\",\"event_date\":\"2027-03-17\",\"raw_date\":\"Wednesday, March 17, 6:00 – 7:00 PM\",\"description\":\"Join us for this virtual presentation to learn all about these natural beauties that light up our woods in the springtime!\",\"url\":\"https://www.eventbrite.com/e/nature-hour-discovering-our-spring-ephemeral-wildflowers-tickets-2005102436363\",\"location\":\"Location not published; check registration\",\"price\":\"Free\",\"start\":1805320800,\"end\":1805324400,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1796498090.3753}"
     }
   }
 }
