@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796498092.83093,
+  "checked_at": 1796584605.11558,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -20,28 +20,6 @@
       ],
       "program_types": [],
       "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "186343",
-      "series": "https://calendar.lancasterlibraries.org/series/baubles-bling-sale-lancaster",
-      "title": "Baubles & Bling Sale",
-      "description": "It's the Friends Flashiest Fundraiser ✨ From costume jewelry and handbags to vintage items and accessories, you will find THOUSANDS of beautiful pieces at exceptional values! Sale located in the Community Room on the 1st floor of the Lancaster Public Library in Ewell Plaza (151 N. Queen Street). GOOD TO KNOW INFO: Cash, checks, and all major credit cards accepted. 6% PA sales tax charged unless tax exempt # provided. PROCEEDS BENEFIT LANCASTER PUBLIC LIBRARY 💙",
-      "categories": "Fundraiser",
-      "url": "https://calendar.lancasterlibraries.org/event/baubles-bling-sale-186343",
-      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796479200,
-      "end": 1796500800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Fundraiser"
-      ],
-      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -663,12 +641,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "179805",
-      "series": "https://calendar.lancasterlibraries.org/event/yarn-circle-179805",
-      "title": "Yarn Circle",
+      "source_id": "216142",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216142",
+      "title": "Knitwits",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
-      "categories": "Arts & Crafts, Community",
-      "url": "https://calendar.lancasterlibraries.org/event/yarn-circle-179805",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216142",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1797310800,
@@ -681,10 +659,7 @@
         "Seniors",
         "Everyone"
       ],
-      "program_types": [
-        "Arts & Crafts",
-        "Community"
-      ],
+      "program_types": [],
       "branch": "Strasburg-Heisler"
     },
     {
@@ -1403,12 +1378,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "179806",
-      "series": "https://calendar.lancasterlibraries.org/event/yarn-circle-179806",
-      "title": "Yarn Circle",
+      "source_id": "216143",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216143",
+      "title": "Knitwits",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
-      "categories": "Arts & Crafts, Community",
-      "url": "https://calendar.lancasterlibraries.org/event/yarn-circle-179806",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216143",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1798520400,
@@ -1421,10 +1396,7 @@
         "Seniors",
         "Everyone"
       ],
-      "program_types": [
-        "Arts & Crafts",
-        "Community"
-      ],
+      "program_types": [],
       "branch": "Strasburg-Heisler"
     },
     {
@@ -1938,6 +1910,29 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "216144",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216144",
+      "title": "Knitwits",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216144",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799730000,
+      "end": 1799816399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -2474,6 +2469,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "216145",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216145",
+      "title": "Knitwits",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216145",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800939600,
+      "end": 1801025999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213941",
       "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
       "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
@@ -2750,6 +2768,29 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "216146",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216146",
+      "title": "Knitwits",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216146",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802149200,
+      "end": 1802235599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -3263,6 +3304,29 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "216147",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216147",
+      "title": "Knitwits",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216147",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803358800,
+      "end": 1803445199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",

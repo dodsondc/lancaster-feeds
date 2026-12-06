@@ -2876,14 +2876,14 @@
     },
     "discovery-603052cfdeb8fd9ca4e34dd3f3e64217": {
       "source": "Uptown! Knauer Performing Arts Center",
-      "source_id": "https://uptownwestchester.org/pf/btbblueshow/ better than bacon",
-      "series": "https://uptownwestchester.org/pf/btbblueshow/ better than bacon",
+      "source_id": "https://uptownwestchester.org/pf/btbmarch/ better than bacon",
+      "series": "https://uptownwestchester.org/pf/btbmarch/ better than bacon",
       "title": "Better Than Bacon",
-      "url": "https://uptownwestchester.org/pf/btbblueshow/",
-      "description": "Improv ComedyBlue Show | 18+ January 15 @ 9:00 PM",
+      "url": "https://uptownwestchester.org/pf/btbmarch/",
+      "description": "Improv ComedyQuick wit. Big laughs. March 6 @ 7:30 PM",
       "categories": "",
       "start": 1799989200,
-      "end": 1800075599,
+      "end": 1804395599,
       "location": "Uptown! Knauer Performing Arts Center",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -2897,7 +2897,8 @@
       "covered_company": false,
       "id": "discovery-603052cfdeb8fd9ca4e34dd3f3e64217",
       "member_keys": [
-        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/btbblueshow/ better than bacon"
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/btbblueshow/ better than bacon",
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/btbmarch/ better than bacon"
       ],
       "kind": "Events",
       "occurrences": [
@@ -2920,18 +2921,42 @@
           "arts_role": "venue",
           "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
           "venue_key": "uptown knauer performing arts center"
+        },
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/btbmarch/ better than bacon",
+          "series": "https://uptownwestchester.org/pf/btbmarch/ better than bacon",
+          "title": "Better Than Bacon",
+          "url": "https://uptownwestchester.org/pf/btbmarch/",
+          "description": "Improv ComedyQuick wit. Big laughs. March 6 @ 7:30 PM",
+          "categories": "",
+          "start": 1804309200,
+          "end": 1804395599,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
         }
       ],
       "sources": [
         {
           "name": "Uptown! Knauer Performing Arts Center",
           "url": "https://uptownwestchester.org/pf/btbblueshow/"
+        },
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/btbmarch/"
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Better Than Bacon\",\"description\":\"Improv ComedyBlue Show | 18+ January 15 @ 9:00 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/btbblueshow/ better than bacon\",\"series\":\"https://uptownwestchester.org/pf/btbblueshow/ better than bacon\",\"title\":\"Better Than Bacon\",\"url\":\"https://uptownwestchester.org/pf/btbblueshow/\",\"description\":\"Improv ComedyBlue Show | 18+ January 15 @ 9:00 PM\",\"categories\":\"\",\"start\":1799989200,\"end\":1800075599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/btbblueshow/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1796584840.85268,
+      "sequence": 1,
+      "signature": "{\"title\":\"Better Than Bacon\",\"description\":\"Improv ComedyQuick wit. Big laughs. March 6 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/btbblueshow/ better than bacon\",\"series\":\"https://uptownwestchester.org/pf/btbblueshow/ better than bacon\",\"title\":\"Better Than Bacon\",\"url\":\"https://uptownwestchester.org/pf/btbblueshow/\",\"description\":\"Improv ComedyBlue Show | 18+ January 15 @ 9:00 PM\",\"categories\":\"\",\"start\":1799989200,\"end\":1800075599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/btbmarch/ better than bacon\",\"series\":\"https://uptownwestchester.org/pf/btbmarch/ better than bacon\",\"title\":\"Better Than Bacon\",\"url\":\"https://uptownwestchester.org/pf/btbmarch/\",\"description\":\"Improv ComedyQuick wit. Big laughs. March 6 @ 7:30 PM\",\"categories\":\"\",\"start\":1804309200,\"end\":1804395599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/btbblueshow/\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/btbmarch/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-2a37bfe63cd71eb20c7a6dc7da3dd217": {
       "source": "Uptown! Knauer Performing Arts Center",

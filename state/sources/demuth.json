@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796498092.83093,
+  "checked_at": 1796584605.11558,
   "events": [
     {
       "source": "Demuth Museum",
@@ -18,24 +18,6 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1677523900848-A83318SBUVB0AITLJTWL/Self%2BPortrait%252C%2B1907%2BEF.jpg"
-    },
-    {
-      "source": "Demuth Museum",
-      "source_id": "6afdcd8a54fea84e953b07df",
-      "series": "https://www.demuth.org/events/gallery-talk-wissler",
-      "title": "Gallery Talk - John David Wissler: I Often Find Myself There",
-      "url": "https://www.demuth.org/events/gallery-talk-wissler",
-      "description": "Join us for a gallery talk with Joyce Heberlein, Bill Kocher, Michael Allen, and Jay Noble to learn more about the works on view in John David Wissler: I Often Find Myself There.",
-      "categories": "",
-      "start": 1796493600,
-      "end": 1796497200,
-      "location": "Demuth on Lime | 135 North Lime Street, 135 North Lime Street, Lancaster, PA, 17602",
-      "price": "Not supplied by this source; check event details",
-      "all_day": false,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1795018274195-E0100CGYRIUPB09RLHXO/IMG_0562.png"
     },
     {
       "source": "Demuth Museum",
@@ -72,6 +54,24 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1764687804860-3DOUSVMPA5U8OSVLTURL/Demuth%2BMuseum%2BLegacy%2BGallery.jpg"
+    },
+    {
+      "source": "Demuth Museum",
+      "source_id": "6afdcd8a54fea84e953b07df",
+      "series": "https://www.demuth.org/events/gallery-talk-wissler",
+      "title": "Gallery Talk - John David Wissler: I Often Find Myself There",
+      "url": "https://www.demuth.org/events/gallery-talk-wissler",
+      "description": "Join us for a gallery talk with Joyce Heberlein, Bill Kocher, Michael Allen, and Jay Noble to learn more about the works on view in John David Wissler: I Often Find Myself There.",
+      "categories": "",
+      "start": 1796493600,
+      "end": 1796497200,
+      "location": "Demuth on Lime | 135 North Lime Street, 135 North Lime Street, Lancaster, PA, 17602",
+      "price": "Not supplied by this source; check event details",
+      "all_day": false,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1795018274195-E0100CGYRIUPB09RLHXO/IMG_0562.png"
     },
     {
       "source": "Demuth Museum",

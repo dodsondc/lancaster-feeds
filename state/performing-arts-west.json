@@ -67,23 +67,23 @@
     },
     "discovery-9744a4c4d7f448db4081a868d262c448": {
       "source": "Appell Center",
-      "source_id": "5212",
-      "series": "https://appellcenter.org/show/tot-rock-2/",
+      "source_id": "5214",
+      "series": "https://appellcenter.org/show/tot-rock-3/",
       "title": "TOT ROCK",
       "description": "",
       "categories": "Family Events, Learning & Engagement",
-      "url": "https://appellcenter.org/show/tot-rock-2/",
+      "url": "https://appellcenter.org/show/tot-rock-3/",
       "location": "The Studio, 50 N George Street, York, PA, 17401",
       "organizers": [],
       "website": "",
       "price": "Not supplied by this calendar; check event details",
-      "start": 1796482800,
+      "start": 1797692400,
       "end": 1797692400,
       "all_day": false,
       "status": "CONFIRMED",
       "direct": true,
       "end_known": true,
-      "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg",
+      "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg",
       "arts_role": "venue",
       "interest": "Selected direct source: Appell Center",
       "venue_key": "the studio",
@@ -91,34 +91,11 @@
       "covered_company": false,
       "id": "discovery-9744a4c4d7f448db4081a868d262c448",
       "member_keys": [
-        "Appell Center|https://appellcenter.org/show/tot-rock-2/",
-        "Appell Center|https://appellcenter.org/show/tot-rock-3/"
+        "Appell Center|https://appellcenter.org/show/tot-rock-3/",
+        "Appell Center|https://appellcenter.org/show/tot-rock-2/"
       ],
       "kind": "Events",
       "occurrences": [
-        {
-          "source": "Appell Center",
-          "source_id": "5212",
-          "series": "https://appellcenter.org/show/tot-rock-2/",
-          "title": "TOT ROCK",
-          "description": "",
-          "categories": "Family Events, Learning & Engagement",
-          "url": "https://appellcenter.org/show/tot-rock-2/",
-          "location": "The Studio, 50 N George Street, York, PA, 17401",
-          "organizers": [],
-          "website": "",
-          "price": "Not supplied by this calendar; check event details",
-          "start": 1796482800,
-          "end": 1796482800,
-          "all_day": false,
-          "status": "CONFIRMED",
-          "direct": true,
-          "end_known": true,
-          "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg",
-          "arts_role": "venue",
-          "interest": "Selected direct source: Appell Center",
-          "venue_key": "the studio"
-        },
         {
           "source": "Appell Center",
           "source_id": "5214",
@@ -146,17 +123,13 @@
       "sources": [
         {
           "name": "Appell Center",
-          "url": "https://appellcenter.org/show/tot-rock-2/"
-        },
-        {
-          "name": "Appell Center",
           "url": "https://appellcenter.org/show/tot-rock-3/"
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"TOT ROCK\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5212\",\"series\":\"https://appellcenter.org/show/tot-rock-2/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1796482800,\"end\":1796482800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5214\",\"series\":\"https://appellcenter.org/show/tot-rock-3/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797692400,\"end\":1797692400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1796584840.85268,
+      "sequence": 1,
+      "signature": "{\"title\":\"TOT ROCK\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5214\",\"series\":\"https://appellcenter.org/show/tot-rock-3/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797692400,\"end\":1797692400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-8caf4dc981b9836adf5f37307da77b28": {
       "source": "Appell Center",
@@ -6495,6 +6468,65 @@
       "updated_at": 1796498312.96167,
       "sequence": 0,
       "signature": "{\"title\":\"Breaking Benjamin\",\"description\":\"Breaking Benjamin 3/5/2027 6:30 PM pin iconGIANT Center Tickets for Breaking Benjamin on 3/5/2027 Info about Breaking Benjamin on 3/5/2027\",\"occurrences\":[{\"source\":\"GIANT Center\",\"source_id\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin\",\"series\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/ breaking benjamin\",\"title\":\"Breaking Benjamin\",\"url\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/\",\"description\":\"Breaking Benjamin 3/5/2027 6:30 PM pin iconGIANT Center Tickets for Breaking Benjamin on 3/5/2027 Info about Breaking Benjamin on 3/5/2027\",\"categories\":\"\",\"start\":1804222800,\"end\":1804309199,\"location\":\"GIANT Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: GIANT Center\",\"venue_key\":\"giant center\"}],\"sources\":[{\"name\":\"GIANT Center\",\"url\":\"https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-a9f0754c826f8590e0bf52113a2d82e5": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno",
+      "title": "Jay Leno",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/",
+      "description": "Jay Leno 3/6/2027 7:30 PM pin iconHershey Theatre Tickets for Jay Leno on 3/6/2027 Info about Jay Leno on 3/6/2027",
+      "categories": "",
+      "start": 1804309200,
+      "end": 1804395599,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-a9f0754c826f8590e0bf52113a2d82e5",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno",
+          "title": "Jay Leno",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/",
+          "description": "Jay Leno 3/6/2027 7:30 PM pin iconHershey Theatre Tickets for Jay Leno on 3/6/2027 Info about Jay Leno on 3/6/2027",
+          "categories": "",
+          "start": 1804309200,
+          "end": 1804395599,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/"
+        }
+      ],
+      "first_seen": 1796584840.85268,
+      "updated_at": 1796584840.85268,
+      "sequence": 0,
+      "signature": "{\"title\":\"Jay Leno\",\"description\":\"Jay Leno 3/6/2027 7:30 PM pin iconHershey Theatre Tickets for Jay Leno on 3/6/2027 Info about Jay Leno on 3/6/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno\",\"title\":\"Jay Leno\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/\",\"description\":\"Jay Leno 3/6/2027 7:30 PM pin iconHershey Theatre Tickets for Jay Leno on 3/6/2027 Info about Jay Leno on 3/6/2027\",\"categories\":\"\",\"start\":1804309200,\"end\":1804395599,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }
