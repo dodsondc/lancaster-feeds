@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-3b3fe253db770048d6dcb5ed1eb58dad-20270308T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261208T222314Z
+LAST-MODIFIED:20261208T222314Z
+SEQUENCE:1
+DTSTART:20270308T230000Z
+DTEND:20270309T010000Z
+SUMMARY:Family History for Beginners: A 6-Week Course
+DESCRIPTION:Ever wanted to trace your roots but didn't know where to start?
+  Join our new 6-Week Beginning Genealogy Course! Led by an experienced vol
+ unteer instructor\, this hands-on workshop takes you from filling out a ba
+ sic paper chart all the way to exploring historical census records\, under
+ standing DNA results\, and using AI as a research assistant. Weeks 1–2: 
+ Standardizing family data\, interviewing relatives\, and verifying sources
+  so your tree is built on facts\, not guesswork. Weeks 3–4: Mastering th
+ e backbone of genealogy—U.S. Census records\, historical newspapers\, an
+ d major online databases like FamilySearch and Ancestry. Weeks 5–6: Demy
+ stifying autosomal DNA and ethnicity estimates\, plus how to use AI tools 
+ to transcribe old handwriting\, translate records\, and summarize document
+ s. What to bring: Any family notes\, dates\, or stories you already have\,
+  plus a notebook or laptop/tablet.\n\nPrice: Free\n\nSchedule listed: Mar 
+ 08\, 2027 · 06:00 PM EST – 08:00 PM EST\n\nSchedule supplied by Lancast
+ er Libraries\n\nTimes converted from America/New_York to UTC for calendar 
+ compatibility.\n\n\n\nRegistration: https://calendar.lancasterlibraries.or
+ g/event/family-history-beginners-6-week-course-214059\n\nAdding this calen
+ dar item does not register you. Check the original listing for changes\; i
+ mported events do not automatically stay in sync.
+LOCATION:Manheim Township Library\, MTP Morgan Center B\, 595 Granite Run D
+ rive\,  Lancaster\, PA\, 17601
+URL:https://calendar.lancasterlibraries.org/event/family-history-beginners-
+ 6-week-course-214059
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

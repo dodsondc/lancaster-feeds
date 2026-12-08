@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796689822.53559,
+  "checked_at": 1796768594.07679,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -20,28 +20,6 @@
       ],
       "program_types": [],
       "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "152991",
-      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152991",
-      "title": "CareerLink Q&A Table",
-      "description": "Get help with your job search by visiting the CareerLink table in the library lobby every Tuesday between 10AM and 5PM. A CareerLink representative will be on site to help patrons with their career and job search n",
-      "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152991",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796706000,
-      "end": 1796792399,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [],
-      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3515,6 +3493,54 @@
       ],
       "program_types": [
         "Arts & Crafts"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "214059",
+      "series": "https://calendar.lancasterlibraries.org/series/family-history-for-beginners-a-6-week-course-manheim-township",
+      "title": "Family History for Beginners: A 6-Week Course",
+      "description": "Ever wanted to trace your roots but didn't know where to start? Join our new 6-Week Beginning Genealogy Course! Led by an experienced volunteer instructor, this hands-on workshop takes you from filling out a basic paper chart all the way to exploring historical census records, understanding DNA results, and using AI as a research assistant. Weeks 1–2: Standardizing family data, interviewing relatives, and verifying sources so your tree is built on facts, not guesswork. Weeks 3–4: Mastering the backbone of genealogy—U.S. Census records, historical newspapers, and major online databases like FamilySearch and Ancestry. Weeks 5–6: Demystifying autosomal DNA and ethnicity estimates, plus how to use AI tools to transcribe old handwriting, translate records, and summarize documents. What to bring: Any family notes, dates, or stories you already have, plus a notebook or laptop/tablet.",
+      "categories": "Community, Discussion, Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/family-history-beginners-6-week-course-214059",
+      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804546800,
+      "end": 1804554000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Discussion",
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213789",
+      "series": "https://calendar.lancasterlibraries.org/series/mystery-book-club-manheim-township",
+      "title": "Mystery Book Club",
+      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season. Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny Rest of book list TBD",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/mystery-book-club-213789",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804550400,
+      "end": 1804554000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
       ],
       "branch": "Manheim Township"
     }
