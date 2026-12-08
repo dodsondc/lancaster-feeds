@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796584605.11558,
+  "checked_at": 1796689822.53559,
   "events": [
     {
       "source": "Demuth Exhibitions",
@@ -36,24 +36,6 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1791564379724-11HYSMR46ZAU9DRH6LHT/IMG_3376.jpg"
-    },
-    {
-      "source": "Demuth Exhibitions",
-      "source_id": "6ac91ae0dfd0892516a4c5c6",
-      "series": "https://www.demuth.org/exhibitions/pcad-2026",
-      "title": "Fine Art Seniors of PCA&D",
-      "url": "https://www.demuth.org/exhibitions/pcad-2026",
-      "description": "This special one-weekend exhibition at the Demuth Program Center features a collection of work by Fine Art seniors at the Pennsylvania College of Art & Design. Join us for the opening reception on Friday, December 4 from 5 - 8 pm! Hours for this exhibition are Friday, December 4, 5 - 8 pm; Saturday, December 5, 10 am - 4 pm; and Sunday, December 6, 12 pm - 4 pm.",
-      "categories": "",
-      "start": 1796421600,
-      "end": 1796590800,
-      "location": "Demuth Program Center | 116 East King Street, 116 East King Street, Lancaster, PA, 17602",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1791564739898-YBLDVQ9XLV2LUJITZUJQ/Website+Thumbnails.png"
     },
     {
       "source": "Demuth Exhibitions",
@@ -126,6 +108,24 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1794497109539-SKTBTRGFKLOQ6FQ5AE4F/IMG_3579.jpg"
+    },
+    {
+      "source": "Demuth Exhibitions",
+      "source_id": "6ac91ae0dfd0892516a4c5c6",
+      "series": "https://www.demuth.org/exhibitions/pcad-2026",
+      "title": "Fine Art Seniors of PCA&D",
+      "url": "https://www.demuth.org/exhibitions/pcad-2026",
+      "description": "This special one-weekend exhibition at the Demuth Program Center features a collection of work by Fine Art seniors at the Pennsylvania College of Art & Design. Join us for the opening reception on Friday, December 4 from 5 - 8 pm! Hours for this exhibition are Friday, December 4, 5 - 8 pm; Saturday, December 5, 10 am - 4 pm; and Sunday, December 6, 12 pm - 4 pm.",
+      "categories": "",
+      "start": 1796421600,
+      "end": 1796590800,
+      "location": "Demuth Program Center | 116 East King Street, 116 East King Street, Lancaster, PA, 17602",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1791564739898-YBLDVQ9XLV2LUJITZUJQ/Website+Thumbnails.png"
     },
     {
       "source": "Demuth Exhibitions",

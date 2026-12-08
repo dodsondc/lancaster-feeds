@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796584605.11558,
+  "checked_at": 1796689822.53559,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -19,75 +19,6 @@
         "Everyone"
       ],
       "program_types": [],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187747",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187747",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796652000,
-      "end": 1796680800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "206409",
-      "series": "https://calendar.lancasterlibraries.org/series/a-century-of-winnie-the-pooh-lancaster",
-      "title": "A Century of Winnie-the-Pooh",
-      "description": "Winnie-the-Pooh is celebrating its 100th birthday this year! The stories A.A. Milne created have become classics that are as beloved now as they were when they were first published in October 1926. In celebration of the centennial of Milne’s timeless tales, join Dr. Sarah Jackson, Assistant Professor from the Department of Early, Middle, and Elementary Education at Millersville University to learn about how these beloved children’s stories have endured as they have been translated and adapted countless times since their publication 100 years ago. Dr. Jackson will focus on the influence of colonialism in the stories and consider how the animal characters try on—and resist—colonial language. All ages welcome, but this will be a lecture-style program geared toward the young at heart 😉 Registration is helpful, but walk-ins will not be turned away.",
-      "categories": "Community, Presentation",
-      "url": "https://calendar.lancasterlibraries.org/event/century-winnie-pooh-206409",
-      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Free",
-      "start": 1796680800,
-      "end": 1796688000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community",
-        "Presentation"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "160165",
-      "series": "https://calendar.lancasterlibraries.org/series/cooks-books-handmade-holiday-manheim-township",
-      "title": "Cooks & Books: Handmade Holiday",
-      "description": "Skip the mall and head to the kitchen! This December, Cooks & Books is getting festive with Food Gifts from America’s Test Kitchen. We’re swapping the stress of holiday shopping for seasoned salts, artisanal granolas, DIY hot cocoa mixes, and more! Bring a prepared batch of your favorite food gift to share! Bonus Activity: Holiday Gift Swap! Bring samples of your edible gifts and trade with fellow home cooks to build a customized gift bag! (Note: Please bring your own jars, tins, ribbons, or containers to package up your swapped treats, as packaging supplies are bring-your-own.) 🍽️ Cooks & Books is an opportunity for passionate home cooks to gather around the table for conversation over delicious food inspired by a featured chef, food blog, or cookbook. Why not invite a friend to join you? The more, the merrier! Requirements: Attendees should be 14 years of age or older. Vegan and vegetarian recipes are always welcome. Supplies: Please bring your own serving utensils, place setting, to-go container, and beverage. Cost: The event is free, but reservations are required!",
-      "categories": "Community, Discussion",
-      "url": "https://calendar.lancasterlibraries.org/event/cooks-books-handmade-holiday-160165",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796685300,
-      "end": 1796689800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Discussion"
-      ],
       "branch": "Manheim Township"
     },
     {
@@ -459,7 +390,7 @@
       "source_id": "206379",
       "series": "https://calendar.lancasterlibraries.org/series/local-author-book-fair-lancaster",
       "title": "Local Author Book Fair",
-      "description": "Support local writers and explore stories from your own community at the Library's 2nd annual Local Author Book Fair! Just in time for the holiday season, Lancaster Public Library will host the Local Author Book Fair on Saturday, December 12, from 10AM - 1PM in the library's 1st floor combined Community Room and Boardroom. Stop by the library to meet local authors and hear about the books they have written. Books will be available for sale and signing by the authors. Are you a local author? Authors from the Lancaster-area who have either traditionally or self-published books for adults, teens, or children in any genre are eligible to register for the Book Fair. Space is limited, but preference will be given to the first 10 authors to complete the registration form. https://bit.ly/3WrONyc",
+      "description": "Support local writers and explore stories from your own community at the Library's 2nd annual Local Author Book Fair! Just in time for the holiday season, Lancaster Public Library will host the Local Author Book Fair on Saturday, December 12, from 10AM - 1PM in the library's 1st floor combined Community Room and Boardroom. Stop by the library to meet local authors and hear about the books they have written. Books will be available for sale and signing by the authors. Meet 15 local authors! Corey Aspril Sheila Jones Rebecca Bittle Taylor Lagyak Jennell McHugh Kane Jesse Howard Amy E. Whitman Traci Frantz Marlie Smucker Brooke Carlock Lisa Conner Jamie Beth Cohen Brian Yarvin Pete Beckary Lindsay K. Bandy",
       "categories": "Community",
       "url": "https://calendar.lancasterlibraries.org/event/local-author-fair-206379",
       "location": "Lancaster Library, LPL Community + Board Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -1933,29 +1864,6 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "215254",
-      "series": "https://calendar.lancasterlibraries.org/series/staying-warm-and-going-green-lancaster",
-      "title": "Staying Warm and Going Green",
-      "description": "Energy Efficiency and Electrification Basics Does your home feel cold this winter? Is your heating bill higher than it should be? Are you looking for ways to live in ways that are gentler on Planet Earth? Join Andrew Pauls-Thomas, Director of Energy Solutions at RegenAll for an overview of energy efficiency basics as well as ideas for reducing or eliminating fossil fuel use in your home. Andrew will touch on solutions to match every budget and every home – from simple DIY caulking to full replacement of your heating system. Ages 18+ Space is limited · Registration is highly recommended This program is presented in partnership with RegenAll, an organization that is committed to resilience and climate work done with communities, not for them.",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/staying-warm-and-going-green-215254",
-      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Free",
-      "start": 1799794800,
-      "end": 1799798400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",

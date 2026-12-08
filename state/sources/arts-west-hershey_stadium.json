@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795992680.99287,
+  "checked_at": 1796690100.81787,
   "events": [
     {
       "source": "Hersheypark Stadium",
@@ -11,6 +11,24 @@
       "categories": "",
       "start": 1816747200,
       "end": 1816833599,
+      "location": "Hersheypark Stadium",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue"
+    },
+    {
+      "source": "Hersheypark Stadium",
+      "source_id": "https://www.hersheyentertainment.com/hersheypark-stadium/events/creed-2027-07-31/ creed",
+      "series": "https://www.hersheyentertainment.com/hersheypark-stadium/events/creed-2027-07-31/ creed",
+      "title": "Creed",
+      "url": "https://www.hersheyentertainment.com/hersheypark-stadium/events/creed-2027-07-31/",
+      "description": "Creed 7/31/2027 7:00 PM pin iconHersheypark® Stadium presented by Penn State Health Tickets for Creed on 7/31/2027 Info about Creed on 7/31/2027",
+      "categories": "",
+      "start": 1817006400,
+      "end": 1817092799,
       "location": "Hersheypark Stadium",
       "price": "Not supplied by this source; check event details",
       "all_day": true,

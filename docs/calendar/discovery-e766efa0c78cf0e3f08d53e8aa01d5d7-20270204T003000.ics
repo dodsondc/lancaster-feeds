@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-e766efa0c78cf0e3f08d53e8aa01d5d7-20270204T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261208T003022Z
+LAST-MODIFIED:20261208T003022Z
+SEQUENCE:0
+DTSTART:20270204T003000Z
+DTEND:20270204T030000Z
+SUMMARY:West Art Presents: The Steel Wheels
+DESCRIPTION:The Steel Wheels are rolling in at West Art for a high-energy n
+ ight full of Americana\, folk\, and roots! Mixing bluegrass roots with a f
+ resh\, modern edge\, The Steel Wheels are masters of putting on a show tha
+ t’s heartfelt\, soulful\, and fully electric\, so expect an evening full
+  of energy\, harmonies\, and rhythms that make it impossible to stay still
+ ! Whether you’re a longtime fan or discovering them for the first time\,
+  this is a rare chance to experience them up close!\n\nPrice: Not supplied
+  by this source\; check event details\n\nSchedule listed: Feb 03\, 2027 ·
+  07:30 PM EST – 10:00 PM EST\n\nSchedule supplied by West Art\n\nTimes c
+ onverted from America/New_York to UTC for calendar compatibility.\n\n\n\nR
+ egistration: https://www.westartlanc.com/concert/steel-wheels\n\nAdding th
+ is calendar item does not register you. Check the original listing for cha
+ nges\; imported events do not automatically stay in sync.
+LOCATION:West Art\, City Hall
+URL:https://www.westartlanc.com/concert/steel-wheels
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

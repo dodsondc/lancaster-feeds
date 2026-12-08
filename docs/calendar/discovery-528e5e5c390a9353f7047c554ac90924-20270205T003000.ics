@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-528e5e5c390a9353f7047c554ac90924-20270205T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261208T003022Z
+LAST-MODIFIED:20261208T003022Z
+SEQUENCE:0
+DTSTART:20270205T003000Z
+SUMMARY:SOLD OUT – Branford Marsalis and Dianne Reeves Celebrate John Col
+ trane
+DESCRIPTION:This performance is sold out. Thursday\, February 4\, 2027 • 
+ 7:30 PM • Steinman Hall Grammy-winning jazz luminaries Branford Marsalis
+  and Dianne Reeves join forces to celebrate the timeless ballads of John C
+ oltrane. At the heart of the evening is the landmark 1963 recording by Joh
+ n Coltrane and Johnny Hartman\, a masterwork of tenderness and restraint. 
+ Celebrate the enduring legacy of John Coltrane with some of the most intim
+ ate and emotionally transcendent jazz music ever recorded. Tickets: Adults
+  $65 • Students: $55 Stay tuned for details about a VIP reception!\n\nPr
+ ice: $55 to $65\n\nSchedule listed: Feb 04\, 2027 · 07:30 PM EST — end 
+ time not published\n\nSchedule supplied by Ware / Millersville\n\nTimes co
+ nverted from America/New_York to UTC for calendar compatibility.\n\nNo end
+ ing time is published\; your calendar may apply its own default duration.\
+ n\nRegistration: https://artsmu.com/event/sold-out-branford-marsalis-and-d
+ ianne-reeves-celebrate-john-coltrane/the-ware-center/\n\nAdding this calen
+ dar item does not register you. Check the original listing for changes\; i
+ mported events do not automatically stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/sold-out-branford-marsalis-and-dianne-reeves-c
+ elebrate-john-coltrane/the-ware-center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,38 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-dc67f77d50475f6d442b1b233be2a604-20261220T010000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261208T003022Z
+LAST-MODIFIED:20261208T003022Z
+SEQUENCE:0
+DTSTART:20261220T010000Z
+DTEND:20261220T040000Z
+SUMMARY:Jam Hot Radio & West Art Presents: REWIND! A Rave Through The Decad
+ es!
+DESCRIPTION:One last dance. One more trip through the sounds that shaped cl
+ ub culture. For our final DJ night party of 2026\, we're hitting rewind an
+ d taking you on a journey through the sounds that shaped club culture. Fro
+ m the roots of house to the evolution of techno and the energy of EDM\, ex
+ pect a night built around the beats\, sounds\, and movements that have kep
+ t dance floors alive for generations. Featuring two DJs — Courtni from J
+ am Hot Radio and VCK — bringing their own sounds and styles together for
+  a high-energy journey through decades of electronic music. Whether you ca
+ me up on the underground club scene or you're here for the love of a good 
+ dance floor\, this one's for you. Come for the music. Stay for the energy.
+  Let's close out 2026 the way it should be: together on the dance floor. *
+ *REWIND. RECONNECT. RAVE.**\n\nPrice: Not supplied by this source\; check 
+ event details\n\nSchedule listed: Dec 19\, 2026 · 08:00 PM EST – 11:00 
+ PM EST\n\nSchedule supplied by West Art\n\nTimes converted from America/Ne
+ w_York to UTC for calendar compatibility.\n\n\n\nRegistration: https://www
+ .westartlanc.com/concert/rewind-rave\n\nAdding this calendar item does not
+  register you. Check the original listing for changes\; imported events do
+  not automatically stay in sync.
+LOCATION:West Art\, City Hall
+URL:https://www.westartlanc.com/concert/rewind-rave
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-d105560118d9a53b8beab863af599fe5-20270306T150000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261208T003022Z
+LAST-MODIFIED:20261208T003022Z
+SEQUENCE:0
+DTSTART:20270306T150000Z
+DTEND:20270306T170000Z
+SUMMARY:Better Photos Workshop
+DESCRIPTION:Molly Schlachter has been a professional photographer for more 
+ than 20 years. Before that\, the classroom was her domain\, and teaching r
+ emains a big part of her work. In Better Photos\, Same Camera at West Art\
+ , Molly introduces the elements of design through hands-on lessons and pho
+ to walks. You’ll learn to recognize what draws your eye and use the elem
+ ents of design to make the photographs you see in your head.\n\nPrice: Not
+  supplied by this source\; check event details\n\nSchedule listed: Mar 06\
+ , 2027 · 10:00 AM EST – 12:00 PM EST\n\nSchedule supplied by West Art\n
+ \nTimes converted from America/New_York to UTC for calendar compatibility.
+ \n\n\n\nRegistration: https://www.westartlanc.com/event/event_better-photo
+ s-workshop\n\nAdding this calendar item does not register you. Check the o
+ riginal listing for changes\; imported events do not automatically stay in
+  sync.
+LOCATION:West Art\, Community Center
+URL:https://www.westartlanc.com/event/event_better-photos-workshop
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

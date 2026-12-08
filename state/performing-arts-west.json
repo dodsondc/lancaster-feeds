@@ -1129,7 +1129,7 @@
       "source": "Appell Center",
       "source_id": "891",
       "series": "https://appellcenter.org/show/york-county-student-music-festival/",
-      "title": "YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13",
+      "title": "YORK COUNTY STUDENT MUSIC FESTIVAL 2027",
       "description": "",
       "categories": "Concerts, Learning & Engagement",
       "url": "https://appellcenter.org/show/york-county-student-music-festival/",
@@ -1159,7 +1159,7 @@
           "source": "Appell Center",
           "source_id": "891",
           "series": "https://appellcenter.org/show/york-county-student-music-festival/",
-          "title": "YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13",
+          "title": "YORK COUNTY STUDENT MUSIC FESTIVAL 2027",
           "description": "",
           "categories": "Concerts, Learning & Engagement",
           "url": "https://appellcenter.org/show/york-county-student-music-festival/",
@@ -1186,9 +1186,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"891\",\"series\":\"https://appellcenter.org/show/york-county-student-music-festival/\",\"title\":\"YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13\",\"description\":\"\",\"categories\":\"Concerts, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/york-county-student-music-festival/\",\"location\":\"Capitol Theatre, 50 N George St, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1802559600,\"end\":1802559600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Student-Music-Festival-202526.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"capitol theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/york-county-student-music-festival/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1796690100.81787,
+      "sequence": 1,
+      "signature": "{\"title\":\"YORK COUNTY STUDENT MUSIC FESTIVAL 2027\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"891\",\"series\":\"https://appellcenter.org/show/york-county-student-music-festival/\",\"title\":\"YORK COUNTY STUDENT MUSIC FESTIVAL 2027\",\"description\":\"\",\"categories\":\"Concerts, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/york-county-student-music-festival/\",\"location\":\"Capitol Theatre, 50 N George St, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1802559600,\"end\":1802559600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Student-Music-Festival-202526.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"capitol theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/york-county-student-music-festival/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-1d98e0d238da7c7898c342a87ee0d892": {
       "source": "Appell Center",
@@ -1722,7 +1722,7 @@
       "url": "https://www.openstagehbg.com/shows/emmetotter27",
       "description": "Now - Dec 23",
       "categories": "",
-      "start": 1795928400,
+      "start": 1796619600,
       "end": 1798088399,
       "location": "Open Stage",
       "price": "Not supplied by this source; check event details",
@@ -1749,7 +1749,7 @@
           "url": "https://www.openstagehbg.com/shows/emmetotter27",
           "description": "Now - Dec 23",
           "categories": "",
-          "start": 1795928400,
+          "start": 1796619600,
           "end": 1798088399,
           "location": "Open Stage",
           "price": "Not supplied by this source; check event details",
@@ -1769,9 +1769,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Emmet Otter's Jug-Band Christmas\",\"description\":\"Now - Dec 23\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"series\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"title\":\"Emmet Otter's Jug-Band Christmas\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\",\"description\":\"Now - Dec 23\",\"categories\":\"\",\"start\":1795928400,\"end\":1798088399,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1796690100.81787,
+      "sequence": 1,
+      "signature": "{\"title\":\"Emmet Otter's Jug-Band Christmas\",\"description\":\"Now - Dec 23\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"series\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"title\":\"Emmet Otter's Jug-Band Christmas\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\",\"description\":\"Now - Dec 23\",\"categories\":\"\",\"start\":1796619600,\"end\":1798088399,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-78737e98a9fb51aec44d222711733602": {
       "source": "Open Stage",
@@ -3960,7 +3960,7 @@
       "source_id": "23971",
       "series": "https://yorksymphony.org/event/beethovens-ninth/",
       "title": "Beethoven’s Ninth: A Legacy of Joy",
-      "description": "[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Kelly Guerra Mezzo-Soprano A versatile and passionate performer, Guerra has emerged as a compelling and influential presence on the operatic stage. Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]",
+      "description": "[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Laura Zahn​ Mezzo-Soprano Praised for her “warm, voluptuous voice” Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” global_colors_info=”{}”] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]",
       "categories": "Classical Series",
       "url": "https://yorksymphony.org/event/beethovens-ninth/",
       "location": "Appell Center",
@@ -3990,7 +3990,7 @@
           "source_id": "23971",
           "series": "https://yorksymphony.org/event/beethovens-ninth/",
           "title": "Beethoven’s Ninth: A Legacy of Joy",
-          "description": "[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Kelly Guerra Mezzo-Soprano A versatile and passionate performer, Guerra has emerged as a compelling and influential presence on the operatic stage. Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]",
+          "description": "[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Laura Zahn​ Mezzo-Soprano Praised for her “warm, voluptuous voice” Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” global_colors_info=”{}”] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]",
           "categories": "Classical Series",
           "url": "https://yorksymphony.org/event/beethovens-ninth/",
           "location": "Appell Center",
@@ -4016,9 +4016,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Beethoven’s Ninth: A Legacy of Joy\",\"description\":\"[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Kelly Guerra Mezzo-Soprano A versatile and passionate performer, Guerra has emerged as a compelling and influential presence on the operatic stage. Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]\",\"occurrences\":[{\"source\":\"York Symphony Orchestra\",\"source_id\":\"23971\",\"series\":\"https://yorksymphony.org/event/beethovens-ninth/\",\"title\":\"Beethoven’s Ninth: A Legacy of Joy\",\"description\":\"[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Kelly Guerra Mezzo-Soprano A versatile and passionate performer, Guerra has emerged as a compelling and influential presence on the operatic stage. Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]\",\"categories\":\"Classical Series\",\"url\":\"https://yorksymphony.org/event/beethovens-ninth/\",\"location\":\"Appell Center\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1810423800,\"end\":1810431000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://yorksymphony.org/wp-content/uploads/2026/02/YSO-2627-Classical-6-Beethoven-9-1500x1000-2.jpg\",\"arts_role\":\"company\",\"interest\":\"Selected direct source: York Symphony Orchestra\",\"venue_key\":\"appell center\"}],\"sources\":[{\"name\":\"York Symphony Orchestra\",\"url\":\"https://yorksymphony.org/event/beethovens-ninth/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1796690100.81787,
+      "sequence": 1,
+      "signature": "{\"title\":\"Beethoven’s Ninth: A Legacy of Joy\",\"description\":\"[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Laura Zahn​ Mezzo-Soprano Praised for her “warm, voluptuous voice” Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” global_colors_info=”{}”] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]\",\"occurrences\":[{\"source\":\"York Symphony Orchestra\",\"source_id\":\"23971\",\"series\":\"https://yorksymphony.org/event/beethovens-ninth/\",\"title\":\"Beethoven’s Ninth: A Legacy of Joy\",\"description\":\"[et_pb_section fb_built=”1″ admin_label=”section” _builder_version=”4.21.0″ custom_margin=”0px||0px||true|false” custom_padding=”0px||0px||true|false” global_colors_info=”{}”][et_pb_row column_structure=”1_3,1_3,1_3″ make_equal=”on” admin_label=”row” module_id=”concert-details” _builder_version=”4.21.0″ background_size=”initial” background_position=”top_left” background_repeat=”repeat” width=”100%” max_width=”100%” global_colors_info=”{}”][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” custom_padding_tablet=”25px|25px|25px|25px|true|true” custom_padding_phone=”25px|25px|25px|25px|true|true” custom_padding_last_edited=”off|phone” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Location” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Location Appell Center for the Performing Arts: Strand Theater [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Date” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Date Saturday, May 15, 2027 7:30 PM EST [/et_pb_text][/et_pb_column][et_pb_column type=”1_3″ _builder_version=”4.16″ background_color=”#F0EFEF” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}” custom_padding__hover=”|||”][et_pb_text admin_label=”Duration” _builder_version=”4.27.5″ _module_preset=”default” text_font_size=”18px” custom_padding=”25px|25px|25px|25px|true|true” text_orientation_tablet=”center” text_orientation_phone=”center” text_orientation_last_edited=”on|phone” global_colors_info=”{}”] Duration 2 Hours Intermission [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.27.5″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Programming” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Programming In a stunning program, the YSO concludes its year-long celebration of Ludwig von Beethoven with a full-circle event: Beethoven’s First and Ninth Symphonies on one program. The German indulged his innovative spirit when creating his First Symphony, which is renowned for announcing its author’s originality. The York Symphony Orchestra and Chorus join together to perform Beethoven’s final masterpiece, the Ninth Symphony. The work’s enduring grandeur continues to inspire generations of music lovers and stands as a testament to the power of music to unite and inspire. [/et_pb_text][et_pb_text admin_label=”Program Notes” _builder_version=”4.27.5″ _module_preset=”default” link_text_color=”#F47B20″ header_6_text_color=”#666666″ global_colors_info=”{}”] LUDWIG VAN BEETHOVEN Symphony No. 1 in C Major, Op. 21 LUDWIG VAN BEETHOVEN Symphony No. 9 in D Minor, Op. 125 [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_margin=”||0px||false|false” custom_padding=”50px||0px||false|false” border_width_top=”1px” border_color_top=”#efefef” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artists” _builder_version=”4.23.1″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Artists [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_2,1_2″ use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”||50px||false|false” border_width_bottom=”1px” border_color_bottom=”#efefef” global_colors_info=”{}”][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Lawrence Golan Conductor Lawrence Golan is in high demand across the United States and internationally. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.5″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Saane Halaholo Soprano Quickly gaining recognition as an exciting, full lyric voice Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Laura Zahn​ Mezzo-Soprano Praised for her “warm, voluptuous voice” Read Bio >> [/et_pb_text][/et_pb_column][et_pb_column type=”1_2″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] York Symphony Chorus [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Carlos Casilla-Nova Chorusmaster His work has been praised by many, including the Pennsylvania Chapter of the American Choral Directors. Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” global_colors_info=”{}”] Eric Botto Tenor Known for his vocal and dramatic versatility across an expansive range of repertoire Read Bio >> [/et_pb_text][et_pb_text admin_label=”Artist” _builder_version=”4.27.8″ _module_preset=”default” link_option_url_new_window=”on” hover_enabled=”0″ global_colors_info=”{}” sticky_enabled=”0″] Edward Vogel Bass Recognized as a sensitive, versatile performer with a voice described as “velvet-toned” Read Bio >> [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row column_structure=”1_4,1_4,1_4,1_4″ disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||||false|false” global_colors_info=”{}”][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2024/07/Rollman_V2.png” title_text=”Rollman_V2″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Season Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Season Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2026/02/GIG-75thAniv-Logo_GIG-75-scaled.png” title_text=”GIG-75thAniv-Logo_GIG-75″ align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Classical Series Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Classical Series Sponsor[/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2022/01/Community-CGA.png” title_text=”Community-CGA” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Concert Sponsor” _builder_version=”4.16″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”]Concert Sponsor [/et_pb_text][/et_pb_column][et_pb_column type=”1_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_image src=”https://yorksymphony.org/wp-content/uploads/2025/02/Hartman-e1753457514224.png” title_text=”Hartman” align=”center” disabled_on=”off|off|off” admin_label=”Sponsor” _builder_version=”4.27.7″ _module_preset=”default” filter_saturate=”0%” filter_opacity=”65%” global_colors_info=”{}”][/et_pb_image][et_pb_text disabled_on=”off|off|off” admin_label=”Guest Artist Sponsor” _builder_version=”4.27.7″ _module_preset=”default” text_font_size=”14px” text_orientation=”center” global_colors_info=”{}”] Guest Artist Sponsor [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row admin_label=”Pre- concert talk Row” _builder_version=”4.21.0″ _module_preset=”default” width=”100%” collapsed=”off” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Pre-Concert Talk” _builder_version=”4.21.0″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] Pre-Concert Talk [/et_pb_text][et_pb_text admin_label=”Content” _builder_version=”4.27.8″ _module_preset=”default” global_colors_info=”{}”] On the night of classical concerts, Pre-Concert Talks will take place from the front of the Appell Center’s Strand Theatre stage at 6:30-7PM. Admission is free for all ticket holders. The York Symphony’s Assistant Conductor will take you on an enlightening journey of the forthcoming concert. We look forward to seeing you! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row disabled_on=”off|off|off” _builder_version=”4.21.0″ _module_preset=”default” background_color=”#F0EFEF” width=”100%” max_width=”100%” custom_margin=”50px||||false|false” custom_padding=”35px|35px|35px|35px|true|true” border_radii=”on|25px|25px|25px|25px” saved_tabs=”all” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_margin=”||0px||false|false” custom_padding=”||0px||false|false” global_colors_info=”{}”] Digital Access Instructions [/et_pb_text][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Purchase a digital ticket online through your Appell Center account. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]You will receive an email with a link to access the digital concert the next day (Sunday) at 10am. [/et_pb_blurb][et_pb_blurb use_icon=”on” font_icon=”$||divi||400″ _builder_version=”4.27.5″ _module_preset=”e50dfd13-e4ff-4b46-800e-f44505b69425″ global_colors_info=”{}”]Click on the link to enjoy the YSO from your home during the 60-hour concert access: Sunday at noon-Tuesday at midnight. [/et_pb_blurb][et_pb_text admin_label=”Digital Access” _builder_version=”4.27.5″ _module_preset=”default” custom_padding=”25px||||false|false” global_colors_info=”{}”] How to Access the Digital Concert on a Smart TV Step 1 Click the link from your confirmation email on a computer, tablet or smart phone and add this video to your YouTube account’s “Watch Later” list. Step 2 Go to the YouTube app on your Smart TV. Go to your “Watch Later” list and choose the digital concert. Sit back and enjoy the concert! [/et_pb_text][/et_pb_column][/et_pb_row][et_pb_row use_custom_gutter=”on” gutter_width=”4″ _builder_version=”4.16″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||false|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Digital Program Book” _builder_version=”4.27.7″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”] 2026-27 Digital Program Book [/et_pb_text][et_pb_code disabled_on=”off|off|off” admin_label=”Digital Program Book Shortcode” _builder_version=”4.27.7″ _module_preset=”default” border_radii=”on|25px|25px|25px|25px” global_colors_info=”{}”] [et_pb_line_break_holder] [/et_pb_code][/et_pb_column][/et_pb_row][et_pb_row _builder_version=”4.23.1″ _module_preset=”default” width=”100%” max_width=”100%” custom_padding=”50px||50px||true|false” global_colors_info=”{}”][et_pb_column type=”4_4″ _builder_version=”4.16″ _module_preset=”default” global_colors_info=”{}”][et_pb_text admin_label=”Notice” _builder_version=”4.27.5″ _module_preset=”default” header_6_text_color=”#455560″ global_colors_info=”{}”]Guest artist, time, date, location, seat, and program, and digital access subject to change without notice. [/et_pb_text][/et_pb_column][/et_pb_row][/et_pb_section]\",\"categories\":\"Classical Series\",\"url\":\"https://yorksymphony.org/event/beethovens-ninth/\",\"location\":\"Appell Center\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1810423800,\"end\":1810431000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://yorksymphony.org/wp-content/uploads/2026/02/YSO-2627-Classical-6-Beethoven-9-1500x1000-2.jpg\",\"arts_role\":\"company\",\"interest\":\"Selected direct source: York Symphony Orchestra\",\"venue_key\":\"appell center\"}],\"sources\":[{\"name\":\"York Symphony Orchestra\",\"url\":\"https://yorksymphony.org/event/beethovens-ninth/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-5d8d6971b291ab245465b2974d5635ba": {
       "source": "Harrisburg Symphony Orchestra",
@@ -5177,7 +5177,7 @@
       "series": "https://keystonetheatrics.com/2027season/ the 25th annual putnam county spelling bee",
       "title": "The 25th Annual Putnam County Spelling Bee",
       "url": "https://keystonetheatrics.com/2027season/",
-      "description": "April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 3, 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070",
+      "description": "April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070",
       "categories": "",
       "start": 1806552000,
       "end": 1807415999,
@@ -5204,7 +5204,7 @@
           "series": "https://keystonetheatrics.com/2027season/ the 25th annual putnam county spelling bee",
           "title": "The 25th Annual Putnam County Spelling Bee",
           "url": "https://keystonetheatrics.com/2027season/",
-          "description": "April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 3, 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070",
+          "description": "April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070",
           "categories": "",
           "start": 1806552000,
           "end": 1807415999,
@@ -5226,9 +5226,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"The 25th Annual Putnam County Spelling Bee\",\"description\":\"April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 3, 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070\",\"occurrences\":[{\"source\":\"Keystone Theatrics\",\"source_id\":\"https://keystonetheatrics.com/2027season/ the 25th annual putnam county spelling bee\",\"series\":\"https://keystonetheatrics.com/2027season/ the 25th annual putnam county spelling bee\",\"title\":\"The 25th Annual Putnam County Spelling Bee\",\"url\":\"https://keystonetheatrics.com/2027season/\",\"description\":\"April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 3, 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070\",\"categories\":\"\",\"start\":1806552000,\"end\":1807415999,\"location\":\"West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Keystone Theatrics\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"Keystone Theatrics\",\"url\":\"https://keystonetheatrics.com/2027season/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1796690100.81787,
+      "sequence": 1,
+      "signature": "{\"title\":\"The 25th Annual Putnam County Spelling Bee\",\"description\":\"April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070\",\"occurrences\":[{\"source\":\"Keystone Theatrics\",\"source_id\":\"https://keystonetheatrics.com/2027season/ the 25th annual putnam county spelling bee\",\"series\":\"https://keystonetheatrics.com/2027season/ the 25th annual putnam county spelling bee\",\"title\":\"The 25th Annual Putnam County Spelling Bee\",\"url\":\"https://keystonetheatrics.com/2027season/\",\"description\":\"April 1, 2, 3, 8, 9, 10, 2027 at 7:00 PM April 4, 10, 2027 at 1:00 PM Performances will take place at the West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070\",\"categories\":\"\",\"start\":1806552000,\"end\":1807415999,\"location\":\"West Shore Theatre, 317 Bridge Street, New Cumberland, PA 17070\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Keystone Theatrics\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"Keystone Theatrics\",\"url\":\"https://keystonetheatrics.com/2027season/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-596b97b94069c01db8d944569e7fded0": {
       "source": "Keystone Theatrics",
@@ -6527,6 +6527,856 @@
       "updated_at": 1796584840.85268,
       "sequence": 0,
       "signature": "{\"title\":\"Jay Leno\",\"description\":\"Jay Leno 3/6/2027 7:30 PM pin iconHershey Theatre Tickets for Jay Leno on 3/6/2027 Info about Jay Leno on 3/6/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/ jay leno\",\"title\":\"Jay Leno\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/\",\"description\":\"Jay Leno 3/6/2027 7:30 PM pin iconHershey Theatre Tickets for Jay Leno on 3/6/2027 Info about Jay Leno on 3/6/2027\",\"categories\":\"\",\"start\":1804309200,\"end\":1804395599,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-634eeb33f9f34190b88763af8b521885": {
+      "source": "Appell Center",
+      "source_id": "6781",
+      "series": "https://appellcenter.org/show/extremity-reunion/",
+      "title": "EXTREMITY REUNION: Celebrating 40 Years",
+      "description": "",
+      "categories": "Concerts",
+      "url": "https://appellcenter.org/show/extremity-reunion/",
+      "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800824400,
+      "end": 1800824400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/Extremity-40th.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "capitol theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-634eeb33f9f34190b88763af8b521885",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/extremity-reunion/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "6781",
+          "series": "https://appellcenter.org/show/extremity-reunion/",
+          "title": "EXTREMITY REUNION: Celebrating 40 Years",
+          "description": "",
+          "categories": "Concerts",
+          "url": "https://appellcenter.org/show/extremity-reunion/",
+          "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800824400,
+          "end": 1800824400,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/Extremity-40th.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "capitol theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/extremity-reunion/"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"EXTREMITY REUNION: Celebrating 40 Years\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6781\",\"series\":\"https://appellcenter.org/show/extremity-reunion/\",\"title\":\"EXTREMITY REUNION: Celebrating 40 Years\",\"description\":\"\",\"categories\":\"Concerts\",\"url\":\"https://appellcenter.org/show/extremity-reunion/\",\"location\":\"Capitol Theatre, 50 N George St, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800824400,\"end\":1800824400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Extremity-40th.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"capitol theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/extremity-reunion/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-7336a11ddc1452e7dbd9b810f886acf7": {
+      "source": "Appell Center",
+      "source_id": "2798",
+      "series": "https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/",
+      "title": "MONDAY NIGHT IMPROV CLASS with Chris Myers",
+      "description": "",
+      "categories": "Learning & Engagement",
+      "url": "https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/",
+      "location": "The Studio, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800918000,
+      "end": 1800918000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/cropped-DO8A0828-scaled.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "the studio",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-7336a11ddc1452e7dbd9b810f886acf7",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "2798",
+          "series": "https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/",
+          "title": "MONDAY NIGHT IMPROV CLASS with Chris Myers",
+          "description": "",
+          "categories": "Learning & Engagement",
+          "url": "https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800918000,
+          "end": 1800918000,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/cropped-DO8A0828-scaled.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"MONDAY NIGHT IMPROV CLASS with Chris Myers\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"2798\",\"series\":\"https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/\",\"title\":\"MONDAY NIGHT IMPROV CLASS with Chris Myers\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800918000,\"end\":1800918000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/cropped-DO8A0828-scaled.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-f900ff785de9c0811357dcac5df7da0c": {
+      "source": "Appell Center",
+      "source_id": "3666",
+      "series": "https://appellcenter.org/show/monday-night-scene-study/",
+      "title": "MONDAY NIGHT ACTING CLASS with Ángel Nuñez",
+      "description": "",
+      "categories": "Learning & Engagement",
+      "url": "https://appellcenter.org/show/monday-night-scene-study/",
+      "location": "West Classroom, 50 N. George Street, York, PA, 17401",
+      "organizers": [],
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800918000,
+      "end": 1800918000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/02.24.25_Improv_Class_Performance_JPG_49_50-scaled-e1741359449793.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "west classroom",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-f900ff785de9c0811357dcac5df7da0c",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/monday-night-scene-study/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "3666",
+          "series": "https://appellcenter.org/show/monday-night-scene-study/",
+          "title": "MONDAY NIGHT ACTING CLASS with Ángel Nuñez",
+          "description": "",
+          "categories": "Learning & Engagement",
+          "url": "https://appellcenter.org/show/monday-night-scene-study/",
+          "location": "West Classroom, 50 N. George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800918000,
+          "end": 1800918000,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/02.24.25_Improv_Class_Performance_JPG_49_50-scaled-e1741359449793.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "west classroom"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/monday-night-scene-study/"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"MONDAY NIGHT ACTING CLASS with Ángel Nuñez\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"3666\",\"series\":\"https://appellcenter.org/show/monday-night-scene-study/\",\"title\":\"MONDAY NIGHT ACTING CLASS with Ángel Nuñez\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/monday-night-scene-study/\",\"location\":\"West Classroom, 50 N. George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800918000,\"end\":1800918000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/02.24.25_Improv_Class_Performance_JPG_49_50-scaled-e1741359449793.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"west classroom\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/monday-night-scene-study/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-b654dbdbad88a4fb1634dbf073bd9e4f": {
+      "source": "Appell Center",
+      "source_id": "2386",
+      "series": "https://appellcenter.org/show/adult-improv-class-with-chris-myers/",
+      "title": "ADULT IMPROV with Chris Myers",
+      "description": "",
+      "categories": "Learning & Engagement",
+      "url": "https://appellcenter.org/show/adult-improv-class-with-chris-myers/",
+      "location": "The Studio, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800925200,
+      "end": 1800925200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/5.12.25-Monday-Night-Improv-Final-Performance-Edited-24-scaled.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "the studio",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-b654dbdbad88a4fb1634dbf073bd9e4f",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/adult-improv-class-with-chris-myers/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "2386",
+          "series": "https://appellcenter.org/show/adult-improv-class-with-chris-myers/",
+          "title": "ADULT IMPROV with Chris Myers",
+          "description": "",
+          "categories": "Learning & Engagement",
+          "url": "https://appellcenter.org/show/adult-improv-class-with-chris-myers/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800925200,
+          "end": 1800925200,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/5.12.25-Monday-Night-Improv-Final-Performance-Edited-24-scaled.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/adult-improv-class-with-chris-myers/"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"ADULT IMPROV with Chris Myers\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"2386\",\"series\":\"https://appellcenter.org/show/adult-improv-class-with-chris-myers/\",\"title\":\"ADULT IMPROV with Chris Myers\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/adult-improv-class-with-chris-myers/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800925200,\"end\":1800925200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/5.12.25-Monday-Night-Improv-Final-Performance-Edited-24-scaled.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/adult-improv-class-with-chris-myers/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-d14f1ddb9f064b39a5f6be2db27e7ae4": {
+      "source": "Open Stage",
+      "source_id": "https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret",
+      "series": "https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret",
+      "title": "Court Street Cabaret",
+      "url": "https://www.openstagehbg.com/shows/court-street-cabaret",
+      "description": "Sun, Dec 27 at 6pm",
+      "categories": "",
+      "start": 1798347600,
+      "end": 1798433999,
+      "location": "Open Stage",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company",
+      "interest": "Selected direct source: Open Stage",
+      "venue_key": "open stage",
+      "arts_organization": "Open Stage",
+      "covered_company": true,
+      "id": "discovery-d14f1ddb9f064b39a5f6be2db27e7ae4",
+      "member_keys": [
+        "Open Stage|https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Open Stage",
+          "source_id": "https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret",
+          "series": "https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret",
+          "title": "Court Street Cabaret",
+          "url": "https://www.openstagehbg.com/shows/court-street-cabaret",
+          "description": "Sun, Dec 27 at 6pm",
+          "categories": "",
+          "start": 1798347600,
+          "end": 1798433999,
+          "location": "Open Stage",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "company",
+          "interest": "Selected direct source: Open Stage",
+          "venue_key": "open stage"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Open Stage",
+          "url": "https://www.openstagehbg.com/shows/court-street-cabaret"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"Court Street Cabaret\",\"description\":\"Sun, Dec 27 at 6pm\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret\",\"series\":\"https://www.openstagehbg.com/shows/court-street-cabaret court street cabaret\",\"title\":\"Court Street Cabaret\",\"url\":\"https://www.openstagehbg.com/shows/court-street-cabaret\",\"description\":\"Sun, Dec 27 at 6pm\",\"categories\":\"\",\"start\":1798347600,\"end\":1798433999,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/court-street-cabaret\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-cc91dda38ae83632f343d8c13b2a16bd": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018",
+      "series": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018",
+      "title": "Dr. Seuss’s The Grinch (2018)",
+      "url": "https://www.westshoretheatre.org/tickets/#grinch",
+      "description": "Dr. Seuss’s The Grinch (2018) Thursday, December 10 7 p.m. 7 p.m. Tickets",
+      "categories": "",
+      "start": 1796878800,
+      "end": 1796965199,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-cc91dda38ae83632f343d8c13b2a16bd",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018",
+          "series": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018",
+          "title": "Dr. Seuss’s The Grinch (2018)",
+          "url": "https://www.westshoretheatre.org/tickets/#grinch",
+          "description": "Dr. Seuss’s The Grinch (2018) Thursday, December 10 7 p.m. 7 p.m. Tickets",
+          "categories": "",
+          "start": 1796878800,
+          "end": 1796965199,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#grinch"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"Dr. Seuss’s The Grinch (2018)\",\"description\":\"Dr. Seuss’s The Grinch (2018) Thursday, December 10 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018\",\"series\":\"https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018\",\"title\":\"Dr. Seuss’s The Grinch (2018)\",\"url\":\"https://www.westshoretheatre.org/tickets/#grinch\",\"description\":\"Dr. Seuss’s The Grinch (2018) Thursday, December 10 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1796878800,\"end\":1796965199,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#grinch\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-357364ac3d9e1dcfa1d68e5c77ee624f": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#meet meet me in st louis",
+      "series": "https://www.westshoretheatre.org/tickets/#meet meet me in st louis",
+      "title": "Meet Me in St. Louis",
+      "url": "https://www.westshoretheatre.org/tickets/#meet",
+      "description": "Meet Me in St. Louis Monday, December 14 Tickets",
+      "categories": "",
+      "start": 1797224400,
+      "end": 1797310799,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-357364ac3d9e1dcfa1d68e5c77ee624f",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#meet meet me in st louis"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#meet meet me in st louis",
+          "series": "https://www.westshoretheatre.org/tickets/#meet meet me in st louis",
+          "title": "Meet Me in St. Louis",
+          "url": "https://www.westshoretheatre.org/tickets/#meet",
+          "description": "Meet Me in St. Louis Monday, December 14 Tickets",
+          "categories": "",
+          "start": 1797224400,
+          "end": 1797310799,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#meet"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"Meet Me in St. Louis\",\"description\":\"Meet Me in St. Louis Monday, December 14 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#meet meet me in st louis\",\"series\":\"https://www.westshoretheatre.org/tickets/#meet meet me in st louis\",\"title\":\"Meet Me in St. Louis\",\"url\":\"https://www.westshoretheatre.org/tickets/#meet\",\"description\":\"Meet Me in St. Louis Monday, December 14 Tickets\",\"categories\":\"\",\"start\":1797224400,\"end\":1797310799,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#meet\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-35c7ed1149438b8f5d256983c7595dff": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#bishops the bishops wife",
+      "series": "https://www.westshoretheatre.org/tickets/#bishops the bishops wife",
+      "title": "The Bishop’s Wife",
+      "url": "https://www.westshoretheatre.org/tickets/#bishops",
+      "description": "The Bishop’s Wife Tuesday, December 15 Tickets",
+      "categories": "",
+      "start": 1797310800,
+      "end": 1797397199,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-35c7ed1149438b8f5d256983c7595dff",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#bishops the bishops wife"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#bishops the bishops wife",
+          "series": "https://www.westshoretheatre.org/tickets/#bishops the bishops wife",
+          "title": "The Bishop’s Wife",
+          "url": "https://www.westshoretheatre.org/tickets/#bishops",
+          "description": "The Bishop’s Wife Tuesday, December 15 Tickets",
+          "categories": "",
+          "start": 1797310800,
+          "end": 1797397199,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#bishops"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"The Bishop’s Wife\",\"description\":\"The Bishop’s Wife Tuesday, December 15 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#bishops the bishops wife\",\"series\":\"https://www.westshoretheatre.org/tickets/#bishops the bishops wife\",\"title\":\"The Bishop’s Wife\",\"url\":\"https://www.westshoretheatre.org/tickets/#bishops\",\"description\":\"The Bishop’s Wife Tuesday, December 15 Tickets\",\"categories\":\"\",\"start\":1797310800,\"end\":1797397199,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#bishops\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-c57dfb98f4aa7aaccff5d7c4bd0506cc": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#white white christmas",
+      "series": "https://www.westshoretheatre.org/tickets/#white white christmas",
+      "title": "White Christmas",
+      "url": "https://www.westshoretheatre.org/tickets/#white",
+      "description": "White Christmas Wednesday, December 16 Tickets",
+      "categories": "",
+      "start": 1797397200,
+      "end": 1797483599,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-c57dfb98f4aa7aaccff5d7c4bd0506cc",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#white white christmas"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#white white christmas",
+          "series": "https://www.westshoretheatre.org/tickets/#white white christmas",
+          "title": "White Christmas",
+          "url": "https://www.westshoretheatre.org/tickets/#white",
+          "description": "White Christmas Wednesday, December 16 Tickets",
+          "categories": "",
+          "start": 1797397200,
+          "end": 1797483599,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#white"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"White Christmas\",\"description\":\"White Christmas Wednesday, December 16 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#white white christmas\",\"series\":\"https://www.westshoretheatre.org/tickets/#white white christmas\",\"title\":\"White Christmas\",\"url\":\"https://www.westshoretheatre.org/tickets/#white\",\"description\":\"White Christmas Wednesday, December 16 Tickets\",\"categories\":\"\",\"start\":1797397200,\"end\":1797483599,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#white\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-99a5d111714f3bc68dff58ccb2967b06": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#polar the polar express pajama party",
+      "series": "https://www.westshoretheatre.org/tickets/#polar the polar express pajama party",
+      "title": "The Polar Express Pajama Party",
+      "url": "https://www.westshoretheatre.org/tickets/#polar",
+      "description": "The Polar Express Pajama Party Friday, December 18 7 p.m. 7 p.m. Tickets",
+      "categories": "",
+      "start": 1797570000,
+      "end": 1797656399,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-99a5d111714f3bc68dff58ccb2967b06",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#polar the polar express pajama party"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#polar the polar express pajama party",
+          "series": "https://www.westshoretheatre.org/tickets/#polar the polar express pajama party",
+          "title": "The Polar Express Pajama Party",
+          "url": "https://www.westshoretheatre.org/tickets/#polar",
+          "description": "The Polar Express Pajama Party Friday, December 18 7 p.m. 7 p.m. Tickets",
+          "categories": "",
+          "start": 1797570000,
+          "end": 1797656399,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#polar"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"The Polar Express Pajama Party\",\"description\":\"The Polar Express Pajama Party Friday, December 18 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#polar the polar express pajama party\",\"series\":\"https://www.westshoretheatre.org/tickets/#polar the polar express pajama party\",\"title\":\"The Polar Express Pajama Party\",\"url\":\"https://www.westshoretheatre.org/tickets/#polar\",\"description\":\"The Polar Express Pajama Party Friday, December 18 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1797570000,\"end\":1797656399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#polar\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-e6b95a9857f8794ad282012f909c6de6": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing",
+      "series": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing",
+      "title": "Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing",
+      "url": "https://www.westshoretheatre.org/tickets/#grinch",
+      "description": "Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing Saturday, December 19 1 p.m. 1 p.m. Tickets",
+      "categories": "",
+      "start": 1797656400,
+      "end": 1797742799,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-e6b95a9857f8794ad282012f909c6de6",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing",
+          "series": "https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing",
+          "title": "Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing",
+          "url": "https://www.westshoretheatre.org/tickets/#grinch",
+          "description": "Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing Saturday, December 19 1 p.m. 1 p.m. Tickets",
+          "categories": "",
+          "start": 1797656400,
+          "end": 1797742799,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#grinch"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing\",\"description\":\"Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing Saturday, December 19 1 p.m. 1 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing\",\"series\":\"https://www.westshoretheatre.org/tickets/#grinch dr seusss the grinch 2018 sensory friendly showing\",\"title\":\"Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing\",\"url\":\"https://www.westshoretheatre.org/tickets/#grinch\",\"description\":\"Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing Saturday, December 19 1 p.m. 1 p.m. Tickets\",\"categories\":\"\",\"start\":1797656400,\"end\":1797742799,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#grinch\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-b583ca26ede1fdc5cada988889bbd744": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary",
+      "series": "https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary",
+      "title": "It’s a Wonderful Life 80th Anniversary",
+      "url": "https://www.westshoretheatre.org/tickets/#wonderful",
+      "description": "It’s a Wonderful Life 80th Anniversary Saturday, December 19 4 p.m. 4 p.m. Tickets",
+      "categories": "",
+      "start": 1797656400,
+      "end": 1797742799,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-b583ca26ede1fdc5cada988889bbd744",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary",
+          "series": "https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary",
+          "title": "It’s a Wonderful Life 80th Anniversary",
+          "url": "https://www.westshoretheatre.org/tickets/#wonderful",
+          "description": "It’s a Wonderful Life 80th Anniversary Saturday, December 19 4 p.m. 4 p.m. Tickets",
+          "categories": "",
+          "start": 1797656400,
+          "end": 1797742799,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#wonderful"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"It’s a Wonderful Life 80th Anniversary\",\"description\":\"It’s a Wonderful Life 80th Anniversary Saturday, December 19 4 p.m. 4 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary\",\"series\":\"https://www.westshoretheatre.org/tickets/#wonderful its a wonderful life 80th anniversary\",\"title\":\"It’s a Wonderful Life 80th Anniversary\",\"url\":\"https://www.westshoretheatre.org/tickets/#wonderful\",\"description\":\"It’s a Wonderful Life 80th Anniversary Saturday, December 19 4 p.m. 4 p.m. Tickets\",\"categories\":\"\",\"start\":1797656400,\"end\":1797742799,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#wonderful\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-99539a8080402331a6e1b265a8889b6a": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#elf elf",
+      "series": "https://www.westshoretheatre.org/tickets/#elf elf",
+      "title": "Elf",
+      "url": "https://www.westshoretheatre.org/tickets/#elf",
+      "description": "Elf Saturday, December 19 7 p.m. 7 p.m. Tickets",
+      "categories": "",
+      "start": 1797656400,
+      "end": 1797742799,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-99539a8080402331a6e1b265a8889b6a",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#elf elf"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#elf elf",
+          "series": "https://www.westshoretheatre.org/tickets/#elf elf",
+          "title": "Elf",
+          "url": "https://www.westshoretheatre.org/tickets/#elf",
+          "description": "Elf Saturday, December 19 7 p.m. 7 p.m. Tickets",
+          "categories": "",
+          "start": 1797656400,
+          "end": 1797742799,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#elf"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"Elf\",\"description\":\"Elf Saturday, December 19 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#elf elf\",\"series\":\"https://www.westshoretheatre.org/tickets/#elf elf\",\"title\":\"Elf\",\"url\":\"https://www.westshoretheatre.org/tickets/#elf\",\"description\":\"Elf Saturday, December 19 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1797656400,\"end\":1797742799,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#elf\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-c6cc366fca55c9f5e9ce53058a91de3d": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#jumanji jumanji open world",
+      "series": "https://www.westshoretheatre.org/tickets/#jumanji jumanji open world",
+      "title": "Jumanji: Open World",
+      "url": "https://www.westshoretheatre.org/tickets/#jumanji",
+      "description": "Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets",
+      "categories": "",
+      "start": 1798174800,
+      "end": 1799384399,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-c6cc366fca55c9f5e9ce53058a91de3d",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#jumanji jumanji open world"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#jumanji jumanji open world",
+          "series": "https://www.westshoretheatre.org/tickets/#jumanji jumanji open world",
+          "title": "Jumanji: Open World",
+          "url": "https://www.westshoretheatre.org/tickets/#jumanji",
+          "description": "Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets",
+          "categories": "",
+          "start": 1798174800,
+          "end": 1799384399,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#jumanji"
+        }
+      ],
+      "first_seen": 1796690100.81787,
+      "updated_at": 1796690100.81787,
+      "sequence": 0,
+      "signature": "{\"title\":\"Jumanji: Open World\",\"description\":\"Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#jumanji jumanji open world\",\"series\":\"https://www.westshoretheatre.org/tickets/#jumanji jumanji open world\",\"title\":\"Jumanji: Open World\",\"url\":\"https://www.westshoretheatre.org/tickets/#jumanji\",\"description\":\"Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets\",\"categories\":\"\",\"start\":1798174800,\"end\":1799384399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#jumanji\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

@@ -9,7 +9,7 @@
       <title>🎭 Performing Arts Season Grid</title>
       <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html</link>
       <guid isPermaLink="false">lancaster:performing-arts-west-season-grid</guid>
-      <pubDate>Sun, 06 Dec 2026 19:20:40 +0000</pubDate>
+      <pubDate>Tue, 08 Dec 2026 00:35:00 +0000</pubDate>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
@@ -43,13 +43,7 @@
             </ul>
           </td>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
-            <ul style="margin:0; padding-left:1em;">
-              <li>
-                <a href="https://keystonetheatrics.com/2026season/">Miracle on 34th Street: A Live Musical Radio Play · Dec 3–6</a>
-              </li>
-            </ul>
-          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
@@ -62,10 +56,10 @@
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
             <ul style="margin:0; padding-left:1em;">
               <li>
-                <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Nov 29–Dec 23</a>
+                <a href="https://www.openstagehbg.com/shows/whosholiday27">Who's Holiday · Dec 3–22</a>
               </li>
               <li>
-                <a href="https://www.openstagehbg.com/shows/whosholiday27">Who's Holiday · Dec 3–22</a>
+                <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Dec 7–23</a>
               </li>
               <li>
                 <a href="https://www.openstagehbg.com/shows/efflive">EFF Live! · Dec 8</a>
@@ -75,6 +69,9 @@
               </li>
               <li>
                 <a href="https://www.openstagehbg.com/shows/barpg">BaRPG · Dec 26</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/court-street-cabaret">Court Street Cabaret · Dec 27</a>
               </li>
             </ul>
           </td>
@@ -793,7 +790,7 @@
 ]]></description>
     </item>
     <item>
-      <title>Feb 13, 2027 — 📍 Appell Center · YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13</title>
+      <title>Feb 13, 2027 — 📍 Appell Center · YORK COUNTY STUDENT MUSIC FESTIVAL 2027</title>
       <link>https://appellcenter.org/show/york-county-student-music-festival/</link>
       <guid isPermaLink="false">lancaster:discovery-06c3e819947300885b776d449344861f</guid>
       <pubDate>Fri, 13 Nov 2026 23:00:00 +0000</pubDate>
@@ -802,7 +799,7 @@
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
-    <img src="https://appellcenter.org/wp-content/uploads/Student-Music-Festival-202526.jpg" alt="Poster for YORK COUNTY STUDENT MUSIC FESTIVAL 2027 – ACCEPTING SUBMISSIONS THROUGH 11/13"/>
+    <img src="https://appellcenter.org/wp-content/uploads/Student-Music-Festival-202526.jpg" alt="Poster for YORK COUNTY STUDENT MUSIC FESTIVAL 2027"/>
   </p>
   <p>Events: Feb 13, 2027</p>
   <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
@@ -1007,6 +1004,106 @@
   </p>
   <p>Matched interests: Selected direct source: Hershey Theatre</p>
   <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 25, 2027 — 📍 Appell Center · ADULT IMPROV with Chris Myers</title>
+      <link>https://appellcenter.org/show/adult-improv-class-with-chris-myers/</link>
+      <guid isPermaLink="false">lancaster:discovery-b654dbdbad88a4fb1634dbf073bd9e4f</guid>
+      <pubDate>Mon, 26 Oct 2026 01:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/5.12.25-Monday-Night-Improv-Final-Performance-Edited-24-scaled.jpg" alt="Poster for ADULT IMPROV with Chris Myers"/>
+  </p>
+  <p>Events: Jan 25, 2027</p>
+  <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 25, 2027 · 08:00 PM EST – 08:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/adult-improv-class-with-chris-myers/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 25, 2027 — 📍 Appell Center · MONDAY NIGHT ACTING CLASS with Ángel Nuñez</title>
+      <link>https://appellcenter.org/show/monday-night-scene-study/</link>
+      <guid isPermaLink="false">lancaster:discovery-f900ff785de9c0811357dcac5df7da0c</guid>
+      <pubDate>Sun, 25 Oct 2026 23:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/02.24.25_Improv_Class_Performance_JPG_49_50-scaled-e1741359449793.jpg" alt="Poster for MONDAY NIGHT ACTING CLASS with Ángel Nuñez"/>
+  </p>
+  <p>Events: Jan 25, 2027</p>
+  <p>Location: West Classroom, 50 N. George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 25, 2027 · 06:00 PM EST – 06:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/monday-night-scene-study/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 25, 2027 — 📍 Appell Center · MONDAY NIGHT IMPROV CLASS with Chris Myers</title>
+      <link>https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/</link>
+      <guid isPermaLink="false">lancaster:discovery-7336a11ddc1452e7dbd9b810f886acf7</guid>
+      <pubDate>Sun, 25 Oct 2026 23:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/cropped-DO8A0828-scaled.jpg" alt="Poster for MONDAY NIGHT IMPROV CLASS with Chris Myers"/>
+  </p>
+  <p>Events: Jan 25, 2027</p>
+  <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 25, 2027 · 06:00 PM EST – 06:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Jan 24, 2027 — 📍 Appell Center · EXTREMITY REUNION: Celebrating 40 Years</title>
+      <link>https://appellcenter.org/show/extremity-reunion/</link>
+      <guid isPermaLink="false">lancaster:discovery-634eeb33f9f34190b88763af8b521885</guid>
+      <pubDate>Sat, 24 Oct 2026 21:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Extremity-40th.jpg" alt="Poster for EXTREMITY REUNION: Celebrating 40 Years"/>
+  </p>
+  <p>Events: Jan 24, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Jan 24, 2027 · 04:00 PM EST – 04:00 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/extremity-reunion/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>
@@ -1227,6 +1324,29 @@
 ]]></description>
     </item>
     <item>
+      <title>Dec 25, 2026 to Jan 07, 2027 — 📍 West Shore Theatre · Jumanji: Open World</title>
+      <link>https://www.westshoretheatre.org/tickets/#jumanji</link>
+      <guid isPermaLink="false">lancaster:discovery-c6cc366fca55c9f5e9ce53058a91de3d</guid>
+      <pubDate>Thu, 08 Oct 2026 04:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Dec 25, 2026 to Jan 07, 2027</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Dec 25, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#jumanji">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Dec 31, 2026 — 📍 West Shore Theatre · Countdown to Noon with The Artificial Wizards</title>
       <link>https://www.westshoretheatre.org/tickets/#wizards</link>
       <guid isPermaLink="false">lancaster:discovery-f1049a0d2afd400ed8f1d6e68a51d84c</guid>
@@ -1338,6 +1458,72 @@
 ]]></description>
     </item>
     <item>
+      <title>Dec 19, 2026 — 📍 West Shore Theatre · Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing</title>
+      <link>https://www.westshoretheatre.org/tickets/#grinch</link>
+      <guid isPermaLink="false">lancaster:discovery-e6b95a9857f8794ad282012f909c6de6</guid>
+      <pubDate>Sat, 19 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 19, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing Saturday, December 19 1 p.m. 1 p.m. Tickets</p>
+  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#grinch">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 19, 2026 — 📍 West Shore Theatre · It’s a Wonderful Life 80th Anniversary</title>
+      <link>https://www.westshoretheatre.org/tickets/#wonderful</link>
+      <guid isPermaLink="false">lancaster:discovery-b583ca26ede1fdc5cada988889bbd744</guid>
+      <pubDate>Sat, 19 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 19, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>It’s a Wonderful Life 80th Anniversary Saturday, December 19 4 p.m. 4 p.m. Tickets</p>
+  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#wonderful">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 19, 2026 — 📍 West Shore Theatre · Elf</title>
+      <link>https://www.westshoretheatre.org/tickets/#elf</link>
+      <guid isPermaLink="false">lancaster:discovery-99539a8080402331a6e1b265a8889b6a</guid>
+      <pubDate>Sat, 19 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 19, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Elf Saturday, December 19 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#elf">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Dec 19, 2026 — 📍 Appell Center · ANTONIO’S IMAGINATION HOUR</title>
       <link>https://appellcenter.org/show/antonios-imagination-hour-4/</link>
       <guid isPermaLink="false">lancaster:discovery-78d9229b3ac83ede27b8473bdb126f8c</guid>
@@ -1410,6 +1596,28 @@
 ]]></description>
     </item>
     <item>
+      <title>Dec 18, 2026 — 📍 West Shore Theatre · The Polar Express Pajama Party</title>
+      <link>https://www.westshoretheatre.org/tickets/#polar</link>
+      <guid isPermaLink="false">lancaster:discovery-99a5d111714f3bc68dff58ccb2967b06</guid>
+      <pubDate>Fri, 18 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 18, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>The Polar Express Pajama Party Friday, December 18 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 18, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#polar">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Dec 17, 2026 — 📍 Appell Center · PUBLIC DISCO PORCH: The Longest Night</title>
       <link>https://appellcenter.org/show/public-disco-porch-longest-night/</link>
       <guid isPermaLink="false">lancaster:discovery-fe16d0e949f9efe70f37465236f6e683</guid>
@@ -1435,6 +1643,50 @@
 ]]></description>
     </item>
     <item>
+      <title>Dec 16, 2026 — 📍 West Shore Theatre · White Christmas</title>
+      <link>https://www.westshoretheatre.org/tickets/#white</link>
+      <guid isPermaLink="false">lancaster:discovery-c57dfb98f4aa7aaccff5d7c4bd0506cc</guid>
+      <pubDate>Wed, 16 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 16, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>White Christmas Wednesday, December 16 Tickets</p>
+  <p>Dec 16, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#white">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 15, 2026 — 📍 West Shore Theatre · The Bishop’s Wife</title>
+      <link>https://www.westshoretheatre.org/tickets/#bishops</link>
+      <guid isPermaLink="false">lancaster:discovery-35c7ed1149438b8f5d256983c7595dff</guid>
+      <pubDate>Tue, 15 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 15, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>The Bishop’s Wife Tuesday, December 15 Tickets</p>
+  <p>Dec 15, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#bishops">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Dec 15, 2026 — 📍 Appell Center · BEETLEJUICE – Glatfelter Insurance Broadway Series</title>
       <link>https://appellcenter.org/show/beetlejuice/</link>
       <guid isPermaLink="false">lancaster:discovery-4a17635cc31e05978d9172b4dc2bab99</guid>
@@ -1456,6 +1708,28 @@
   </p>
   <p>Matched interests: Selected direct source: Appell Center</p>
   <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 14, 2026 — 📍 West Shore Theatre · Meet Me in St. Louis</title>
+      <link>https://www.westshoretheatre.org/tickets/#meet</link>
+      <guid isPermaLink="false">lancaster:discovery-357364ac3d9e1dcfa1d68e5c77ee624f</guid>
+      <pubDate>Mon, 14 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 14, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Meet Me in St. Louis Monday, December 14 Tickets</p>
+  <p>Dec 14, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#meet">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>
@@ -1510,28 +1784,6 @@
 ]]></description>
     </item>
     <item>
-      <title>Dec 11, 2026 — 📍 West Shore Theatre · Jeff Krick, Jr. Returns for Christmas with Elvis</title>
-      <link>https://www.westshoretheatre.org/tickets/#elvis</link>
-      <guid isPermaLink="false">lancaster:discovery-a5363be551fc0786de5a1107e9f376c1</guid>
-      <pubDate>Fri, 11 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 11, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Jeff Krick, Jr. Returns for Christmas with Elvis Friday, December 11 7 p.m. 7 p.m. Tickets</p>
-  <p>Dec 11, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#elvis">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
       <title>Dec 09, 2026 to Dec 11, 2026 — 📍 Hershey Theatre · Mrs. Doubtfire</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/mrs-doubtfire/</link>
       <guid isPermaLink="false">lancaster:discovery-453517fa40cf3bdcc5159fd873aaca46</guid>
@@ -1551,6 +1803,28 @@
   </p>
   <p>Matched interests: Selected direct source: Hershey Theatre</p>
   <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 10, 2026 — 📍 West Shore Theatre · Dr. Seuss’s The Grinch (2018)</title>
+      <link>https://www.westshoretheatre.org/tickets/#grinch</link>
+      <guid isPermaLink="false">lancaster:discovery-cc91dda38ae83632f343d8c13b2a16bd</guid>
+      <pubDate>Thu, 10 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 10, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Dr. Seuss’s The Grinch (2018) Thursday, December 10 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 10, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#grinch">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>
@@ -1575,72 +1849,6 @@
     <a href="https://appellcenter.org/show/the-outlet-dec-26/">Details: Appell Center</a>
   </p>
   <p>Matched interests: Selected direct source: Appell Center</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 08, 2026 — 📍 West Shore Theatre · Harrisburg Jazz Collective</title>
-      <link>https://www.westshoretheatre.org/tickets/#jazz</link>
-      <guid isPermaLink="false">lancaster:discovery-733d962fd27401cb74e016d80f5446c4</guid>
-      <pubDate>Tue, 08 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 08, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Harrisburg Jazz Collective Tuesday, December 8 7 p.m. 7 p.m. Tickets</p>
-  <p>Dec 08, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#jazz">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 06, 2026 — 📍 Hershey Theatre · Straight No Chaser</title>
-      <link>https://www.hersheyentertainment.com/hershey-theatre/events/straight-no-chaser/</link>
-      <guid isPermaLink="false">lancaster:discovery-e7aa97639c24065063dca791240f5253</guid>
-      <pubDate>Sun, 06 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 06, 2026</p>
-  <p>Location: Hershey Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Straight No Chaser 12/6/2026 Times Vary pin iconHershey Theatre Tickets for Straight No Chaser on 12/6/2026 Info about Straight No Chaser on 12/6/2026</p>
-  <p>Dec 06, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/straight-no-chaser/">Details: Hershey Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: Hershey Theatre</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 06, 2026 — 📍 West Shore Theatre · Oxymorons Ugly Christmas Sweater Show</title>
-      <link>https://www.westshoretheatre.org/tickets/#oxy</link>
-      <guid isPermaLink="false">lancaster:discovery-290fa798c44c6347dddd1ec9ec0252ee</guid>
-      <pubDate>Sun, 06 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 06, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Oxymorons Ugly Christmas Sweater Show Sunday, December 6 7 p.m. 7 p.m. Tickets</p>
-  <p>Dec 06, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#oxy">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
   <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>

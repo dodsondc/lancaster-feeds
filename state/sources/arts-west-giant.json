@@ -1,5 +1,5 @@
 {
-  "checked_at": 1795992680.99287,
+  "checked_at": 1796690100.81787,
   "events": [
     {
       "source": "GIANT Center",
@@ -83,6 +83,24 @@
       "categories": "",
       "start": 1807848000,
       "end": 1807934399,
+      "location": "GIANT Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue"
+    },
+    {
+      "source": "GIANT Center",
+      "source_id": "https://www.hersheyentertainment.com/giant-center/events/chicago-and-styx/ chicago styx",
+      "series": "https://www.hersheyentertainment.com/giant-center/events/chicago-and-styx/ chicago styx",
+      "title": "Chicago & Styx",
+      "url": "https://www.hersheyentertainment.com/giant-center/events/chicago-and-styx/",
+      "description": "Chicago & Styx 7/18/2027 7:00 PM pin iconGIANT Center Tickets for Chicago & Styx on 7/18/2027 Info about Chicago & Styx on 7/18/2027",
+      "categories": "",
+      "start": 1815883200,
+      "end": 1815969599,
       "location": "GIANT Center",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
