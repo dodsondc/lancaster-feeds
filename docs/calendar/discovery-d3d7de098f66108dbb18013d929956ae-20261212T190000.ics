@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-d3d7de098f66108dbb18013d929956ae-20261212T190000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261210T013001Z
+LAST-MODIFIED:20261210T013001Z
+SEQUENCE:0
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:An Afternoon with Laura Singing at Thorn Hill Vineyards
+DESCRIPTION:Join Us for two hours of country heartache and timeless soft ro
+ ck classics\, performed A Capella\, by a local ingenue. Other Things To Do
+  in Lancaster\, PA for Adults Art Galleries Distilleries Escape Rooms Brew
+ eries Factory Tours Indoor Things To Do Massage and Spas Outdoor Things To
+  Do Shooting Ranges Theaters Wineries All Things To Do in Lancaster\n\nPri
+ ce: Not supplied by this calendar\; check event details\n\nSchedule listed
+ : Dec 12\, 2026 · 02:00 PM EST – 04:00 PM EST\n\nSchedule supplied by L
+ ancasterPA\n\nTimes converted from America/New_York to UTC for calendar co
+ mpatibility.\n\n\n\nRegistration: https://lancasterpa.com/events-calendar/
+ laura-thorn-hill-vineyards/\n\nAdding this calendar item does not register
+  you. Check the original listing for changes\; imported events do not auto
+ matically stay in sync.
+LOCATION:Thorn Hill Vineyard\, 1945 Fruitville Pike\, Lancaster\, PA\, 1760
+ 1
+URL:https://lancasterpa.com/events-calendar/laura-thorn-hill-vineyards/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

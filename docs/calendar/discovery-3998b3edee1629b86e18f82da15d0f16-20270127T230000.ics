@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-3998b3edee1629b86e18f82da15d0f16-20270127T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261210T013001Z
+LAST-MODIFIED:20261210T013001Z
+SEQUENCE:0
+DTSTART:20270127T230000Z
+DTEND:20270128T003000Z
+SUMMARY:Trivia Night at Thorn Hill Vineyards
+DESCRIPTION:We are having Trivia Night at the Thorn Hill Lancaster\, PA We 
+ are excited that Ellen Wylie is hosting this round of Trivia again! We wil
+ l have three rounds on different topics. At the end\, the first- and secon
+ d-place teams win prizes! No cover charge or fee to play! Open to the publ
+ ic\; bring friends and no need to rsvp! Other Things To Do in Lancaster\, 
+ PA for Adults Art Galleries Distilleries Escape Rooms Breweries Factory To
+ urs Indoor Things To Do Massage and Spas Outdoor Things To Do Shooting Ran
+ ges Theaters Wineries All Things To Do in Lancaster\n\nPrice: Not supplied
+  by this calendar\; check event details\n\nSchedule listed: Jan 27\, 2027 
+ · 06:00 PM EST – 07:30 PM EST\n\nSchedule supplied by LancasterPA\n\nTi
+ mes converted from America/New_York to UTC for calendar compatibility.\n\n
+ \n\nRegistration: https://lancasterpa.com/events-calendar/trivia-night-tho
+ rn-hill-vineyards/2027-01-27/\n\nAdding this calendar item does not regist
+ er you. Check the original listing for changes\; imported events do not au
+ tomatically stay in sync.
+LOCATION:Thorn Hill Vineyard\, 1945 Fruitville Pike\, Lancaster\, PA\, 1760
+ 1
+URL:https://lancasterpa.com/events-calendar/trivia-night-thorn-hill-vineyar
+ ds/2027-01-27/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

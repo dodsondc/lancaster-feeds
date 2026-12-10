@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-e5b60baf5c78f91fe3ed2a7cc9a3f407-20270115T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261210T013001Z
+LAST-MODIFIED:20261210T013001Z
+SEQUENCE:0
+DTSTART:20270115T230000Z
+DTEND:20270116T020000Z
+SUMMARY:Carl Kline is Playing at Thorn Hill Vineyards
+DESCRIPTION:Join us on Friday\, Jan 15th for live music with Carl Kline! Ca
+ rl Kline sings and plays acoustic versions of Classic Rock\, Country and o
+ riginal songs! Audiences sing along to memories from their youth\, as well
+  as more recent music! This event is open to the public with no cover char
+ ge. You may bring in your own food. Other Things To Do in Lancaster\, PA f
+ or Adults Art Galleries Distilleries Escape Rooms Breweries Factory Tours 
+ Indoor Things To Do Massage and Spas Outdoor Things To Do Shooting Ranges 
+ Theaters Wineries All Things To Do in Lancaster\n\nPrice: Not supplied by 
+ this calendar\; check event details\n\nSchedule listed: Jan 15\, 2027 · 0
+ 6:00 PM EST – 09:00 PM EST\n\nSchedule supplied by LancasterPA\n\nTimes 
+ converted from America/New_York to UTC for calendar compatibility.\n\n\n\n
+ Registration: https://lancasterpa.com/events-calendar/carl-kline-thorn-hil
+ l-vineyards/\n\nAdding this calendar item does not register you. Check the
+  original listing for changes\; imported events do not automatically stay 
+ in sync.
+LOCATION:Thorn Hill Vineyard\, 1945 Fruitville Pike\, Lancaster\, PA\, 1760
+ 1
+URL:https://lancasterpa.com/events-calendar/carl-kline-thorn-hill-vineyards
+ /
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
