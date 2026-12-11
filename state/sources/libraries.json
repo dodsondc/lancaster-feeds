@@ -1,167 +1,6 @@
 {
-  "checked_at": 1796866201.92235,
+  "checked_at": 1796963035.45171,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187749",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187749",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796911200,
-      "end": 1796940000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "146163",
-      "series": "https://calendar.lancasterlibraries.org/series/thursday-book-group-lancaster",
-      "title": "Thursday Book Group",
-      "description": "A book club for people who want to read (or re-read) the classics! Our Thursday Book Group focuses on literature that has stood the test of time and continues to be relevant. New members are welcome to join the discussion. 2026 Reading List January 8: Billy Budd, Sailor (1962 edition) by Herman Melville February 12: Our Mutual Friend by Charles Dickens March 12: The Good Soldier: A Tale of Passion Ford Maddox Ford April 9: Go Down Moses by William Faulkner May 14: The Secret History by Donna Tartt June 11: It Can’t Happen Here by Sinclair Lewis July 9: All Quiet on the Western Front Erich Maria Remarque August 13: The Brothers Karamazov by Fyodor Dostoyevsky September 10: One of Ours by Willa Cather October 8: One Hundred Years of Solitude by Gabriel García Márquez November 12: Dead Souls by Nickolai Gogol December 10: The Innocents Abroad by Mark Twain",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/thursday-book-group-146163",
-      "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Free",
-      "start": 1796914800,
-      "end": 1796920200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "158313",
-      "series": "https://calendar.lancasterlibraries.org/series/medicare-review-with-office-of-aging-pa-medi-manheim-township",
-      "title": "Medicare Review with Office of Aging PA-MEDI",
-      "description": "Understanding Medicare can be difficult. PA-MEDI is here to help! We provide free, unbiased help to Medicare beneficiaries in Pennsylvania. We can assist individuals with: Eligibility & Enrollment Notices of Cost Original Medicare Medigap Medicare Advantage Prescription Drug (Part D) Benefits Switching & Comparing Plans Appeals Medicare Savings Programs Please call 717-299-7979 to set up an appointment. We will meet with you individually & confidentially to go over your Medicare questions.",
-      "categories": "Community, Health & Wellness",
-      "url": "https://calendar.lancasterlibraries.org/event/medicare-review-office-aging-pa-medi-158313",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796914800,
-      "end": 1796936400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Health & Wellness"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "165793",
-      "series": "https://calendar.lancasterlibraries.org/series/voter-registration-q-a-table-lancaster",
-      "title": "Voter Registration Q&A Table",
-      "description": "CC Blueprint wants to see communities thrive, and that starts by making sure everyone's voice is heard. Stop by their information table to get help registering to vote, learn more about how your vote can make a difference, and hear about the other ways CC Blueprint supports and empowers families in Lancaster.",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/voter-registration-qa-table-165793",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796922000,
-      "end": 1796936400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "179915",
-      "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
-      "title": "Midday Mahjong",
-      "description": "🀄️✨Join us for an afternoon of strategy, skill, and socializing! 🀄️✨ Can't make it to our morning session? Pull up a chair for an afternoon of Mahjong fun! Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event This program is for adults aged +18",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/midday-mahjong-179915",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1796925600,
-      "end": 1796936400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "172875",
-      "series": "https://calendar.lancasterlibraries.org/event/chat-where-real-conversations-happen-172875",
-      "title": "The Chat: Where Real Conversations Happen",
-      "description": "Talk. Listen. Connect. Join CAP in the Brave Place at Lancaster Public Library to build community, have honest discussions, encourage self-growth, and ask your burning questions on mental health and belonging.",
-      "categories": "Community, Discussion",
-      "url": "https://calendar.lancasterlibraries.org/event/chat-where-real-conversations-happen-172875",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796878800,
-      "end": 1796965199,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults"
-      ],
-      "program_types": [
-        "Community",
-        "Discussion"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "156594",
-      "series": "https://calendar.lancasterlibraries.org/series/write-now-lancaster-lancaster",
-      "title": "Write Now Lancaster",
-      "description": "Write Now Lancaster is for anyone who is writing with the goal of having their work seen by a public audience. We are not a critique group, we are a writing group, kind of like an adult study hall with potluck food and soft drinks. Write Now Lancaster is space, time, and community; the writers do the work. Walk-ins are welcome!",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/write-now-lancaster-156594",
-      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1796943600,
-      "end": 1796950800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "214122",
@@ -1319,6 +1158,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217126",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217126",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799071200,
+      "end": 1799100000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213964",
       "series": "https://calendar.lancasterlibraries.org/series/common-thread-crafting-club-manheim-township",
       "title": "Common Thread Crafting Club",
@@ -1362,6 +1223,30 @@
         "Technology Class"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217116",
+      "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
+      "title": "Health Insurance Q&A Table",
+      "description": "Do you have questions about health insurance? Stop by the library to speak with an expert from RN Insurance Navigators. Their representatives can steer you through the confusing world of health insurance plans, Medicare, Medicaid, and Pennie to help you find the right coverage to meet your health and financial needs. Consultations are FREE - Walk-ins are welcome! Financial Literacy",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/health-insurance-qa-table-217116",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799172000,
+      "end": 1799182800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -1411,6 +1296,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217127",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217127",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799244000,
+      "end": 1799272800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213938",
       "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
       "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
@@ -1431,6 +1338,29 @@
         "Technology Class"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217182",
+      "series": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217182",
+      "title": "Copy of Literary Council Q&A Table",
+      "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including: Reading/writing/math classes for adults English Language Acquisition classes GED/HiSET prep A",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217182",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799211600,
+      "end": 1799297999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -1504,6 +1434,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217196",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm 1st Thursdays: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217196",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799330400,
+      "end": 1799353800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213690",
       "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
       "title": "Midday Mahjong",
@@ -1528,10 +1480,36 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217026",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217026",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217026",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799298000,
+      "end": 1799384399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "204694",
       "series": "https://calendar.lancasterlibraries.org/series/the-neverland-book-club-lancaster",
       "title": "The Neverland Book Club",
-      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar.",
+      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar. Basic Literacy",
       "categories": "Book Club",
       "url": "https://calendar.lancasterlibraries.org/event/neverland-book-club-204694",
       "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -1622,6 +1600,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217128",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217128",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799676000,
+      "end": 1799704800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213935",
       "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
       "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
@@ -1688,6 +1688,28 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217129",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217129",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799848800,
+      "end": 1799872200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -1806,6 +1828,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217130",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217130",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799935200,
+      "end": 1799964000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "208553",
       "series": "https://calendar.lancasterlibraries.org/series/thursday-book-group-lancaster",
       "title": "Thursday Book Group",
@@ -1823,6 +1867,29 @@
       ],
       "program_types": [
         "Book Club"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217103",
+      "series": "https://calendar.lancasterlibraries.org/series/voter-registration-q-a-table-lancaster",
+      "title": "Voter Registration Q&A Table",
+      "description": "CC Blueprint wants to see communities thrive, and that starts by making sure everyone's voice is heard. Stop by their information table to get help registering to vote, learn more about how your vote can make a difference, and hear about the other ways CC Blueprint supports and empowers families in Lancaster. Civic and Social Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/voter-registration-qa-table-217103",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799946000,
+      "end": 1799960400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community"
       ],
       "branch": "Lancaster"
     },
@@ -1942,6 +2009,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217131",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217131",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800453600,
+      "end": 1800482400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2107,6 +2196,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217132",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217132",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800540000,
+      "end": 1800568800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213692",
       "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
       "title": "Midday Mahjong",
@@ -2128,6 +2239,32 @@
         "Gaming"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217027",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217027",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217027",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800507600,
+      "end": 1800593999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2176,6 +2313,28 @@
         "Gaming"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217133",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217133",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800885600,
+      "end": 1800914400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2248,6 +2407,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217134",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217134",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801058400,
+      "end": 1801087200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213941",
       "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
       "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
@@ -2289,6 +2470,28 @@
       ],
       "program_types": [
         "Arts & Crafts",
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217135",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217135",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801144800,
+      "end": 1801173600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
         "Community"
       ],
       "branch": "Lancaster"
@@ -2341,6 +2544,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217136",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217136",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801490400,
+      "end": 1801519200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "211271",
       "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-stoner-grille-manheim-township",
       "title": "Silent Book Club at Stoner Grille 🤫📖",
@@ -2361,6 +2586,75 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217117",
+      "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
+      "title": "Health Insurance Q&A Table",
+      "description": "Do you have questions about health insurance? Stop by the library to speak with an expert from RN Insurance Navigators. Their representatives can steer you through the confusing world of health insurance plans, Medicare, Medicaid, and Pennie to help you find the right coverage to meet your health and financial needs. Consultations are FREE - Walk-ins are welcome! Financial Literacy",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/health-insurance-qa-table-217117",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801591200,
+      "end": 1801602000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217137",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217137",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801663200,
+      "end": 1801692000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217183",
+      "series": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217183",
+      "title": "Copy of Literary Council Q&A Table",
+      "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including: Reading/writing/math classes for adults English Language Acquisition classes GED/HiSET prep A",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217183",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801630800,
+      "end": 1801717199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2434,6 +2728,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217197",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm 1st Thursdays: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217197",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801749600,
+      "end": 1801773000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213694",
       "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
       "title": "Midday Mahjong",
@@ -2458,10 +2774,36 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217028",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217028",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217028",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801717200,
+      "end": 1801803599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "204695",
       "series": "https://calendar.lancasterlibraries.org/series/the-neverland-book-club-lancaster",
       "title": "The Neverland Book Club",
-      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar.",
+      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar. Basic Literacy",
       "categories": "Book Club",
       "url": "https://calendar.lancasterlibraries.org/event/neverland-book-club-204695",
       "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -2501,6 +2843,28 @@
         "Arts & Crafts"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217138",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217138",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802095200,
+      "end": 1802124000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2547,6 +2911,28 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217139",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217139",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802268000,
+      "end": 1802296800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2668,6 +3054,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217140",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217140",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802354400,
+      "end": 1802383200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "208554",
       "series": "https://calendar.lancasterlibraries.org/series/thursday-book-group-lancaster",
       "title": "Thursday Book Group",
@@ -2685,6 +3093,29 @@
       ],
       "program_types": [
         "Book Club"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217104",
+      "series": "https://calendar.lancasterlibraries.org/series/voter-registration-q-a-table-lancaster",
+      "title": "Voter Registration Q&A Table",
+      "description": "CC Blueprint wants to see communities thrive, and that starts by making sure everyone's voice is heard. Stop by their information table to get help registering to vote, learn more about how your vote can make a difference, and hear about the other ways CC Blueprint supports and empowers families in Lancaster. Civic and Social Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/voter-registration-qa-table-217104",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802365200,
+      "end": 1802379600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community"
       ],
       "branch": "Lancaster"
     },
@@ -2829,6 +3260,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217141",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217141",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802872800,
+      "end": 1802901600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213585",
       "series": "https://calendar.lancasterlibraries.org/series/morning-mahjong-manheim-township",
       "title": "Morning Mahjong",
@@ -2945,6 +3398,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217142",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217142",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802959200,
+      "end": 1802988000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213900",
       "series": "https://calendar.lancasterlibraries.org/series/making-sense-of-medicare-with-pa-medi-manheim-township",
       "title": "Making Sense of Medicare with PA-MEDI",
@@ -2990,6 +3465,32 @@
         "Gaming"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217029",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217029",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217029",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802926800,
+      "end": 1803013199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3040,6 +3541,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217143",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217143",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803304800,
+      "end": 1803333600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213399",
       "series": "https://calendar.lancasterlibraries.org/series/swoon-squad-a-romance-tbr-book-club-manheim-township",
       "title": "Swoon Squad: A Romance TBR Book Club",
@@ -3083,6 +3606,28 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217144",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217144",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803477600,
+      "end": 1803506400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3156,6 +3701,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217145",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217145",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803564000,
+      "end": 1803592800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213697",
       "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
       "title": "Midday Mahjong",
@@ -3177,6 +3744,28 @@
         "Gaming"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217146",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217146",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803909600,
+      "end": 1803938400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3225,6 +3814,75 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217118",
+      "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
+      "title": "Health Insurance Q&A Table",
+      "description": "Do you have questions about health insurance? Stop by the library to speak with an expert from RN Insurance Navigators. Their representatives can steer you through the confusing world of health insurance plans, Medicare, Medicaid, and Pennie to help you find the right coverage to meet your health and financial needs. Consultations are FREE - Walk-ins are welcome! Financial Literacy",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/health-insurance-qa-table-217118",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804010400,
+      "end": 1804021200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217147",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217147",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804082400,
+      "end": 1804111200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217184",
+      "series": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217184",
+      "title": "Copy of Literary Council Q&A Table",
+      "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including: Reading/writing/math classes for adults English Language Acquisition classes GED/HiSET prep A",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217184",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804050000,
+      "end": 1804136399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3298,6 +3956,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217198",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm 1st Thursdays: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217198",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804168800,
+      "end": 1804192200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213698",
       "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
       "title": "Midday Mahjong",
@@ -3322,10 +4002,36 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "217030",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217030",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217030",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804136400,
+      "end": 1804222799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "204696",
       "series": "https://calendar.lancasterlibraries.org/series/the-neverland-book-club-lancaster",
       "title": "The Neverland Book Club",
-      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar.",
+      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar. Basic Literacy",
       "categories": "Book Club",
       "url": "https://calendar.lancasterlibraries.org/event/neverland-book-club-204696",
       "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -3365,6 +4071,28 @@
         "Arts & Crafts"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217148",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217148",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804514400,
+      "end": 1804543200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3436,6 +4164,145 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217149",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217149",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804687200,
+      "end": 1804716000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213771",
+      "series": "https://calendar.lancasterlibraries.org/series/mtpl-book-discussion-group-manheim-township",
+      "title": "MTPL Book Discussion Group",
+      "description": "Start your Wednesday with a side of storytelling. The MTPL Book Discussion Group meets the 2nd Wednesday of each month at 10am to explore new worlds together. It’s more than just a book club-- it’s your monthly morning retreat for thoughtful talk and local connection! Please register for each meeting, as it allows the library to update you if there are any changes to a meeting due to weather delays, closures, or other circumstances. January 13: Age of Innocence by Edith Wharton February 10: Becoming Madam Secretary by Stephanie Dray March 10: Remarkably Bright Creatures by Shelby Van Pelt April 14: My Ántonia by Willa Cather May 12: Land by Maggie O’Farrell June 9: American Ramble by Neil King Jr. July 14: The God of the Woods by Liz Moore August 11: American Way of Killing by Malcolm Gladwell September 8: John of John by Douglas Stuart October 13: A Woman I Know by Mary Haverstick November 10: Theo of Golden by Allen Levi December 8: How to Read a Book by Monica Wood",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/mtpl-book-discussion-group-213771",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804690800,
+      "end": 1804694400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213588",
+      "series": "https://calendar.lancasterlibraries.org/series/morning-mahjong-manheim-township",
+      "title": "Morning Mahjong",
+      "description": "🀄️✨Join us for a morning of strategy, skill, and socializing! 🀄️✨ Whether you are a seasoned pro or a newcomer looking to practice, come enjoy the classic game of tiles in a friendly atmosphere, every Wednesday from 10-1. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event! This program is for adults ages +18",
+      "categories": "Community, Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/morning-mahjong-213588",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804690800,
+      "end": 1804701600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "209067",
+      "series": "https://calendar.lancasterlibraries.org/series/avoiding-ai-scams-lancaster",
+      "title": "Avoiding AI Scams",
+      "description": "Digital scams are nothing new, but emerging AI technologies have made scamming more convincing and prolific in recent years. Attend this workshop to learn answers to the following questions: - What is Artificial Intelligence (AI) and Generative AI? - What privacy concerns does AI pose? - How do I recognize AI misinformation and disinformation, including AI-generated photos and videos? - How has AI changed scamming? - What tactics can keep me and my resources safe from AI-enhanced scams? Walk-ins welcome · Ages 18+",
+      "categories": "Community, Presentation, Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/avoiding-ai-scams-209067",
+      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804701600,
+      "end": 1804707000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Presentation",
+        "Technology Class"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213647",
+      "series": "https://calendar.lancasterlibraries.org/series/mahjong-after-dark-manheim-township",
+      "title": "Mahjong After Dark",
+      "description": "🀄️️🌙 Join us for an evening of strategy, skill, and socializing! 🀄️🌙 Whether you are a seasoned pro or a newcomer looking to practice, come unwind and enjoy the classic game of tiles in a friendly, community-led atmosphere, every Wednesday from 5:30-7:45 PM in the MTPL's Morgan Center. Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines: Be Welcoming: We all started as beginners! Please be patient with those still learning to play. The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play. Fair Play: Tables are available on a first-come, first-served basis. Please keep talk inclusive and the atmosphere kind. Evening Pace: To ensure everyone finishes smoothly before closing, no new games should start after 7:25 PM. Registration is Required for this event! This program is for adults ages +18.",
+      "categories": "Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/mahjong-after-dark-213647",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804717800,
+      "end": 1804725900,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "212147",
+      "series": "https://calendar.lancasterlibraries.org/series/read-it-and-eat-a-cookbook-club-lancaster",
+      "title": "Read It and Eat: A Cookbook Club",
+      "description": "Bring your appetite and a dish to share to Read It and Eat: A Cookbook Club! Each month, we will display the chosen cookbook at the Lancaster City Branch circulation desk Register by adding yourname and chosen recipe to the signup sheet(also located at the circulation desk) A staff member will make one (1) free photocopy of your chosen recipe, or you can take a picture. Prepare the recipe for the Cookbook Club potluck style meeting Participants should follow all food safety precautions when preparing their dish, and all allergens should be clearly stated. At the meeting, enjoy a potluck dinner while we discuss our experiences with the recipes Discussion will center around baking/cooking techniques, recipe clarity, skill level, and accuracy, as well as ways to improve or change the recipe.",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/read-it-and-eat-cookbook-club-212147",
+      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804719600,
+      "end": 1804725000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults"
+      ],
+      "program_types": [
+        "Book Club"
+      ],
+      "branch": "Lancaster"
     }
   ],
   "scheduled": false

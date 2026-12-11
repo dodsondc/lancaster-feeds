@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-5e8a072318a761e7a8adb5b03fc339d8-20270226T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261211T042355Z
+LAST-MODIFIED:20261211T042355Z
+SEQUENCE:0
+DTSTART:20270226T230000Z
+DTEND:20270227T010000Z
+SUMMARY:Driver’s Seat is Playing! – Thorn Hill Vineyards
+DESCRIPTION:Enjoy the band Driver’s Seat playing from 6 pm to 8 pm at the
+  Thorn Hill Lancaster\, PA Tasting Room. Climb in and cruise to the beat w
+ ith Driver’s Seat playing live! Enjoy a wide selection of popular and re
+ cognizable Classic Rock\, Soft Rock\, and Country-crossover songs from the
+  60s to today from a wide variety of artists! Other Things To Do in Lancas
+ ter\, PA for Adults /div> Art Galleries Distilleries Escape Rooms Brewerie
+ s Factory Tours Indoor Things To Do Massage and Spas Outdoor Things To Do 
+ Shooting Ranges Theaters Wineries All Things To Do in Lancaster\n\nPrice: 
+ Not supplied by this calendar\; check event details\n\nSchedule listed: Fe
+ b 26\, 2027 · 06:00 PM EST – 08:00 PM EST\n\nSchedule supplied by Lanca
+ sterPA\n\nTimes converted from America/New_York to UTC for calendar compat
+ ibility.\n\n\n\nRegistration: https://lancasterpa.com/events-calendar/driv
+ ers-seat-thorn-hill-vineyards/2027-02-26/\n\nAdding this calendar item doe
+ s not register you. Check the original listing for changes\; imported even
+ ts do not automatically stay in sync.
+LOCATION:Thorn Hill Vineyard\, 1945 Fruitville Pike\, Lancaster\, PA\, 1760
+ 1
+URL:https://lancasterpa.com/events-calendar/drivers-seat-thorn-hill-vineyar
+ ds/2027-02-26/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

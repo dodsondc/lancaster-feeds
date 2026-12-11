@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-849784b30a275a3c243da168c2befcf1-20270122T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261211T042355Z
+LAST-MODIFIED:20261211T042355Z
+SEQUENCE:0
+DTSTART:20270122T230000Z
+DTEND:20270123T010000Z
+SUMMARY:Rachel Krothe is Playing at Thorn Hill Vineyards
+DESCRIPTION:Stop by the Tasting Room to see Rachel Krothe perform LIVE from
+  6 pm to 8 pm! Rachel has been in performing arts since she was a child. S
+ he has a great stage presence and really loves connecting with her audienc
+ e! She primarily performs indie/folk\, indie/pop\, soul music\, oldies\, a
+ nd originals. Rachel has performed at bars\, restaurants\, private events\
+ , parties- you name it! She can play upbeat music where people can move to
+  the rhythm\, or mellow songs for folks to relax to as they listen in the 
+ background. She finds joy in connecting with her audiences through her emo
+ tional and energetic performances. Other Things To Do in Lancaster\, PA fo
+ r Adults Art Galleries Distilleries Escape Rooms Breweries Factory Tours I
+ ndoor Things To Do Massage and Spas Outdoor Things To Do Shooting Ranges T
+ heaters Wineries All Things To Do in Lancaster\n\nPrice: Not supplied by t
+ his calendar\; check event details\n\nSchedule listed: Jan 22\, 2027 · 06
+ :00 PM EST – 08:00 PM EST\n\nSchedule supplied by LancasterPA\n\nTimes c
+ onverted from America/New_York to UTC for calendar compatibility.\n\n\n\nR
+ egistration: https://lancasterpa.com/events-calendar/rachel-krothe-thorn-h
+ ill-vineyards/2027-01-22/\n\nAdding this calendar item does not register y
+ ou. Check the original listing for changes\; imported events do not automa
+ tically stay in sync.
+LOCATION:Thorn Hill Vineyard\, 1945 Fruitville Pike\, Lancaster\, PA\, 1760
+ 1
+URL:https://lancasterpa.com/events-calendar/rachel-krothe-thorn-hill-vineya
+ rds/2027-01-22/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

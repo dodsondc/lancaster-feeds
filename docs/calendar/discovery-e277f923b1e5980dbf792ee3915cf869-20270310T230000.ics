@@ -1,0 +1,40 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-e277f923b1e5980dbf792ee3915cf869-20270310T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261211T042355Z
+LAST-MODIFIED:20261211T042355Z
+SEQUENCE:1
+DTSTART:20270310T230000Z
+DTEND:20270311T003000Z
+SUMMARY:Book Club at Thorn Hill Vineyards
+DESCRIPTION:We meet at the Thorn Hill Tasting Room the Second Wednesday of 
+ Every Month from 6 pm to 7:30 pm! Our Thorn Hill monthly Book Club Meeting
+ s are open to the public\; you do not have to be a Thorn Hill Wine Club Me
+ mber to attend it. You can bring friends! December 9\, 2026 “What You Ar
+ e Looking For Is in the Library” by Michiko Aoyama. JAN 13 “The Calami
+ ty Club” by Kathryn Stockett FEB 10 “The Art Thief” by Michael Finke
+ l MARCH 10 “Theo of Golden” by Allen Levi APRIL 14 “The Traitor’s 
+ Wife: A Novel” by Allison Pataki MAY 12 “Yesteryear” by Caro Claire 
+ Burke JUNE 9 “West with Giraffes” by Lynda Rutledge JULY 14 “Land”
+  by Maggie O’Farrell Come Explore Our Lancaster Theaters and the Arts Li
+ ve Theater Live Entertainment Live Music Dinner Theaters Murder Mysteries 
+ Things To Do Artisan Collectives Art Galleries Events Calendar art\n\nPric
+ e: Not supplied by this calendar\; check event details\n\nSchedule listed:
+  Mar 10\, 2027 · 06:00 PM EST – 07:30 PM EST\n\nSchedule supplied by La
+ ncasterPA\n\nTimes converted from America/New_York to UTC for calendar com
+ patibility.\n\n\n\nRegistration: https://lancasterpa.com/events-calendar/b
+ ook-club-thorn-hill-vineyards/2027-03-10/\n\nAdding this calendar item doe
+ s not register you. Check the original listing for changes\; imported even
+ ts do not automatically stay in sync.
+LOCATION:Thorn Hill Vineyard\, 1945 Fruitville Pike\, Lancaster\, PA\, 1760
+ 1
+URL:https://lancasterpa.com/events-calendar/book-club-thorn-hill-vineyards/
+ 2027-03-10/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
