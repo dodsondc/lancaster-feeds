@@ -1,0 +1,43 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-113af846d16d7b7ea84ba1529316bca9-20270311T170000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261212T041043Z
+LAST-MODIFIED:20261212T041043Z
+SEQUENCE:0
+DTSTART:20270311T170000Z
+DTEND:20270312T010000Z
+SUMMARY:Science and Engineering Fair at North Museum
+DESCRIPTION:The North Museum has managed the Science & Engineering Fair in 
+ Lancaster County since 2009\, and in 2024 Lebanon County students started 
+ to participate. This regional science fair inspires thousands of young res
+ earchers to create\, design\, and discover the joys of science and enginee
+ ring through their projects. As one of six fairs in Pennsylvania affiliate
+ d with the world’s largest pre-college competition\, the International S
+ cience and Engineering Fair (ISEF)\, the NMSEF’s top two students’ pro
+ jects from the senior division earn a place at the ISEF to compete with 1\
+ ,700 of their peers from around the world. The annual fair furthers North 
+ Museum’s mission and position as a leader in STEM education. All student
+  registrations are free of charge and open to students in grades 6 through
+  12 from public\, private\, charter\, online\, parochial\, and home school
+ s. The 2027 Science & Engineering Fair will be held at Millersville Univer
+ sity on Thursday\, March 11\, 2027. March 11\, 2027 Timeline: Judging: 12:
+ 00 – 4:00 pm Visitors Welcome: 4:00 – 6:30 pm Awards Ceremony: 6:30 pm
+ \n\nPrice: Not supplied by this calendar\; check event details\n\nSchedule
+  listed: Mar 11\, 2027 · 12:00 PM EST – 08:00 PM EST\n\nSchedule suppli
+ ed by LancasterPA\n\nTimes converted from America/New_York to UTC for cale
+ ndar compatibility.\n\n\n\nRegistration: https://lancasterpa.com/events-ca
+ lendar/science-engineering-fair-north-museum/\n\nAdding this calendar item
+  does not register you. Check the original listing for changes\; imported 
+ events do not automatically stay in sync.
+LOCATION:North Museum of Nature and Science\, 400 College Avenue\, Lancaste
+ r\, PA\, 17603
+URL:https://lancasterpa.com/events-calendar/science-engineering-fair-north-
+ museum/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

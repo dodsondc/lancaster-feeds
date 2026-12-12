@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796963035.45171,
+  "checked_at": 1797048643.8506,
   "events": [
     {
       "source": "Demuth Museum",
@@ -21,14 +21,32 @@
     },
     {
       "source": "Demuth Museum",
+      "source_id": "6b1c4dcb3cec3c67005e9812",
+      "series": "https://www.demuth.org/events/tunnel-books",
+      "title": "Tunnel Vision: An Intergenerational Workshop",
+      "url": "https://www.demuth.org/events/tunnel-books",
+      "description": "Make tunnel books based on Rick Kent’s Recursion artworks in the gallery! This workshop will start out by looking at Kent’s exhibition and talking about what a recursion work is. There will be a short demo on how to make a tunnel book with time to then work on your book. All materials and museum admission included. Price: $12 per person. Register→ Image: Richard K Kent, Mondale Road, 7X, exposure: 2015; printed: 2017, reprinted 2024, archival pigment print",
+      "categories": "",
+      "start": 1800111600,
+      "end": 1800117000,
+      "location": "Demuth on Lime | 135 North Lime Street, 135 North Lime Street, Lancaster, PA, 17602",
+      "price": "Not supplied by this source; check event details",
+      "all_day": false,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1797017124694-8QSEX8D9TT0UHESS6KJ4/unnamed%2B%25282%2529.jpg"
+    },
+    {
+      "source": "Demuth Museum",
       "source_id": "6b1083d6701ca602bf85a61a",
       "series": "https://www.demuth.org/events/demuth-guided-tours-2027",
       "title": "Demuth on King Guided Tours",
       "url": "https://www.demuth.org/events/demuth-guided-tours-2027",
-      "description": "Visit the Demuth Museum of Art on King at 1 pm for a guided tour! Our Demuth docents will guide you through the home and studio of Charles Demuth and talk about his life and work as they relate to each room of the house. Tours are by donation - recommended donation is $10. Upcoming Tour Dates: January 16 February 13",
+      "description": "Visit the Demuth Museum of Art on King at 1 pm for a guided tour! Our Demuth docents will guide you through the home and studio of Charles Demuth and talk about his life and work as they relate to each room of the house. Tours are by donation - recommended donation is $10. Upcoming Tour Dates: January 16 February 13 March 13",
       "categories": "",
       "start": 1800122400,
-      "end": 1802545200,
+      "end": 1804964400,
       "location": "Demuth on King | 120 East King Street, 120 East King Street, Lancaster, PA, 17602",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -36,6 +54,24 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1764687804860-3DOUSVMPA5U8OSVLTURL/Demuth%2BMuseum%2BLegacy%2BGallery.jpg"
+    },
+    {
+      "source": "Demuth Museum",
+      "source_id": "6b1c4e7165ccee640ca8c0ff",
+      "series": "https://www.demuth.org/events/photo-collaged-portraits-an-intergenerational-workshop",
+      "title": "Photo Collaged Portraits: An Intergenerational Workshop",
+      "url": "https://www.demuth.org/events/photo-collaged-portraits-an-intergenerational-workshop",
+      "description": "Make photo collaged portraits inspired by Dennis Maust’s exhibition! This workshop will have time to view the exhibition, take pictures of yourself and other things that you find interesting in the building, and make a photo collage from all the items you’ve gathered. All materials and museum admission included. Price: $12 per person. Register→ Image: Dennis Maust, A World of Chaos, 2026, mixed media (photography, colored pencil)",
+      "categories": "",
+      "start": 1803135600,
+      "end": 1803139200,
+      "location": "Demuth on Lime | 135 North Lime Street, 135 North Lime Street, Lancaster, PA, 17602",
+      "price": "Not supplied by this source; check event details",
+      "all_day": false,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1797017411895-DMEUXMLNWQZXCVZWA5J9/IMG_3639.jpeg"
     },
     {
       "source": "Demuth Museum",

@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-3aa358c831af059c13d729fd9d986328-20270116T150000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261212T041043Z
+LAST-MODIFIED:20261212T041043Z
+SEQUENCE:0
+DTSTART:20270116T150000Z
+DTEND:20270116T163000Z
+SUMMARY:Tunnel Vision: An Intergenerational Workshop
+DESCRIPTION:Make tunnel books based on Rick Kent’s Recursion artworks in 
+ the gallery! This workshop will start out by looking at Kent’s exhibitio
+ n and talking about what a recursion work is. There will be a short demo o
+ n how to make a tunnel book with time to then work on your book. All mater
+ ials and museum admission included. Price: $12 per person. Register→ Ima
+ ge: Richard K Kent\, Mondale Road\, 7X\, exposure: 2015\; printed: 2017\, 
+ reprinted 2024\, archival pigment print\n\nPrice: Not supplied by this sou
+ rce\; check event details\n\nSchedule listed: Jan 16\, 2027 · 10:00 AM ES
+ T – 11:30 AM EST\n\nSchedule supplied by Demuth Museum\n\nTimes converte
+ d from America/New_York to UTC for calendar compatibility.\n\n\n\nRegistra
+ tion: https://www.demuth.org/events/tunnel-books\n\nAdding this calendar i
+ tem does not register you. Check the original listing for changes\; import
+ ed events do not automatically stay in sync.
+LOCATION:Demuth on Lime | 135 North Lime Street\, 135 North Lime Street\, L
+ ancaster\, PA\, 17602
+URL:https://www.demuth.org/events/tunnel-books
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

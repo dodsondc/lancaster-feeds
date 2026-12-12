@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-e264c7fb8d6ae9121679729b5688fe5a-20270220T150000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261212T041043Z
+LAST-MODIFIED:20261212T041043Z
+SEQUENCE:0
+DTSTART:20270220T150000Z
+DTEND:20270220T160000Z
+SUMMARY:Photo Collaged Portraits: An Intergenerational Workshop
+DESCRIPTION:Make photo collaged portraits inspired by Dennis Maust’s exhi
+ bition! This workshop will have time to view the exhibition\, take picture
+ s of yourself and other things that you find interesting in the building\,
+  and make a photo collage from all the items you’ve gathered. All materi
+ als and museum admission included. Price: $12 per person. Register→ Imag
+ e: Dennis Maust\, A World of Chaos\, 2026\, mixed media (photography\, col
+ ored pencil)\n\nPrice: Not supplied by this source\; check event details\n
+ \nSchedule listed: Feb 20\, 2027 · 10:00 AM EST – 11:00 AM EST\n\nSched
+ ule supplied by Demuth Museum\n\nTimes converted from America/New_York to 
+ UTC for calendar compatibility.\n\n\n\nRegistration: https://www.demuth.or
+ g/events/photo-collaged-portraits-an-intergenerational-workshop\n\nAdding 
+ this calendar item does not register you. Check the original listing for c
+ hanges\; imported events do not automatically stay in sync.
+LOCATION:Demuth on Lime | 135 North Lime Street\, 135 North Lime Street\, L
+ ancaster\, PA\, 17602
+URL:https://www.demuth.org/events/photo-collaged-portraits-an-intergenerati
+ onal-workshop
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
