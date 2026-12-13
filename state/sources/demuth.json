@@ -1,24 +1,6 @@
 {
-  "checked_at": 1797048643.8506,
+  "checked_at": 1797130313.34342,
   "events": [
-    {
-      "source": "Demuth Museum",
-      "source_id": "6ad7b0d5d325557a41c494da",
-      "series": "https://www.demuth.org/events/crafts-and-cocoa",
-      "title": "Crafts + Cocoa",
-      "url": "https://www.demuth.org/events/crafts-and-cocoa",
-      "description": "Join us for some holiday crafts and hot cocoa! We'll have different ornament stations set up for kids to create while they sip hot cocoa and enjoy some holiday snacks & movies! Price: $10 per chlid. Children must be accompanied by an adult. Register→ Image: Eva Stina Bender, Still Life - White Tea Cup, 1991, Demuth Museum of Art, gift of Mildred H. McQueen",
-      "categories": "",
-      "start": 1797087600,
-      "end": 1797094800,
-      "location": "Demuth Program Center | 116 East King Street, 116 East King Street, Lancaster",
-      "price": "Not supplied by this source; check event details",
-      "all_day": false,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1792526553751-XZQ1R9IN22Y1I8LV789S/Website+Thumbnails+%282%29.png"
-    },
     {
       "source": "Demuth Museum",
       "source_id": "6b1c4dcb3cec3c67005e9812",
@@ -72,6 +54,24 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1797017411895-DMEUXMLNWQZXCVZWA5J9/IMG_3639.jpeg"
+    },
+    {
+      "source": "Demuth Museum",
+      "source_id": "6ad7b0d5d325557a41c494da",
+      "series": "https://www.demuth.org/events/crafts-and-cocoa",
+      "title": "Crafts + Cocoa",
+      "url": "https://www.demuth.org/events/crafts-and-cocoa",
+      "description": "Join us for some holiday crafts and hot cocoa! We'll have different ornament stations set up for kids to create while they sip hot cocoa and enjoy some holiday snacks & movies! Price: $10 per chlid. Children must be accompanied by an adult. Register→ Image: Eva Stina Bender, Still Life - White Tea Cup, 1991, Demuth Museum of Art, gift of Mildred H. McQueen",
+      "categories": "",
+      "start": 1797087600,
+      "end": 1797094800,
+      "location": "Demuth Program Center | 116 East King Street, 116 East King Street, Lancaster",
+      "price": "Not supplied by this source; check event details",
+      "all_day": false,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/5f3d65a8b0e9ed3a96b44be6/1792526553751-XZQ1R9IN22Y1I8LV789S/Website+Thumbnails+%282%29.png"
     },
     {
       "source": "Demuth Museum",

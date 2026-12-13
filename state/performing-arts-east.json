@@ -4259,6 +4259,67 @@
       "updated_at": 1796690100.81787,
       "sequence": 0,
       "signature": "{\"title\":\"Rising Sun Presents OFF BOOK – THE IMPROVISED MUSICAL\",\"description\":\"Feb 20, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/off-book-the-improvised-musical/ rising sun presents off book the improvised musical\",\"series\":\"https://thecolonialtheatre.com/events/live-music/off-book-the-improvised-musical/ rising sun presents off book the improvised musical\",\"title\":\"Rising Sun Presents OFF BOOK – THE IMPROVISED MUSICAL\",\"url\":\"https://thecolonialtheatre.com/events/live-music/off-book-the-improvised-musical/\",\"description\":\"Feb 20, 2027\",\"categories\":\"\",\"start\":1803099600,\"end\":1803185999,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/off-book-the-improvised-musical/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-47486cb9e04f6b25c1dbb096caf54868": {
+      "source": "Miller Center for the Arts",
+      "source_id": "https://millercenter.racc.edu/tartan-terrors-1 tartan terrors",
+      "series": "https://millercenter.racc.edu/tartan-terrors-1 tartan terrors",
+      "title": "Tartan Terrors",
+      "url": "https://millercenter.racc.edu/tartan-terrors-1",
+      "description": "Friday, March 12, 2027, at 7:30 pm",
+      "categories": "",
+      "start": 1804827600,
+      "end": 1804913999,
+      "location": "Miller Center for the Arts",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-11/webImageTartan.png?h=201fd0b0&itok=Db8e7u-b",
+      "interest": "Selected direct source: Miller Center for the Arts",
+      "venue_key": "miller center for the arts",
+      "arts_organization": "Miller Center for the Arts",
+      "covered_company": false,
+      "id": "discovery-47486cb9e04f6b25c1dbb096caf54868",
+      "member_keys": [
+        "Miller Center for the Arts|https://millercenter.racc.edu/tartan-terrors-1 tartan terrors"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Miller Center for the Arts",
+          "source_id": "https://millercenter.racc.edu/tartan-terrors-1 tartan terrors",
+          "series": "https://millercenter.racc.edu/tartan-terrors-1 tartan terrors",
+          "title": "Tartan Terrors",
+          "url": "https://millercenter.racc.edu/tartan-terrors-1",
+          "description": "Friday, March 12, 2027, at 7:30 pm",
+          "categories": "",
+          "start": 1804827600,
+          "end": 1804913999,
+          "location": "Miller Center for the Arts",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-11/webImageTartan.png?h=201fd0b0&itok=Db8e7u-b",
+          "interest": "Selected direct source: Miller Center for the Arts",
+          "venue_key": "miller center for the arts"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Miller Center for the Arts",
+          "url": "https://millercenter.racc.edu/tartan-terrors-1"
+        }
+      ],
+      "first_seen": 1797130562.58996,
+      "updated_at": 1797130562.58996,
+      "sequence": 0,
+      "signature": "{\"title\":\"Tartan Terrors\",\"description\":\"Friday, March 12, 2027, at 7:30 pm\",\"occurrences\":[{\"source\":\"Miller Center for the Arts\",\"source_id\":\"https://millercenter.racc.edu/tartan-terrors-1 tartan terrors\",\"series\":\"https://millercenter.racc.edu/tartan-terrors-1 tartan terrors\",\"title\":\"Tartan Terrors\",\"url\":\"https://millercenter.racc.edu/tartan-terrors-1\",\"description\":\"Friday, March 12, 2027, at 7:30 pm\",\"categories\":\"\",\"start\":1804827600,\"end\":1804913999,\"location\":\"Miller Center for the Arts\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"poster\":\"https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-11/webImageTartan.png?h=201fd0b0&itok=Db8e7u-b\",\"interest\":\"Selected direct source: Miller Center for the Arts\",\"venue_key\":\"miller center for the arts\"}],\"sources\":[{\"name\":\"Miller Center for the Arts\",\"url\":\"https://millercenter.racc.edu/tartan-terrors-1\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }
