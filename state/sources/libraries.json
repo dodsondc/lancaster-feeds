@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797130313.34342,
+  "checked_at": 1797215321.60543,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -4300,6 +4300,29 @@
       "program_types": [
         "Community",
         "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213212",
+      "series": "https://calendar.lancasterlibraries.org/series/small-talk-a-novella-book-club-manheim-township",
+      "title": "Small Talk: A Novella Book Club",
+      "description": "Small books. Big conversations. 2nd Saturdays from 2:30-3:30. Most book clubs are a marathon-- this is a sprint! We exclusively read books under 300 pages: perfect for the busy reader who wants all the discussion without the 500-page commitment. Join us for sharp conversation that's short, sweet, and gets straight to the point! January 9: Cinder House by Freya Marske February 13: Vinegar Girl by Anne Tyler March 13: The Art Thief by Michael Finkel April 10: A New New Me by Helen Oyeyemi May 8: Absent in the Spring by Agatha Christie (as Mary Westmacott) June 12: Northanger Abbey by Jane Austen July 10: Double Indemnity by James M. Cain August 14: Automatic Noodle by Annalee Newitz September 11: Glaciers by Alexis M. Smith October 9: Ring Shout by P. Djèlí Clark November 13: The Four Wives and Five Deaths of Richard Milford by Nafissa Thompson-Spires December 11: The Winter Guest by Sarah Moss",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/small-talk-novella-book-club-213212",
+      "location": "Manheim Township Library, MTP Study Room #119, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804966200,
+      "end": 1804969800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
       ],
       "branch": "Manheim Township"
     }

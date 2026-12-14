@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-6e179f90763b87e8ba529fd65e55b4d8-20270314T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261214T022841Z
+LAST-MODIFIED:20261214T022841Z
+SEQUENCE:0
+DTSTART:20270314T003000Z
+DTEND:20270314T030000Z
+SUMMARY:West Art Presents: Superchunk with support from Tanner York!
+DESCRIPTION:West Art is excited to announce that Superchunk is coming to La
+ ncaster! Formed in Chapel Hill\, NC\, in 1989\, the indie rock mainstays h
+ ave spent over three decades delivering infectious hooks\, punk-rock energ
+ y\, and adventurous songwriting. Joining them for the evening is North Car
+ olina-based musician Tanner York\, bringing his own distinctive take on un
+ derground power pop.\n\nPrice: Not supplied by this source\; check event d
+ etails\n\nSchedule listed: Mar 13\, 2027 · 07:30 PM EST – 10:00 PM EST\
+ n\nSchedule supplied by West Art\n\nTimes converted from America/New_York 
+ to UTC for calendar compatibility.\n\n\n\nRegistration: https://www.westar
+ tlanc.com/concert/superchunk\n\nAdding this calendar item does not registe
+ r you. Check the original listing for changes\; imported events do not aut
+ omatically stay in sync.
+LOCATION:West Art\, City Hall
+URL:https://www.westartlanc.com/concert/superchunk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

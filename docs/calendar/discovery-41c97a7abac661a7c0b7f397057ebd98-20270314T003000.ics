@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-41c97a7abac661a7c0b7f397057ebd98-20270314T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261214T022841Z
+LAST-MODIFIED:20261214T022841Z
+SEQUENCE:0
+DTSTART:20270314T003000Z
+SUMMARY:Seasons with Tanner Bingaman & Virginia Masland
+DESCRIPTION:Saturday\, March 13\, 2027 • 7:30 PM • Atrium Ireland meets
+  America in this unique local concert experience! Seasons\, a local ensemb
+ le of sibling musicians\, delivers a vibrant fusion of Celtic and American
+  folk music\, weaving original compositions with time-honored influences. 
+ Opening the evening\, fellow regional artists Tanner Bingaman\, an award-w
+ inning Appalachian multi-instrumentalist\, and Virginia Masland\, a folk s
+ inger-songwriter\, join forces on a program rooted in traditional song\, i
+ lluminating the shared heritage between Celtic and American musical tradit
+ ions. Tickets: Adults $15 • Students $15 Presented in partnership with W
+ ITF Music.\n\nPrice: 15.00\n\nSchedule listed: Mar 13\, 2027 · 07:30 PM E
+ ST — end time not published\n\nSchedule supplied by Ware / Millersville\
+ n\nTimes converted from America/New_York to UTC for calendar compatibility
+ .\n\nNo ending time is published\; your calendar may apply its own default
+  duration.\n\nRegistration: https://artsmu.com/event/seasons-with-tanner-b
+ ingaman-virginia-masland/the-ware-center/\n\nAdding this calendar item doe
+ s not register you. Check the original listing for changes\; imported even
+ ts do not automatically stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/seasons-with-tanner-bingaman-virginia-masland/
+ the-ware-center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

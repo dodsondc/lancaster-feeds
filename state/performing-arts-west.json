@@ -7377,6 +7377,71 @@
       "updated_at": 1796690100.81787,
       "sequence": 0,
       "signature": "{\"title\":\"Jumanji: Open World\",\"description\":\"Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#jumanji jumanji open world\",\"series\":\"https://www.westshoretheatre.org/tickets/#jumanji jumanji open world\",\"title\":\"Jumanji: Open World\",\"url\":\"https://www.westshoretheatre.org/tickets/#jumanji\",\"description\":\"Jumanji: Open World Friday, December 25 – Thursday, January 7 Tickets\",\"categories\":\"\",\"start\":1798174800,\"end\":1799384399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#jumanji\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-df5507456f49f2523f4566f7e2688134": {
+      "source": "Appell Center",
+      "source_id": "4313",
+      "series": "https://appellcenter.org/show/york-symphony-beethoven-big-dreams/",
+      "title": "YORK SYMPHONY: BEETHOVEN & BIG DREAMS",
+      "description": "",
+      "categories": "Classical",
+      "url": "https://appellcenter.org/show/york-symphony-beethoven-big-dreams/",
+      "location": "Strand Theatre, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804984200,
+      "end": 1804984200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/YSO-2627-Classical-4-Beethoven-Big-Dreams-2000x1000-1.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "strand theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-df5507456f49f2523f4566f7e2688134",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/york-symphony-beethoven-big-dreams/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "4313",
+          "series": "https://appellcenter.org/show/york-symphony-beethoven-big-dreams/",
+          "title": "YORK SYMPHONY: BEETHOVEN & BIG DREAMS",
+          "description": "",
+          "categories": "Classical",
+          "url": "https://appellcenter.org/show/york-symphony-beethoven-big-dreams/",
+          "location": "Strand Theatre, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1804984200,
+          "end": 1804984200,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/YSO-2627-Classical-4-Beethoven-Big-Dreams-2000x1000-1.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "strand theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/york-symphony-beethoven-big-dreams/"
+        }
+      ],
+      "first_seen": 1797215545.17256,
+      "updated_at": 1797215545.17256,
+      "sequence": 0,
+      "signature": "{\"title\":\"YORK SYMPHONY: BEETHOVEN & BIG DREAMS\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"4313\",\"series\":\"https://appellcenter.org/show/york-symphony-beethoven-big-dreams/\",\"title\":\"YORK SYMPHONY: BEETHOVEN & BIG DREAMS\",\"description\":\"\",\"categories\":\"Classical\",\"url\":\"https://appellcenter.org/show/york-symphony-beethoven-big-dreams/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804984200,\"end\":1804984200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/YSO-2627-Classical-4-Beethoven-Big-Dreams-2000x1000-1.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/york-symphony-beethoven-big-dreams/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     }
   }
 }
