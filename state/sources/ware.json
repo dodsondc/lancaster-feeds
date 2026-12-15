@@ -1,5 +1,5 @@
 {
-  "checked_at": 1796689822.53559,
+  "checked_at": 1797323907.14673,
   "events": [
     {
       "source": "Ware / Millersville",
@@ -240,25 +240,6 @@
     },
     {
       "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/rivers-big-sky-quartet/the-ware-center/",
-      "series": "https://artsmu.com/event/rivers-big-sky-quartet/the-ware-center/",
-      "title": "Rivers & Big Sky Quartet",
-      "url": "https://artsmu.com/event/rivers-big-sky-quartet/the-ware-center/",
-      "description": "Friday, December 11, 2026 • 7:30 PM • Atrium Treat yourself to an evening of local folk music that feels like a cozy night around the bonfire. Born out of the simple idea to be able to play anywhere and at any time, Rivers delivers an electrifying indie-folk sound that blends acoustic instrumentation with heart-thumping rhythms. Award-winning folk & roots band Big Sky Quartet weaves an uplifting live show from joyful melodies, glowing three-part harmonies, and truly uplifting energy. Tickets: Adults $15 • Students $15 Accessibility: There will be a pre-show touch tour for blind and low-vision patrons. Please get in touch with Barry Kornhauser to learn more. Presented in partnership with WITF Music.",
-      "categories": "Lancaster Loves...",
-      "start": 1797035400,
-      "end": 1797035400,
-      "location": "The Ware Center",
-      "price": "15.00",
-      "all_day": false,
-      "end_known": false,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/rivers-big-sky-quartet.jpg",
-      "ticket_url": "https://www.etix.com/ticket/p/68682136/rivers-big-sky-quartet-lancaster-ware-center-for-the-arts?partner_id=100"
-    },
-    {
-      "source": "Ware / Millersville",
       "source_id": "https://artsmu.com/event/adult-swing-dance-workshop/the-ware-center/",
       "series": "https://artsmu.com/event/adult-swing-dance-workshop/the-ware-center/",
       "title": "Adult Swing Dance Workshop",
@@ -472,7 +453,7 @@
       "series": "https://artsmu.com/event/a-long-way-to-go-free/the-ware-center/",
       "title": "A Long Way to Go – FREE",
       "url": "https://artsmu.com/event/a-long-way-to-go-free/the-ware-center/",
-      "description": "Wednesday, January 20, 2027 • 7 PM • Steinman Hall Following three nurses from India, the Philippines, and Ghana who migrated to the United States, this moving film explores the real human stories of migrant nurses who strengthen our communities with their skills while pursuing better lives for themselves and their families. 6:15 PM • Pre-show community panel discussion Post-show • Q&A with director Carolyn Jones",
+      "description": "Wednesday, January 20, 2027 • 7 PM • Steinman Hall Following three nurses from India, the Philippines, and Ghana who migrated to the United States, this moving film explores the real human stories of migrant nurses who strengthen our communities with their skills while pursuing better lives for themselves and their families. 6:15 PM • Pre-show community panel discussion Post-show • Q&A with director Carolyn Jones Presented in partnership with Millersville University’s Wehrheim School of Nursing.",
       "categories": "On Screen/In Person",
       "start": 1800486900,
       "end": 1800486900,
@@ -671,27 +652,7 @@
       "end_known": false,
       "status": "CONFIRMED",
       "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/tommy-dorsey-orchestra-sentimental-for-the-season.jpg",
-      "ticket_url": "https://www.etix.com/ticket/p/42584971/tommy-dorsey-orchestra-sentimental-for-the-season-lancaster-ware-center-for-the-arts?partner_id=100"
-    },
-    {
-      "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/the-hot-sardines-holiday-stomp/the-ware-center/",
-      "series": "https://artsmu.com/event/the-hot-sardines-holiday-stomp/the-ware-center/",
-      "title": "The Hot Sardines – Holiday Stomp",
-      "url": "https://artsmu.com/event/the-hot-sardines-holiday-stomp/the-ware-center/",
-      "description": "Wednesday, December 9, 2026 • 7:30 PM • Steinman Hall Jazz revivalists the Hot Sardines throw a raucous yuletide extravaganza inspired by classic holiday films (such as White Christmas and It’s a Wonderful Life) and timeless classics, with hat-tips to Louis Armstrong, Edith Piaf, Duke Ellington, and beyond. Get your season swinging with fresh takes on “Mistletoe and Holly,” “Le Noël de la Rue,” “Dance of the Sugar Plum Fairy,” “Blue Christmas,” “Christmas Blues,” “White Christmas,” “Please Come Home for Christmas,” and more. Tickets: Adults $35 • Students: $25",
-      "categories": "Performing Arts Series",
-      "start": 1796862600,
-      "end": 1796862600,
-      "location": "The Ware Center",
-      "price": "$25 to $35",
-      "all_day": false,
-      "end_known": false,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/the-hot-sardines-holiday-stomp.jpg",
-      "ticket_url": "https://www.etix.com/ticket/p/79348382/the-hot-sardines-holiday-stomp-lancaster-ware-center-for-the-arts?partner_id=100"
+      "poster": "https://artsmu.com/wp-content/uploads/2026/08/tommy-dorsey-orchestra-sentimental-for-the-season.jpg"
     },
     {
       "source": "Ware / Millersville",

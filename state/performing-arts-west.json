@@ -78,7 +78,7 @@
       "website": "",
       "price": "Not supplied by this calendar; check event details",
       "start": 1797692400,
-      "end": 1797692400,
+      "end": 1804345200,
       "all_day": false,
       "status": "CONFIRMED",
       "direct": true,
@@ -92,9 +92,12 @@
       "id": "discovery-9744a4c4d7f448db4081a868d262c448",
       "member_keys": [
         "Appell Center|https://appellcenter.org/show/tot-rock-3/",
-        "Appell Center|https://appellcenter.org/show/tot-rock-2/"
+        "Appell Center|https://appellcenter.org/show/tot-rock-2/",
+        "Appell Center|https://appellcenter.org/show/tot-rock/",
+        "Appell Center|https://appellcenter.org/show/tot-rock-35/",
+        "Appell Center|https://appellcenter.org/show/tot-rock-34/"
       ],
-      "kind": "Events",
+      "kind": "Engagements",
       "occurrences": [
         {
           "source": "Appell Center",
@@ -118,18 +121,126 @@
           "arts_role": "venue",
           "interest": "Selected direct source: Appell Center",
           "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "5212",
+          "series": "https://appellcenter.org/show/tot-rock-2/",
+          "title": "TOT ROCK",
+          "description": "",
+          "categories": "Family Events, Learning & Engagement",
+          "url": "https://appellcenter.org/show/tot-rock-2/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800111600,
+          "end": 1800111600,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "5210",
+          "series": "https://appellcenter.org/show/tot-rock/",
+          "title": "TOT ROCK",
+          "description": "",
+          "categories": "Family Events, Learning & Engagement",
+          "url": "https://appellcenter.org/show/tot-rock/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1801926000,
+          "end": 1801926000,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW3.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "4119",
+          "series": "https://appellcenter.org/show/tot-rock-35/",
+          "title": "TOT ROCK",
+          "description": "",
+          "categories": "Family Events, Learning & Engagement",
+          "url": "https://appellcenter.org/show/tot-rock-35/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1803135600,
+          "end": 1803135600,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "4116",
+          "series": "https://appellcenter.org/show/tot-rock-34/",
+          "title": "TOT ROCK",
+          "description": "",
+          "categories": "Family Events, Learning & Engagement",
+          "url": "https://appellcenter.org/show/tot-rock-34/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1804345200,
+          "end": 1804345200,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
         }
       ],
       "sources": [
         {
           "name": "Appell Center",
           "url": "https://appellcenter.org/show/tot-rock-3/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/tot-rock-2/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/tot-rock/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/tot-rock-35/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/tot-rock-34/"
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1796584840.85268,
-      "sequence": 1,
-      "signature": "{\"title\":\"TOT ROCK\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5214\",\"series\":\"https://appellcenter.org/show/tot-rock-3/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797692400,\"end\":1797692400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 2,
+      "signature": "{\"title\":\"TOT ROCK\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5214\",\"series\":\"https://appellcenter.org/show/tot-rock-3/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797692400,\"end\":1797692400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5212\",\"series\":\"https://appellcenter.org/show/tot-rock-2/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800111600,\"end\":1800111600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5210\",\"series\":\"https://appellcenter.org/show/tot-rock/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1801926000,\"end\":1801926000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW3.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4119\",\"series\":\"https://appellcenter.org/show/tot-rock-35/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-35/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1803135600,\"end\":1803135600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4116\",\"series\":\"https://appellcenter.org/show/tot-rock-34/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-34/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804345200,\"end\":1804345200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-35/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-34/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-8caf4dc981b9836adf5f37307da77b28": {
       "source": "Appell Center",
@@ -469,7 +580,7 @@
       "website": "",
       "price": "Not supplied by this calendar; check event details",
       "start": 1797695100,
-      "end": 1797695100,
+      "end": 1803138300,
       "all_day": false,
       "status": "CONFIRMED",
       "direct": true,
@@ -482,9 +593,11 @@
       "covered_company": false,
       "id": "discovery-78d9229b3ac83ede27b8473bdb126f8c",
       "member_keys": [
-        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-4/"
+        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-4/",
+        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-6/",
+        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-7/"
       ],
-      "kind": "Events",
+      "kind": "Engagements",
       "occurrences": [
         {
           "source": "Appell Center",
@@ -508,18 +621,72 @@
           "arts_role": "venue",
           "interest": "Selected direct source: Appell Center",
           "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "4623",
+          "series": "https://appellcenter.org/show/antonios-imagination-hour-6/",
+          "title": "ANTONIO’S IMAGINATION HOUR",
+          "description": "",
+          "categories": "Learning & Engagement",
+          "url": "https://appellcenter.org/show/antonios-imagination-hour-6/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800114300,
+          "end": 1800114300,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "4121",
+          "series": "https://appellcenter.org/show/antonios-imagination-hour-7/",
+          "title": "ANTONIO’S IMAGINATION HOUR",
+          "description": "",
+          "categories": "Learning & Engagement",
+          "url": "https://appellcenter.org/show/antonios-imagination-hour-7/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": [],
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1803138300,
+          "end": 1803138300,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
         }
       ],
       "sources": [
         {
           "name": "Appell Center",
           "url": "https://appellcenter.org/show/antonios-imagination-hour-4/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/antonios-imagination-hour-6/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/antonios-imagination-hour-7/"
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"3695\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797695100,\"end\":1797695100,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"3695\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797695100,\"end\":1797695100,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4623\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800114300,\"end\":1800114300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4121\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1803138300,\"end\":1803138300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-aec196cb51b7b525f354a5e16daf86c1": {
       "source": "Appell Center",
@@ -1194,7 +1361,7 @@
       "source": "Appell Center",
       "source_id": "6177",
       "series": "https://appellcenter.org/show/punch-brothers-jeff-tweedy/",
-      "title": "WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour",
+      "title": "WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour – LOW TICKET ALERT!",
       "description": "",
       "categories": "Concerts",
       "url": "https://appellcenter.org/show/punch-brothers-jeff-tweedy/",
@@ -1224,7 +1391,7 @@
           "source": "Appell Center",
           "source_id": "6177",
           "series": "https://appellcenter.org/show/punch-brothers-jeff-tweedy/",
-          "title": "WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour",
+          "title": "WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour – LOW TICKET ALERT!",
           "description": "",
           "categories": "Concerts",
           "url": "https://appellcenter.org/show/punch-brothers-jeff-tweedy/",
@@ -1251,9 +1418,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6177\",\"series\":\"https://appellcenter.org/show/punch-brothers-jeff-tweedy/\",\"title\":\"WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour\",\"description\":\"\",\"categories\":\"Concerts\",\"url\":\"https://appellcenter.org/show/punch-brothers-jeff-tweedy/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1802910600,\"end\":1802910600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/PBJ-16-9.png\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/punch-brothers-jeff-tweedy/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour – LOW TICKET ALERT!\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6177\",\"series\":\"https://appellcenter.org/show/punch-brothers-jeff-tweedy/\",\"title\":\"WXPN Welcomes PUNCH BROTHERS & JEFF TWEEDY: PB&J 2027 Tour – LOW TICKET ALERT!\",\"description\":\"\",\"categories\":\"Concerts\",\"url\":\"https://appellcenter.org/show/punch-brothers-jeff-tweedy/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1802910600,\"end\":1802910600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/PBJ-16-9.png\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/punch-brothers-jeff-tweedy/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-39b306a9e7db5d1fdbbc1da883db4c02": {
       "source": "Appell Center",
@@ -1722,7 +1889,7 @@
       "url": "https://www.openstagehbg.com/shows/emmetotter27",
       "description": "Now - Dec 23",
       "categories": "",
-      "start": 1796619600,
+      "start": 1797310800,
       "end": 1798088399,
       "location": "Open Stage",
       "price": "Not supplied by this source; check event details",
@@ -1749,7 +1916,7 @@
           "url": "https://www.openstagehbg.com/shows/emmetotter27",
           "description": "Now - Dec 23",
           "categories": "",
-          "start": 1796619600,
+          "start": 1797310800,
           "end": 1798088399,
           "location": "Open Stage",
           "price": "Not supplied by this source; check event details",
@@ -1769,9 +1936,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1796690100.81787,
-      "sequence": 1,
-      "signature": "{\"title\":\"Emmet Otter's Jug-Band Christmas\",\"description\":\"Now - Dec 23\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"series\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"title\":\"Emmet Otter's Jug-Band Christmas\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\",\"description\":\"Now - Dec 23\",\"categories\":\"\",\"start\":1796619600,\"end\":1798088399,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 2,
+      "signature": "{\"title\":\"Emmet Otter's Jug-Band Christmas\",\"description\":\"Now - Dec 23\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"series\":\"https://www.openstagehbg.com/shows/emmetotter27 emmet otters jug band christmas\",\"title\":\"Emmet Otter's Jug-Band Christmas\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\",\"description\":\"Now - Dec 23\",\"categories\":\"\",\"start\":1797310800,\"end\":1798088399,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/emmetotter27\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-78737e98a9fb51aec44d222711733602": {
       "source": "Open Stage",
@@ -1779,10 +1946,10 @@
       "series": "https://www.openstagehbg.com/shows/efflive eff live",
       "title": "EFF Live!",
       "url": "https://www.openstagehbg.com/shows/efflive",
-      "description": "Tue, Dec 8 at 7:30pm",
+      "description": "Fri, Dec 22 at 7:30pm",
       "categories": "",
-      "start": 1796706000,
-      "end": 1796792399,
+      "start": 1797915600,
+      "end": 1798001999,
       "location": "Open Stage",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -1806,10 +1973,10 @@
           "series": "https://www.openstagehbg.com/shows/efflive eff live",
           "title": "EFF Live!",
           "url": "https://www.openstagehbg.com/shows/efflive",
-          "description": "Tue, Dec 8 at 7:30pm",
+          "description": "Fri, Dec 22 at 7:30pm",
           "categories": "",
-          "start": 1796706000,
-          "end": 1796792399,
+          "start": 1797915600,
+          "end": 1798001999,
           "location": "Open Stage",
           "price": "Not supplied by this source; check event details",
           "all_day": true,
@@ -1828,9 +1995,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"EFF Live!\",\"description\":\"Tue, Dec 8 at 7:30pm\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/efflive eff live\",\"series\":\"https://www.openstagehbg.com/shows/efflive eff live\",\"title\":\"EFF Live!\",\"url\":\"https://www.openstagehbg.com/shows/efflive\",\"description\":\"Tue, Dec 8 at 7:30pm\",\"categories\":\"\",\"start\":1796706000,\"end\":1796792399,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/efflive\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"EFF Live!\",\"description\":\"Fri, Dec 22 at 7:30pm\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/efflive eff live\",\"series\":\"https://www.openstagehbg.com/shows/efflive eff live\",\"title\":\"EFF Live!\",\"url\":\"https://www.openstagehbg.com/shows/efflive\",\"description\":\"Fri, Dec 22 at 7:30pm\",\"categories\":\"\",\"start\":1797915600,\"end\":1798001999,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/efflive\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-b021ae41b6b1aa75fa26c509687a6561": {
       "source": "Open Stage",
@@ -2074,9 +2241,9 @@
       "series": "https://www.openstagehbg.com/shows/whosholiday27 whos holiday",
       "title": "Who's Holiday",
       "url": "https://www.openstagehbg.com/shows/whosholiday27",
-      "description": "Dec 3 - Dec 22",
+      "description": "Now - Dec 22",
       "categories": "",
-      "start": 1796274000,
+      "start": 1797310800,
       "end": 1798001999,
       "location": "Open Stage",
       "price": "Not supplied by this source; check event details",
@@ -2101,9 +2268,9 @@
           "series": "https://www.openstagehbg.com/shows/whosholiday27 whos holiday",
           "title": "Who's Holiday",
           "url": "https://www.openstagehbg.com/shows/whosholiday27",
-          "description": "Dec 3 - Dec 22",
+          "description": "Now - Dec 22",
           "categories": "",
-          "start": 1796274000,
+          "start": 1797310800,
           "end": 1798001999,
           "location": "Open Stage",
           "price": "Not supplied by this source; check event details",
@@ -2123,9 +2290,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Who's Holiday\",\"description\":\"Dec 3 - Dec 22\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/whosholiday27 whos holiday\",\"series\":\"https://www.openstagehbg.com/shows/whosholiday27 whos holiday\",\"title\":\"Who's Holiday\",\"url\":\"https://www.openstagehbg.com/shows/whosholiday27\",\"description\":\"Dec 3 - Dec 22\",\"categories\":\"\",\"start\":1796274000,\"end\":1798001999,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/whosholiday27\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"Who's Holiday\",\"description\":\"Now - Dec 22\",\"occurrences\":[{\"source\":\"Open Stage\",\"source_id\":\"https://www.openstagehbg.com/shows/whosholiday27 whos holiday\",\"series\":\"https://www.openstagehbg.com/shows/whosholiday27 whos holiday\",\"title\":\"Who's Holiday\",\"url\":\"https://www.openstagehbg.com/shows/whosholiday27\",\"description\":\"Now - Dec 22\",\"categories\":\"\",\"start\":1797310800,\"end\":1798001999,\"location\":\"Open Stage\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Open Stage\",\"venue_key\":\"open stage\"}],\"sources\":[{\"name\":\"Open Stage\",\"url\":\"https://www.openstagehbg.com/shows/whosholiday27\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-1f7f4fd6ad70317dbb39e44b559307b8": {
       "source": "Open Stage",
@@ -6062,10 +6229,10 @@
       "series": "https://www.westshoretheatre.org/tickets/#jazz harrisburg jazz collective",
       "title": "Harrisburg Jazz Collective",
       "url": "https://www.westshoretheatre.org/tickets/#jazz",
-      "description": "Harrisburg Jazz Collective Tuesday, December 8 7 p.m. 7 p.m. Tickets",
+      "description": "Harrisburg Jazz Collective Tuesday, January 12 7 p.m. 7 p.m. Tickets",
       "categories": "",
-      "start": 1796706000,
-      "end": 1796792399,
+      "start": 1799730000,
+      "end": 1799816399,
       "location": "West Shore Theatre",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -6089,10 +6256,10 @@
           "series": "https://www.westshoretheatre.org/tickets/#jazz harrisburg jazz collective",
           "title": "Harrisburg Jazz Collective",
           "url": "https://www.westshoretheatre.org/tickets/#jazz",
-          "description": "Harrisburg Jazz Collective Tuesday, December 8 7 p.m. 7 p.m. Tickets",
+          "description": "Harrisburg Jazz Collective Tuesday, January 12 7 p.m. 7 p.m. Tickets",
           "categories": "",
-          "start": 1796706000,
-          "end": 1796792399,
+          "start": 1799730000,
+          "end": 1799816399,
           "location": "West Shore Theatre",
           "price": "Not supplied by this source; check event details",
           "all_day": true,
@@ -6111,9 +6278,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Harrisburg Jazz Collective\",\"description\":\"Harrisburg Jazz Collective Tuesday, December 8 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#jazz harrisburg jazz collective\",\"series\":\"https://www.westshoretheatre.org/tickets/#jazz harrisburg jazz collective\",\"title\":\"Harrisburg Jazz Collective\",\"url\":\"https://www.westshoretheatre.org/tickets/#jazz\",\"description\":\"Harrisburg Jazz Collective Tuesday, December 8 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1796706000,\"end\":1796792399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#jazz\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"Harrisburg Jazz Collective\",\"description\":\"Harrisburg Jazz Collective Tuesday, January 12 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#jazz harrisburg jazz collective\",\"series\":\"https://www.westshoretheatre.org/tickets/#jazz harrisburg jazz collective\",\"title\":\"Harrisburg Jazz Collective\",\"url\":\"https://www.westshoretheatre.org/tickets/#jazz\",\"description\":\"Harrisburg Jazz Collective Tuesday, January 12 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1799730000,\"end\":1799816399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#jazz\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-a5363be551fc0786de5a1107e9f376c1": {
       "source": "West Shore Theatre",
@@ -7442,6 +7609,530 @@
       "updated_at": 1797215545.17256,
       "sequence": 0,
       "signature": "{\"title\":\"YORK SYMPHONY: BEETHOVEN & BIG DREAMS\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"4313\",\"series\":\"https://appellcenter.org/show/york-symphony-beethoven-big-dreams/\",\"title\":\"YORK SYMPHONY: BEETHOVEN & BIG DREAMS\",\"description\":\"\",\"categories\":\"Classical\",\"url\":\"https://appellcenter.org/show/york-symphony-beethoven-big-dreams/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804984200,\"end\":1804984200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/YSO-2627-Classical-4-Beethoven-Big-Dreams-2000x1000-1.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/york-symphony-beethoven-big-dreams/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-cdc624545998f379e8c592d0fbc86651": {
+      "source": "Appell Center",
+      "source_id": "4215",
+      "series": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/",
+      "title": "THE OUTLET: MUSIC & POETRY OPEN MIC plus WRITING WORKSHOP",
+      "description": "",
+      "categories": "Learning & Engagement, Spoken Word",
+      "url": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/",
+      "location": "The Studio, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799970300,
+      "end": 1804808700,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "the studio",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-cdc624545998f379e8c592d0fbc86651",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/",
+        "Appell Center|https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "4215",
+          "series": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/",
+          "title": "THE OUTLET: MUSIC & POETRY OPEN MIC plus WRITING WORKSHOP",
+          "description": "",
+          "categories": "Learning & Engagement, Spoken Word",
+          "url": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1799970300,
+          "end": 1799970300,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "4214",
+          "series": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/",
+          "title": "THE OUTLET: MUSIC & POETRY OPEN MIC plus WRITING WORKSHOP",
+          "description": "",
+          "categories": "Learning & Engagement, Spoken Word",
+          "url": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1804808700,
+          "end": 1804808700,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"THE OUTLET: MUSIC & POETRY OPEN MIC plus WRITING WORKSHOP\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"4215\",\"series\":\"https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/\",\"title\":\"THE OUTLET: MUSIC & POETRY OPEN MIC plus WRITING WORKSHOP\",\"description\":\"\",\"categories\":\"Learning & Engagement, Spoken Word\",\"url\":\"https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1799970300,\"end\":1799970300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4214\",\"series\":\"https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/\",\"title\":\"THE OUTLET: MUSIC & POETRY OPEN MIC plus WRITING WORKSHOP\",\"description\":\"\",\"categories\":\"Learning & Engagement, Spoken Word\",\"url\":\"https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804808700,\"end\":1804808700,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/the-outlet-plus-writing-workshop-march-11/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-14b9c79b2946e62e79cfa54c19f75fe2": {
+      "source": "Appell Center",
+      "source_id": "6881",
+      "series": "https://appellcenter.org/show/improv-jam-3/",
+      "title": "IMPROV JAM",
+      "description": "",
+      "categories": "Comedy, Learning & Engagement",
+      "url": "https://appellcenter.org/show/improv-jam-3/",
+      "location": "The Studio, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800820800,
+      "end": 1800820800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "the studio",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-14b9c79b2946e62e79cfa54c19f75fe2",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/improv-jam-3/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "6881",
+          "series": "https://appellcenter.org/show/improv-jam-3/",
+          "title": "IMPROV JAM",
+          "description": "",
+          "categories": "Comedy, Learning & Engagement",
+          "url": "https://appellcenter.org/show/improv-jam-3/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1800820800,
+          "end": 1800820800,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/improv-jam-3/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"IMPROV JAM\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6881\",\"series\":\"https://appellcenter.org/show/improv-jam-3/\",\"title\":\"IMPROV JAM\",\"description\":\"\",\"categories\":\"Comedy, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/improv-jam-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800820800,\"end\":1800820800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/improv-jam-3/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-79a68f06fefe403148b79f4916cd7f80": {
+      "source": "Appell Center",
+      "source_id": "4217",
+      "series": "https://appellcenter.org/show/the-outlet-feb-11/",
+      "title": "THE OUTLET: MUSIC & POETRY OPEN MIC",
+      "description": "",
+      "categories": "Learning & Engagement, Spoken Word",
+      "url": "https://appellcenter.org/show/the-outlet-feb-11/",
+      "location": "The Studio, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802389500,
+      "end": 1802389500,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "the studio",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-79a68f06fefe403148b79f4916cd7f80",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/the-outlet-feb-11/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "4217",
+          "series": "https://appellcenter.org/show/the-outlet-feb-11/",
+          "title": "THE OUTLET: MUSIC & POETRY OPEN MIC",
+          "description": "",
+          "categories": "Learning & Engagement, Spoken Word",
+          "url": "https://appellcenter.org/show/the-outlet-feb-11/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1802389500,
+          "end": 1802389500,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/the-outlet-feb-11/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"THE OUTLET: MUSIC & POETRY OPEN MIC\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"4217\",\"series\":\"https://appellcenter.org/show/the-outlet-feb-11/\",\"title\":\"THE OUTLET: MUSIC & POETRY OPEN MIC\",\"description\":\"\",\"categories\":\"Learning & Engagement, Spoken Word\",\"url\":\"https://appellcenter.org/show/the-outlet-feb-11/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1802389500,\"end\":1802389500,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/The-Outlet_cropped-hero.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/the-outlet-feb-11/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-175ee71542d6a54b5b44397dbe322dee": {
+      "source": "Appell Center",
+      "source_id": "6866",
+      "series": "https://appellcenter.org/show/caplive-the-secret-sisters/",
+      "title": "CAPLIVE: THE SECRET SISTERS",
+      "description": "",
+      "categories": "Concerts",
+      "url": "https://appellcenter.org/show/caplive-the-secret-sisters/",
+      "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804379400,
+      "end": 1804379400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/TheSecretSisters_DavidMcClister_cropped-scaled.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "capitol theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-175ee71542d6a54b5b44397dbe322dee",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/caplive-the-secret-sisters/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "6866",
+          "series": "https://appellcenter.org/show/caplive-the-secret-sisters/",
+          "title": "CAPLIVE: THE SECRET SISTERS",
+          "description": "",
+          "categories": "Concerts",
+          "url": "https://appellcenter.org/show/caplive-the-secret-sisters/",
+          "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1804379400,
+          "end": 1804379400,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/TheSecretSisters_DavidMcClister_cropped-scaled.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "capitol theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/caplive-the-secret-sisters/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"CAPLIVE: THE SECRET SISTERS\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6866\",\"series\":\"https://appellcenter.org/show/caplive-the-secret-sisters/\",\"title\":\"CAPLIVE: THE SECRET SISTERS\",\"description\":\"\",\"categories\":\"Concerts\",\"url\":\"https://appellcenter.org/show/caplive-the-secret-sisters/\",\"location\":\"Capitol Theatre, 50 N George St, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804379400,\"end\":1804379400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TheSecretSisters_DavidMcClister_cropped-scaled.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"capitol theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/caplive-the-secret-sisters/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-0666230cff9257598b0c215215f4e331": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert",
+      "title": "Sonic Live in Concert",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/",
+      "description": "Sonic Live in Concert 3/14/2027 7:00 PM pin iconHershey Theatre Tickets for Sonic Live in Concert on 3/14/2027 Info about Sonic Live in Concert on 3/14/2027",
+      "categories": "",
+      "start": 1805000400,
+      "end": 1805083199,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-0666230cff9257598b0c215215f4e331",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert",
+          "title": "Sonic Live in Concert",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/",
+          "description": "Sonic Live in Concert 3/14/2027 7:00 PM pin iconHershey Theatre Tickets for Sonic Live in Concert on 3/14/2027 Info about Sonic Live in Concert on 3/14/2027",
+          "categories": "",
+          "start": 1805000400,
+          "end": 1805083199,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Sonic Live in Concert\",\"description\":\"Sonic Live in Concert 3/14/2027 7:00 PM pin iconHershey Theatre Tickets for Sonic Live in Concert on 3/14/2027 Info about Sonic Live in Concert on 3/14/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/ sonic live in concert\",\"title\":\"Sonic Live in Concert\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/\",\"description\":\"Sonic Live in Concert 3/14/2027 7:00 PM pin iconHershey Theatre Tickets for Sonic Live in Concert on 3/14/2027 Info about Sonic Live in Concert on 3/14/2027\",\"categories\":\"\",\"start\":1805000400,\"end\":1805083199,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-701bba8cb22c76e2b271d39a2a8d7ed5": {
+      "source": "Lebanon Community Theatre",
+      "source_id": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues",
+      "series": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues",
+      "title": "THE VAGINA MONOLOGUES",
+      "url": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions",
+      "description": "PERFORMANCES: February 20th, 2027 2:30 pm & 7:30 pm.",
+      "categories": "",
+      "start": 1803099600,
+      "end": 1803185999,
+      "location": "Lebanon Community Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company",
+      "interest": "Selected direct source: Lebanon Community Theatre",
+      "venue_key": "lebanon community theatre",
+      "arts_organization": "Lebanon Community Theatre",
+      "covered_company": true,
+      "id": "discovery-701bba8cb22c76e2b271d39a2a8d7ed5",
+      "member_keys": [
+        "Lebanon Community Theatre|https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Lebanon Community Theatre",
+          "source_id": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues",
+          "series": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues",
+          "title": "THE VAGINA MONOLOGUES",
+          "url": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions",
+          "description": "PERFORMANCES: February 20th, 2027 2:30 pm & 7:30 pm.",
+          "categories": "",
+          "start": 1803099600,
+          "end": 1803185999,
+          "location": "Lebanon Community Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "company",
+          "interest": "Selected direct source: Lebanon Community Theatre",
+          "venue_key": "lebanon community theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Lebanon Community Theatre",
+          "url": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"THE VAGINA MONOLOGUES\",\"description\":\"PERFORMANCES: February 20th, 2027 2:30 pm & 7:30 pm.\",\"occurrences\":[{\"source\":\"Lebanon Community Theatre\",\"source_id\":\"https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues\",\"series\":\"https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues\",\"title\":\"THE VAGINA MONOLOGUES\",\"url\":\"https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions\",\"description\":\"PERFORMANCES: February 20th, 2027 2:30 pm & 7:30 pm.\",\"categories\":\"\",\"start\":1803099600,\"end\":1803185999,\"location\":\"Lebanon Community Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Lebanon Community Theatre\",\"venue_key\":\"lebanon community theatre\"}],\"sources\":[{\"name\":\"Lebanon Community Theatre\",\"url\":\"https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-d1b261ea67315596faa2771bbf1a7f6e": {
+      "source": "Oyster Mill Playhouse",
+      "source_id": "https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical",
+      "series": "https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical",
+      "title": "Shout the Mod Musical",
+      "url": "https://oystermillplayhouse.com/shout-the-mod-musical",
+      "description": "",
+      "categories": "",
+      "start": 1815710400,
+      "end": 1817179199,
+      "location": "Oyster Mill Playhouse",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company",
+      "interest": "Selected direct source: Oyster Mill Playhouse",
+      "venue_key": "oyster mill playhouse",
+      "arts_organization": "Oyster Mill Playhouse",
+      "covered_company": true,
+      "id": "discovery-d1b261ea67315596faa2771bbf1a7f6e",
+      "member_keys": [
+        "Oyster Mill Playhouse|https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "Oyster Mill Playhouse",
+          "source_id": "https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical",
+          "series": "https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical",
+          "title": "Shout the Mod Musical",
+          "url": "https://oystermillplayhouse.com/shout-the-mod-musical",
+          "description": "",
+          "categories": "",
+          "start": 1815710400,
+          "end": 1817179199,
+          "location": "Oyster Mill Playhouse",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "company",
+          "interest": "Selected direct source: Oyster Mill Playhouse",
+          "venue_key": "oyster mill playhouse"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oyster Mill Playhouse",
+          "url": "https://oystermillplayhouse.com/shout-the-mod-musical"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Shout the Mod Musical\",\"description\":\"\",\"occurrences\":[{\"source\":\"Oyster Mill Playhouse\",\"source_id\":\"https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical\",\"series\":\"https://oystermillplayhouse.com/shout-the-mod-musical shout the mod musical\",\"title\":\"Shout the Mod Musical\",\"url\":\"https://oystermillplayhouse.com/shout-the-mod-musical\",\"description\":\"\",\"categories\":\"\",\"start\":1815710400,\"end\":1817179199,\"location\":\"Oyster Mill Playhouse\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Oyster Mill Playhouse\",\"venue_key\":\"oyster mill playhouse\"}],\"sources\":[{\"name\":\"Oyster Mill Playhouse\",\"url\":\"https://oystermillplayhouse.com/shout-the-mod-musical\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-dc0fbae7646517f5dffe4224ec946a89": {
+      "source": "Oyster Mill Playhouse",
+      "source_id": "https://oystermillplayhouse.com/dangerous-corner dangerous corner",
+      "series": "https://oystermillplayhouse.com/dangerous-corner dangerous corner",
+      "title": "Dangerous Corner",
+      "url": "https://oystermillplayhouse.com/dangerous-corner",
+      "description": "",
+      "categories": "",
+      "start": 1820548800,
+      "end": 1822017599,
+      "location": "Oyster Mill Playhouse",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company",
+      "interest": "Selected direct source: Oyster Mill Playhouse",
+      "venue_key": "oyster mill playhouse",
+      "arts_organization": "Oyster Mill Playhouse",
+      "covered_company": true,
+      "id": "discovery-dc0fbae7646517f5dffe4224ec946a89",
+      "member_keys": [
+        "Oyster Mill Playhouse|https://oystermillplayhouse.com/dangerous-corner dangerous corner"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "Oyster Mill Playhouse",
+          "source_id": "https://oystermillplayhouse.com/dangerous-corner dangerous corner",
+          "series": "https://oystermillplayhouse.com/dangerous-corner dangerous corner",
+          "title": "Dangerous Corner",
+          "url": "https://oystermillplayhouse.com/dangerous-corner",
+          "description": "",
+          "categories": "",
+          "start": 1820548800,
+          "end": 1822017599,
+          "location": "Oyster Mill Playhouse",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "company",
+          "interest": "Selected direct source: Oyster Mill Playhouse",
+          "venue_key": "oyster mill playhouse"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Oyster Mill Playhouse",
+          "url": "https://oystermillplayhouse.com/dangerous-corner"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Dangerous Corner\",\"description\":\"\",\"occurrences\":[{\"source\":\"Oyster Mill Playhouse\",\"source_id\":\"https://oystermillplayhouse.com/dangerous-corner dangerous corner\",\"series\":\"https://oystermillplayhouse.com/dangerous-corner dangerous corner\",\"title\":\"Dangerous Corner\",\"url\":\"https://oystermillplayhouse.com/dangerous-corner\",\"description\":\"\",\"categories\":\"\",\"start\":1820548800,\"end\":1822017599,\"location\":\"Oyster Mill Playhouse\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Oyster Mill Playhouse\",\"venue_key\":\"oyster mill playhouse\"}],\"sources\":[{\"name\":\"Oyster Mill Playhouse\",\"url\":\"https://oystermillplayhouse.com/dangerous-corner\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

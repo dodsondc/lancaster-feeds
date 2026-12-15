@@ -486,7 +486,7 @@
       "series": "https://millercenter.racc.edu/pinocchio pinocchio",
       "title": "Pinocchio",
       "url": "https://millercenter.racc.edu/pinocchio",
-      "description": "Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2026 at 11am & 2pm",
+      "description": "Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2027 at 11am & 2pm",
       "categories": "",
       "start": 1801803600,
       "end": 1801889999,
@@ -514,7 +514,7 @@
           "series": "https://millercenter.racc.edu/pinocchio pinocchio",
           "title": "Pinocchio",
           "url": "https://millercenter.racc.edu/pinocchio",
-          "description": "Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2026 at 11am & 2pm",
+          "description": "Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2027 at 11am & 2pm",
           "categories": "",
           "start": 1801803600,
           "end": 1801889999,
@@ -537,9 +537,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Pinocchio\",\"description\":\"Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2026 at 11am & 2pm\",\"occurrences\":[{\"source\":\"Miller Center for the Arts\",\"source_id\":\"https://millercenter.racc.edu/pinocchio pinocchio\",\"series\":\"https://millercenter.racc.edu/pinocchio pinocchio\",\"title\":\"Pinocchio\",\"url\":\"https://millercenter.racc.edu/pinocchio\",\"description\":\"Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2026 at 11am & 2pm\",\"categories\":\"\",\"start\":1801803600,\"end\":1801889999,\"location\":\"Miller Center for the Arts\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"poster\":\"https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-10/webImagePinocchio_0.png?h=201fd0b0&itok=f1nWJFEq\",\"interest\":\"Selected direct source: Miller Center for the Arts\",\"venue_key\":\"miller center for the arts\"}],\"sources\":[{\"name\":\"Miller Center for the Arts\",\"url\":\"https://millercenter.racc.edu/pinocchio\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"Pinocchio\",\"description\":\"Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2027 at 11am & 2pm\",\"occurrences\":[{\"source\":\"Miller Center for the Arts\",\"source_id\":\"https://millercenter.racc.edu/pinocchio pinocchio\",\"series\":\"https://millercenter.racc.edu/pinocchio pinocchio\",\"title\":\"Pinocchio\",\"url\":\"https://millercenter.racc.edu/pinocchio\",\"description\":\"Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2027 at 11am & 2pm\",\"categories\":\"\",\"start\":1801803600,\"end\":1801889999,\"location\":\"Miller Center for the Arts\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"poster\":\"https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-10/webImagePinocchio_0.png?h=201fd0b0&itok=f1nWJFEq\",\"interest\":\"Selected direct source: Miller Center for the Arts\",\"venue_key\":\"miller center for the arts\"}],\"sources\":[{\"name\":\"Miller Center for the Arts\",\"url\":\"https://millercenter.racc.edu/pinocchio\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-70be6a6c9ea28d4f990e558392c90ae6": {
       "source": "Miller Center for the Arts",
@@ -1580,7 +1580,7 @@
       "source": "Colonial Theatre",
       "source_id": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville",
       "series": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville",
-      "title": "Joe DeRosa, Home for the Holidays 2: Lost in Phoenixville",
+      "title": "Joe DeRosa – Home for the Holidays 2: Lost in Phoenixville",
       "url": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/",
       "description": "Dec 19, 2026",
       "categories": "",
@@ -1607,7 +1607,7 @@
           "source": "Colonial Theatre",
           "source_id": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville",
           "series": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville",
-          "title": "Joe DeRosa, Home for the Holidays 2: Lost in Phoenixville",
+          "title": "Joe DeRosa – Home for the Holidays 2: Lost in Phoenixville",
           "url": "https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/",
           "description": "Dec 19, 2026",
           "categories": "",
@@ -1631,9 +1631,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1795992680.99287,
-      "sequence": 0,
-      "signature": "{\"title\":\"Joe DeRosa, Home for the Holidays 2: Lost in Phoenixville\",\"description\":\"Dec 19, 2026\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville\",\"series\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville\",\"title\":\"Joe DeRosa, Home for the Holidays 2: Lost in Phoenixville\",\"url\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/\",\"description\":\"Dec 19, 2026\",\"categories\":\"\",\"start\":1797656400,\"end\":1797742799,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797324194.375,
+      "sequence": 1,
+      "signature": "{\"title\":\"Joe DeRosa – Home for the Holidays 2: Lost in Phoenixville\",\"description\":\"Dec 19, 2026\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville\",\"series\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/ joe derosa home for the holidays 2 lost in phoenixville\",\"title\":\"Joe DeRosa – Home for the Holidays 2: Lost in Phoenixville\",\"url\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/\",\"description\":\"Dec 19, 2026\",\"categories\":\"\",\"start\":1797656400,\"end\":1797742799,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/comedy-at-the-colonial/joe-derosa-home-for-the-holidays-2-lost-in-phoenixville/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-f4a02a8ec96590cc1f827923cfb3e340": {
       "source": "Colonial Theatre",
@@ -4379,6 +4379,482 @@
       "updated_at": 1797215545.17256,
       "sequence": 0,
       "signature": "{\"title\":\"Rising Sun Presents SOLAS SHAMROCK CITY Tell God & The Devil Tour 2027\",\"description\":\"Mar 13, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/solas-shamrock-city-tell-god-the-devil-tour-2027/ rising sun presents solas shamrock city tell god the devil tour 2027\",\"series\":\"https://thecolonialtheatre.com/events/live-music/solas-shamrock-city-tell-god-the-devil-tour-2027/ rising sun presents solas shamrock city tell god the devil tour 2027\",\"title\":\"Rising Sun Presents SOLAS SHAMROCK CITY Tell God & The Devil Tour 2027\",\"url\":\"https://thecolonialtheatre.com/events/live-music/solas-shamrock-city-tell-god-the-devil-tour-2027/\",\"description\":\"Mar 13, 2027\",\"categories\":\"\",\"start\":1804914000,\"end\":1805000399,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/solas-shamrock-city-tell-god-the-devil-tour-2027/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-7155b84554b132f230c2befec9b0b201": {
+      "source": "Santander Arena and Performing Arts Center",
+      "source_id": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra",
+      "series": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra",
+      "title": "Reading Symphony Orchestra",
+      "url": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15",
+      "description": "December 31, 2026",
+      "categories": "",
+      "start": 1798693200,
+      "end": 1798779599,
+      "location": "Santander Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Santander Arena and Performing Arts Center",
+      "venue_key": "santander performing arts center",
+      "arts_organization": "Santander Arena and Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-7155b84554b132f230c2befec9b0b201",
+      "member_keys": [
+        "Santander Arena and Performing Arts Center|https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Santander Arena and Performing Arts Center",
+          "source_id": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra",
+          "series": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra",
+          "title": "Reading Symphony Orchestra",
+          "url": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15",
+          "description": "December 31, 2026",
+          "categories": "",
+          "start": 1798693200,
+          "end": 1798779599,
+          "location": "Santander Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Santander Arena and Performing Arts Center",
+          "venue_key": "santander performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Santander Arena and Performing Arts Center",
+          "url": "https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Reading Symphony Orchestra\",\"description\":\"December 31, 2026\",\"occurrences\":[{\"source\":\"Santander Arena and Performing Arts Center\",\"source_id\":\"https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra\",\"series\":\"https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15 reading symphony orchestra\",\"title\":\"Reading Symphony Orchestra\",\"url\":\"https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15\",\"description\":\"December 31, 2026\",\"categories\":\"\",\"start\":1798693200,\"end\":1798779599,\"location\":\"Santander Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Santander Arena and Performing Arts Center\",\"venue_key\":\"santander performing arts center\"}],\"sources\":[{\"name\":\"Santander Arena and Performing Arts Center\",\"url\":\"https://www.santander-arena.com/events/detail/reading-symphony-orchestra-15\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-1ce13743a9916a7a5c73c9a155d864be": {
+      "source": "Santander Arena and Performing Arts Center",
+      "source_id": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood",
+      "series": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood",
+      "title": "Colin Mochrie & Brad Sherwood",
+      "url": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood",
+      "description": "January 10, 2027",
+      "categories": "",
+      "start": 1799557200,
+      "end": 1799643599,
+      "location": "Santander Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Santander Arena and Performing Arts Center",
+      "venue_key": "santander performing arts center",
+      "arts_organization": "Santander Arena and Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-1ce13743a9916a7a5c73c9a155d864be",
+      "member_keys": [
+        "Santander Arena and Performing Arts Center|https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Santander Arena and Performing Arts Center",
+          "source_id": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood",
+          "series": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood",
+          "title": "Colin Mochrie & Brad Sherwood",
+          "url": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood",
+          "description": "January 10, 2027",
+          "categories": "",
+          "start": 1799557200,
+          "end": 1799643599,
+          "location": "Santander Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Santander Arena and Performing Arts Center",
+          "venue_key": "santander performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Santander Arena and Performing Arts Center",
+          "url": "https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Colin Mochrie & Brad Sherwood\",\"description\":\"January 10, 2027\",\"occurrences\":[{\"source\":\"Santander Arena and Performing Arts Center\",\"source_id\":\"https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood\",\"series\":\"https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood colin mochrie brad sherwood\",\"title\":\"Colin Mochrie & Brad Sherwood\",\"url\":\"https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood\",\"description\":\"January 10, 2027\",\"categories\":\"\",\"start\":1799557200,\"end\":1799643599,\"location\":\"Santander Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Santander Arena and Performing Arts Center\",\"venue_key\":\"santander performing arts center\"}],\"sources\":[{\"name\":\"Santander Arena and Performing Arts Center\",\"url\":\"https://www.santander-arena.com/events/detail/colin-mochrie-brad-sherwood\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-bb79e197d869546f0d039859e6080081": {
+      "source": "Miller Center for the Arts",
+      "source_id": "https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro",
+      "series": "https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro",
+      "title": "Jake Shimabukuro",
+      "url": "https://millercenter.racc.edu/jake-shimabukuro",
+      "description": "Friday, February 19, 2027 at 7:00PM",
+      "categories": "",
+      "start": 1803013200,
+      "end": 1803099599,
+      "location": "Miller Center for the Arts",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/webImageJakeS.png?h=1bf20b39&itok=u9qlyy4E",
+      "interest": "Selected direct source: Miller Center for the Arts",
+      "venue_key": "miller center for the arts",
+      "arts_organization": "Miller Center for the Arts",
+      "covered_company": false,
+      "id": "discovery-bb79e197d869546f0d039859e6080081",
+      "member_keys": [
+        "Miller Center for the Arts|https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Miller Center for the Arts",
+          "source_id": "https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro",
+          "series": "https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro",
+          "title": "Jake Shimabukuro",
+          "url": "https://millercenter.racc.edu/jake-shimabukuro",
+          "description": "Friday, February 19, 2027 at 7:00PM",
+          "categories": "",
+          "start": 1803013200,
+          "end": 1803099599,
+          "location": "Miller Center for the Arts",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/webImageJakeS.png?h=1bf20b39&itok=u9qlyy4E",
+          "interest": "Selected direct source: Miller Center for the Arts",
+          "venue_key": "miller center for the arts"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Miller Center for the Arts",
+          "url": "https://millercenter.racc.edu/jake-shimabukuro"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Jake Shimabukuro\",\"description\":\"Friday, February 19, 2027 at 7:00PM\",\"occurrences\":[{\"source\":\"Miller Center for the Arts\",\"source_id\":\"https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro\",\"series\":\"https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro\",\"title\":\"Jake Shimabukuro\",\"url\":\"https://millercenter.racc.edu/jake-shimabukuro\",\"description\":\"Friday, February 19, 2027 at 7:00PM\",\"categories\":\"\",\"start\":1803013200,\"end\":1803099599,\"location\":\"Miller Center for the Arts\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"poster\":\"https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/webImageJakeS.png?h=1bf20b39&itok=u9qlyy4E\",\"interest\":\"Selected direct source: Miller Center for the Arts\",\"venue_key\":\"miller center for the arts\"}],\"sources\":[{\"name\":\"Miller Center for the Arts\",\"url\":\"https://millercenter.racc.edu/jake-shimabukuro\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-95851bc3ee4725b9c8742fb288887d32": {
+      "source": "Miller Center for the Arts",
+      "source_id": "https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure",
+      "series": "https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure",
+      "title": "Dino-Light: A Glow-In-The-Dark Adventure",
+      "url": "https://millercenter.racc.edu/dino-light",
+      "description": "Sunday, March 14, 2027 @ 2pm & 7pm",
+      "categories": "",
+      "start": 1805000400,
+      "end": 1805083199,
+      "location": "Miller Center for the Arts",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/webImageDinoLight_0.jpg?h=201fd0b0&itok=HQ6pLqa3",
+      "interest": "Selected direct source: Miller Center for the Arts",
+      "venue_key": "miller center for the arts",
+      "arts_organization": "Miller Center for the Arts",
+      "covered_company": false,
+      "id": "discovery-95851bc3ee4725b9c8742fb288887d32",
+      "member_keys": [
+        "Miller Center for the Arts|https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Miller Center for the Arts",
+          "source_id": "https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure",
+          "series": "https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure",
+          "title": "Dino-Light: A Glow-In-The-Dark Adventure",
+          "url": "https://millercenter.racc.edu/dino-light",
+          "description": "Sunday, March 14, 2027 @ 2pm & 7pm",
+          "categories": "",
+          "start": 1805000400,
+          "end": 1805083199,
+          "location": "Miller Center for the Arts",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/webImageDinoLight_0.jpg?h=201fd0b0&itok=HQ6pLqa3",
+          "interest": "Selected direct source: Miller Center for the Arts",
+          "venue_key": "miller center for the arts"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Miller Center for the Arts",
+          "url": "https://millercenter.racc.edu/dino-light"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Dino-Light: A Glow-In-The-Dark Adventure\",\"description\":\"Sunday, March 14, 2027 @ 2pm & 7pm\",\"occurrences\":[{\"source\":\"Miller Center for the Arts\",\"source_id\":\"https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure\",\"series\":\"https://millercenter.racc.edu/dino-light dino light a glow in the dark adventure\",\"title\":\"Dino-Light: A Glow-In-The-Dark Adventure\",\"url\":\"https://millercenter.racc.edu/dino-light\",\"description\":\"Sunday, March 14, 2027 @ 2pm & 7pm\",\"categories\":\"\",\"start\":1805000400,\"end\":1805083199,\"location\":\"Miller Center for the Arts\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"poster\":\"https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/webImageDinoLight_0.jpg?h=201fd0b0&itok=HQ6pLqa3\",\"interest\":\"Selected direct source: Miller Center for the Arts\",\"venue_key\":\"miller center for the arts\"}],\"sources\":[{\"name\":\"Miller Center for the Arts\",\"url\":\"https://millercenter.racc.edu/dino-light\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-3355887d181aba521596353e693452ca": {
+      "source": "Colonial Theatre",
+      "source_id": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama",
+      "series": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama",
+      "title": "Rising Sun Presents Tab Benoit Blues and Brass Winter Tour w/ Bonerama",
+      "url": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/",
+      "description": "Dec 16, 2026",
+      "categories": "",
+      "start": 1797397200,
+      "end": 1797483599,
+      "location": "Colonial Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Colonial Theatre",
+      "venue_key": "colonial theatre",
+      "arts_organization": "Colonial Theatre",
+      "covered_company": false,
+      "id": "discovery-3355887d181aba521596353e693452ca",
+      "member_keys": [
+        "Colonial Theatre|https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Colonial Theatre",
+          "source_id": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama",
+          "series": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama",
+          "title": "Rising Sun Presents Tab Benoit Blues and Brass Winter Tour w/ Bonerama",
+          "url": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/",
+          "description": "Dec 16, 2026",
+          "categories": "",
+          "start": 1797397200,
+          "end": 1797483599,
+          "location": "Colonial Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Colonial Theatre",
+          "venue_key": "colonial theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Colonial Theatre",
+          "url": "https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Rising Sun Presents Tab Benoit Blues and Brass Winter Tour w/ Bonerama\",\"description\":\"Dec 16, 2026\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama\",\"series\":\"https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/ rising sun presents tab benoit blues and brass winter tour w bonerama\",\"title\":\"Rising Sun Presents Tab Benoit Blues and Brass Winter Tour w/ Bonerama\",\"url\":\"https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/\",\"description\":\"Dec 16, 2026\",\"categories\":\"\",\"start\":1797397200,\"end\":1797483599,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/tab-benoit-w-bonerama/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-eb8d839934685a841a13de0f457af8e6": {
+      "source": "Colonial Theatre",
+      "source_id": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion",
+      "series": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion",
+      "title": "THE COLONIAL PRESENTS REZA | Edge of Illusion",
+      "url": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/",
+      "description": "Jan 28, 2027",
+      "categories": "",
+      "start": 1801112400,
+      "end": 1801198799,
+      "location": "Colonial Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Colonial Theatre",
+      "venue_key": "colonial theatre",
+      "arts_organization": "Colonial Theatre",
+      "covered_company": false,
+      "id": "discovery-eb8d839934685a841a13de0f457af8e6",
+      "member_keys": [
+        "Colonial Theatre|https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Colonial Theatre",
+          "source_id": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion",
+          "series": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion",
+          "title": "THE COLONIAL PRESENTS REZA | Edge of Illusion",
+          "url": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/",
+          "description": "Jan 28, 2027",
+          "categories": "",
+          "start": 1801112400,
+          "end": 1801198799,
+          "location": "Colonial Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Colonial Theatre",
+          "venue_key": "colonial theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Colonial Theatre",
+          "url": "https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"THE COLONIAL PRESENTS REZA | Edge of Illusion\",\"description\":\"Jan 28, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion\",\"series\":\"https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/ the colonial presents reza edge of illusion\",\"title\":\"THE COLONIAL PRESENTS REZA | Edge of Illusion\",\"url\":\"https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/\",\"description\":\"Jan 28, 2027\",\"categories\":\"\",\"start\":1801112400,\"end\":1801198799,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/guest-presentations/reza-edge-of-illusion/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-796d29604ead1e301281b0ec08225f62": {
+      "source": "Uptown! Knauer Performing Arts Center",
+      "source_id": "https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase",
+      "series": "https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase",
+      "title": "DCDC Wintr Showcase",
+      "url": "https://uptownwestchester.org/pf/dcdc/",
+      "description": "Featuring solos, duetstrios & group numbers January 24 @ 2:30 PM",
+      "categories": "",
+      "start": 1800766800,
+      "end": 1800853199,
+      "location": "Uptown! Knauer Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+      "venue_key": "uptown knauer performing arts center",
+      "arts_organization": "Uptown! Knauer Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-796d29604ead1e301281b0ec08225f62",
+      "member_keys": [
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase",
+          "series": "https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase",
+          "title": "DCDC Wintr Showcase",
+          "url": "https://uptownwestchester.org/pf/dcdc/",
+          "description": "Featuring solos, duetstrios & group numbers January 24 @ 2:30 PM",
+          "categories": "",
+          "start": 1800766800,
+          "end": 1800853199,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/dcdc/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"DCDC Wintr Showcase\",\"description\":\"Featuring solos, duetstrios & group numbers January 24 @ 2:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase\",\"series\":\"https://uptownwestchester.org/pf/dcdc/ dcdc wintr showcase\",\"title\":\"DCDC Wintr Showcase\",\"url\":\"https://uptownwestchester.org/pf/dcdc/\",\"description\":\"Featuring solos, duetstrios & group numbers January 24 @ 2:30 PM\",\"categories\":\"\",\"start\":1800766800,\"end\":1800853199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/dcdc/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-4fbb0fc8ce7a5d6a599ab69a1074d3c2": {
+      "source": "Uptown! Knauer Performing Arts Center",
+      "source_id": "https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour",
+      "series": "https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour",
+      "title": "Jazz Cocktail Hour",
+      "url": "https://uptownwestchester.org/pf/jazzcocktailfeb/",
+      "description": "Carole King & JamesTaylor Meet The Beatles February 13 @ 7:30 PM",
+      "categories": "",
+      "start": 1802494800,
+      "end": 1802581199,
+      "location": "Uptown! Knauer Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+      "venue_key": "uptown knauer performing arts center",
+      "arts_organization": "Uptown! Knauer Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-4fbb0fc8ce7a5d6a599ab69a1074d3c2",
+      "member_keys": [
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour",
+          "series": "https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour",
+          "title": "Jazz Cocktail Hour",
+          "url": "https://uptownwestchester.org/pf/jazzcocktailfeb/",
+          "description": "Carole King & JamesTaylor Meet The Beatles February 13 @ 7:30 PM",
+          "categories": "",
+          "start": 1802494800,
+          "end": 1802581199,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/jazzcocktailfeb/"
+        }
+      ],
+      "first_seen": 1797324194.375,
+      "updated_at": 1797324194.375,
+      "sequence": 0,
+      "signature": "{\"title\":\"Jazz Cocktail Hour\",\"description\":\"Carole King & JamesTaylor Meet The Beatles February 13 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour\",\"series\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour\",\"title\":\"Jazz Cocktail Hour\",\"url\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/\",\"description\":\"Carole King & JamesTaylor Meet The Beatles February 13 @ 7:30 PM\",\"categories\":\"\",\"start\":1802494800,\"end\":1802581199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

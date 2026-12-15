@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-32332f46bb8d24f56bab48e273a68b8c-20270130T223000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261215T083827Z
+LAST-MODIFIED:20261215T083827Z
+SEQUENCE:0
+DTSTART:20270130T223000Z
+DTEND:20270131T030000Z
+SUMMARY:Cozendagen Winter Festival
+DESCRIPTION:We're back! Join us for Cozendagen\, a free\, community winter 
+ festival at West Art. For one night only\, we're transforming the building
+  into the Cozendagen Ski Lodge — a warm\, inviting retreat designed to m
+ ake January feel a little less bleak and a lot more cozy! Expect ambient l
+ ighting\, candles\, rugs\, comfy seating\, and live acoustic music. Hot so
+ up\, fresh bread\, and dessert will be available\, as well as cozy drinks 
+ from Art Bar. Drop in when you can\, chat with old friends\, meet some new
+  ones\, or simply enjoy resting in a comfy space with good food\, chill mu
+ sic\, and winter vibes done right. Pay what you can\, or not at all! We su
+ ggest $10 per guest if you can swing it. All proceeds help us support the 
+ human artists who are already hard at work making Cozendagen 2027 as magic
+ al as possible. Skål!\n\nPrice: Not supplied by this source\; check event
+  details\n\nSchedule listed: Jan 30\, 2027 · 05:30 PM EST – 10:00 PM ES
+ T\n\nSchedule supplied by West Art\n\nTimes converted from America/New_Yor
+ k to UTC for calendar compatibility.\n\n\n\nRegistration: https://www.west
+ artlanc.com/event/cozendagen\n\nAdding this calendar item does not registe
+ r you. Check the original listing for changes\; imported events do not aut
+ omatically stay in sync.
+LOCATION:West Art\, Community Center
+URL:https://www.westartlanc.com/event/cozendagen
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,25 +1,6 @@
 {
-  "checked_at": 1796690100.81787,
+  "checked_at": 1797324194.375,
   "events": [
-    {
-      "source": "Miller Center for the Arts",
-      "source_id": "https://millercenter.racc.edu/mamma-mania-nycs-premier-abba-tribute mamma mania nycs premier abba tribute",
-      "series": "https://millercenter.racc.edu/mamma-mania-nycs-premier-abba-tribute mamma mania nycs premier abba tribute",
-      "title": "Mamma Mania! NYC's Premier ABBA Tribute",
-      "url": "https://millercenter.racc.edu/mamma-mania-nycs-premier-abba-tribute",
-      "description": "Saturday, December 12, 2026 at 7:30PM",
-      "categories": "",
-      "start": 1797051600,
-      "end": 1797137999,
-      "location": "Miller Center for the Arts",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "arts_role": "venue",
-      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/web_imageMama.jpg?h=201fd0b0&itok=a2vOIwwp"
-    },
     {
       "source": "Miller Center for the Arts",
       "source_id": "https://millercenter.racc.edu/rocky-mountain-christmas rocky mountain christmas tribute to john denver ft ted vigil",
@@ -83,7 +64,7 @@
       "series": "https://millercenter.racc.edu/pinocchio pinocchio",
       "title": "Pinocchio",
       "url": "https://millercenter.racc.edu/pinocchio",
-      "description": "Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2026 at 11am & 2pm",
+      "description": "Friday, February 5, 2027 at 6:30pm & Saturday, February 6, 2027 at 11am & 2pm",
       "categories": "",
       "start": 1801803600,
       "end": 1801889999,
@@ -114,6 +95,25 @@
       "direct": true,
       "arts_role": "venue",
       "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/webImagePuppies_0.png?h=de7e5f9d&itok=fRF5sgg5"
+    },
+    {
+      "source": "Miller Center for the Arts",
+      "source_id": "https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro",
+      "series": "https://millercenter.racc.edu/jake-shimabukuro jake shimabukuro",
+      "title": "Jake Shimabukuro",
+      "url": "https://millercenter.racc.edu/jake-shimabukuro",
+      "description": "Friday, February 19, 2027 at 7:00PM",
+      "categories": "",
+      "start": 1803013200,
+      "end": 1803099599,
+      "location": "Miller Center for the Arts",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/webImageJakeS.png?h=1bf20b39&itok=u9qlyy4E"
     },
     {
       "source": "Miller Center for the Arts",
@@ -171,6 +171,25 @@
       "direct": true,
       "arts_role": "venue",
       "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/webImageDinoLight_0.jpg?h=201fd0b0&itok=HQ6pLqa3"
+    },
+    {
+      "source": "Miller Center for the Arts",
+      "source_id": "https://millercenter.racc.edu/soul-asylum-acoustic soul asylum",
+      "series": "https://millercenter.racc.edu/soul-asylum-acoustic soul asylum",
+      "title": "Soul Asylum",
+      "url": "https://millercenter.racc.edu/soul-asylum-acoustic",
+      "description": "Wednesday, April 28, 2027 at 7:00pm",
+      "categories": "",
+      "start": 1808884800,
+      "end": 1808971199,
+      "location": "Miller Center for the Arts",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/webImageSoulAsylum.png?h=1bf20b39&itok=RPIr9bt1"
     },
     {
       "source": "Miller Center for the Arts",

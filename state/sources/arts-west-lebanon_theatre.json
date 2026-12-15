@@ -1,6 +1,24 @@
 {
-  "checked_at": 1796690100.81787,
+  "checked_at": 1797324194.375,
   "events": [
+    {
+      "source": "Lebanon Community Theatre",
+      "source_id": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues",
+      "series": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions the vagina monologues",
+      "title": "THE VAGINA MONOLOGUES",
+      "url": "https://www.lebanoncommunitytheatre.org/the-vagina-monologues-auditions",
+      "description": "PERFORMANCES: February 20th, 2027 2:30 pm & 7:30 pm.",
+      "categories": "",
+      "start": 1803099600,
+      "end": 1803185999,
+      "location": "Lebanon Community Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company"
+    },
     {
       "source": "Lebanon Community Theatre",
       "source_id": "https://www.lebanoncommunitytheatre.org/cat-on-a-hot-tin-roof-auditions cat on a hot tin roof",

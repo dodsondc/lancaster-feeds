@@ -1,75 +1,6 @@
 {
-  "checked_at": 1797215321.60543,
+  "checked_at": 1797323907.14673,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187750",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187750",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797256800,
-      "end": 1797285600,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "200760",
-      "series": "https://calendar.lancasterlibraries.org/series/coffee-crossing-washingtons-winter-of-1776-manheim-township",
-      "title": "Coffee & Crossing: Washington's Winter of 1776",
-      "description": "Grab a piping-hot mug of authentic colonial coffee and step right into the high-stakes winter of 1776! Join living historian Samuel Leamer to uncover the bold strategy, hidden Lancaster County connections, and dramatic reality behind Washington’s famous crossing of the Delaware and the epic 1st Battle of Trenton. Separate fact from fiction, sip historical brews, and discover how coffee and courage helped turn the tide of the Revolutionary War! Registration is encouraged A Berks County native and Cairn University history graduate, Sam Leamer has spent a lifetime bringing the past to life through reenactments-- and a decade mastering the art of modern coffee. By blending historical scholarship with coffee expertise, Sam offers a richer, deeper look into Colonial Coffee Culture, showing how the humble coffee bean helped fuel America’s fight for independence.",
-      "categories": "Community, Presentation",
-      "url": "https://calendar.lancasterlibraries.org/event/hold-adult-services-program-200760",
-      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797289200,
-      "end": 1797295500,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Presentation"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "155477",
-      "series": "https://calendar.lancasterlibraries.org/series/mystery-book-club-manheim-township",
-      "title": "Mystery Book Club",
-      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2026 season. Join us on the 2nd Monday of each month from 7-8pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 12: The Puzzle Box by Danielle Trussoni February 9: The New Girl by Daniel Silva March 9: The Stolen Queen by Fiona Davis April 13: Crime Scene by Jonathan & Jesse Kellerman May 11: Quiet Librarian by Allen Eskens June 8: Footprints of God by Greg Iiles July 13: The 7½ Deaths of Evelyn Hardcastle by Stuart Turton August 10: Death & Judgement by Donna Leon September 14: How to Solve Your Own Murder by Kristin Perrin October 12: The Secret of Secrets by Dan Brown November 9: All the Colors of the Dark by Christ Whitaker December 14: The Twelve Books of Christmas by Kate Carlisle",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/mystery-book-club-155477",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797292800,
-      "end": 1797296400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "152992",
@@ -1251,7 +1182,7 @@
       "source": "Lancaster Libraries",
       "source_id": "217182",
       "series": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217182",
-      "title": "Copy of Literary Council Q&A Table",
+      "title": "Literary Council Q&A Table",
       "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including: Reading/writing/math classes for adults English Language Acquisition classes GED/HiSET prep A",
       "categories": "Community",
       "url": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217182",
@@ -1556,7 +1487,7 @@
       "source_id": "213787",
       "series": "https://calendar.lancasterlibraries.org/series/mystery-book-club-manheim-township",
       "title": "Mystery Book Club",
-      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season. Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny Rest of book list TBD",
+      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season! Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny February 8 - The Tale Teller by Anne Hillerman March 8 - Under Lock & Skeleton Key by Gigi Pandian April 12 - I'm Not the Only Murderer in My Retirement Home by Fergus Craig May 10 - They Say a Girl Died Here by Sarah Pinborough June 14 - The Missing Ones by Patricia Gibney July 12 - Assassins Anonymous by Rob Hart August 9 - Promise Me Never by Liv Constantine September 13 - Magpie Murders by Anthony Horowitz November 8 - The Paper Caper by Kate Carlisle December 13 - The Secret Christmas Library by Jenny Colgan The club does not meet in October",
       "categories": "Book Club",
       "url": "https://calendar.lancasterlibraries.org/event/mystery-book-club-213787",
       "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
@@ -2545,7 +2476,7 @@
       "source": "Lancaster Libraries",
       "source_id": "217183",
       "series": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217183",
-      "title": "Copy of Literary Council Q&A Table",
+      "title": "Literary Council Q&A Table",
       "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including: Reading/writing/math classes for adults English Language Acquisition classes GED/HiSET prep A",
       "categories": "Community",
       "url": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217183",
@@ -2779,7 +2710,7 @@
       "source_id": "213788",
       "series": "https://calendar.lancasterlibraries.org/series/mystery-book-club-manheim-township",
       "title": "Mystery Book Club",
-      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season. Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny Rest of book list TBD",
+      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season! Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny February 8 - The Tale Teller by Anne Hillerman March 8 - Under Lock & Skeleton Key by Gigi Pandian April 12 - I'm Not the Only Murderer in My Retirement Home by Fergus Craig May 10 - They Say a Girl Died Here by Sarah Pinborough June 14 - The Missing Ones by Patricia Gibney July 12 - Assassins Anonymous by Rob Hart August 9 - Promise Me Never by Liv Constantine September 13 - Magpie Murders by Anthony Horowitz November 8 - The Paper Caper by Kate Carlisle December 13 - The Secret Christmas Library by Jenny Colgan The club does not meet in October",
       "categories": "Book Club",
       "url": "https://calendar.lancasterlibraries.org/event/mystery-book-club-213788",
       "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
@@ -3773,7 +3704,7 @@
       "source": "Lancaster Libraries",
       "source_id": "217184",
       "series": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217184",
-      "title": "Copy of Literary Council Q&A Table",
+      "title": "Literary Council Q&A Table",
       "description": "The Literacy Council of Lancaster-Lebanon is here to answer your questions about the programs they offer, including: Reading/writing/math classes for adults English Language Acquisition classes GED/HiSET prep A",
       "categories": "Community",
       "url": "https://calendar.lancasterlibraries.org/event/20-copy-literary-council-qa-table-217184",
@@ -4032,7 +3963,7 @@
       "source_id": "213789",
       "series": "https://calendar.lancasterlibraries.org/series/mystery-book-club-manheim-township",
       "title": "Mystery Book Club",
-      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season. Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny Rest of book list TBD",
+      "description": "Love a good whodunit? Whether you’re a fan of gritty noir, cozy mysteries, or psychological thrillers, the Mystery Book Club is looking for new investigators to join our ranks for the 2027 season! Join us on the 2nd Monday of each month at 7pm as we dive into a new page-turner, dissect the clues, and see if anyone managed to crack the case before the final chapter. It’s a year of suspense, great conversation, and maybe a few red herrings along the way. Registration is encouraged January 11 - State of Terror by Hillary Rodham Clinton and Louise Penny February 8 - The Tale Teller by Anne Hillerman March 8 - Under Lock & Skeleton Key by Gigi Pandian April 12 - I'm Not the Only Murderer in My Retirement Home by Fergus Craig May 10 - They Say a Girl Died Here by Sarah Pinborough June 14 - The Missing Ones by Patricia Gibney July 12 - Assassins Anonymous by Rob Hart August 9 - Promise Me Never by Liv Constantine September 13 - Magpie Murders by Anthony Horowitz November 8 - The Paper Caper by Kate Carlisle December 13 - The Secret Christmas Library by Jenny Colgan The club does not meet in October",
       "categories": "Book Club",
       "url": "https://calendar.lancasterlibraries.org/event/mystery-book-club-213789",
       "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
@@ -4325,6 +4256,97 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "174326",
+      "series": "https://calendar.lancasterlibraries.org/event/no-preschool-programs-spring-break-174326",
+      "title": "No Preschool Programs: Spring Break!!!",
+      "description": "",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/no-preschool-programs-spring-break-174326",
+      "location": "Manheim Township Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805083200,
+      "end": 1805169599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217151",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217151",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805115600,
+      "end": 1805144400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "214060",
+      "series": "https://calendar.lancasterlibraries.org/series/family-history-for-beginners-a-6-week-course-manheim-township",
+      "title": "Family History for Beginners: A 6-Week Course",
+      "description": "Ever wanted to trace your roots but didn't know where to start? Join our new 6-Week Beginning Genealogy Course! Led by an experienced volunteer instructor, this hands-on workshop takes you from filling out a basic paper chart all the way to exploring historical census records, understanding DNA results, and using AI as a research assistant. Weeks 1–2: Standardizing family data, interviewing relatives, and verifying sources so your tree is built on facts, not guesswork. Weeks 3–4: Mastering the backbone of genealogy—U.S. Census records, historical newspapers, and major online databases like FamilySearch and Ancestry. Weeks 5–6: Demystifying autosomal DNA and ethnicity estimates, plus how to use AI tools to transcribe old handwriting, translate records, and summarize documents. What to bring: Any family notes, dates, or stories you already have, plus a notebook or laptop/tablet.",
+      "categories": "Community, Discussion, Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/family-history-beginners-6-week-course-214060",
+      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1805148000,
+      "end": 1805155200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Discussion",
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "216830",
+      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-our-town-brewery-lancaster",
+      "title": "Silent Book Club at Our Town Brewery!",
+      "description": "All the perks of a book club, but none of the stress! Join us at Our Town Brewery this month for our meeting of the Silent Book Club, a program which gives you uninterrupted reading time and the chance to chat with fellow booklovers but leaves behind the headaches of reading deadlines and the pressure to sound insightful. Find us on the Brewery's 1st floor—we'll be the ones with the books! With no assigned title and no list of discussion questions, all you need to bring is your current read and your enthusiasm for literature! · Free and open to the public · Bring whatever you are currently reading · Come alone or with friends! Civic & Social Literacy",
+      "categories": "Book Club, Community",
+      "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-216830",
+      "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805148000,
+      "end": 1805155200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club",
+        "Community"
+      ],
+      "branch": "Lancaster"
     }
   ],
   "scheduled": false
