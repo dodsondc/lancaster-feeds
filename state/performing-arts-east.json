@@ -4855,6 +4855,65 @@
       "updated_at": 1797324194.375,
       "sequence": 0,
       "signature": "{\"title\":\"Jazz Cocktail Hour\",\"description\":\"Carole King & JamesTaylor Meet The Beatles February 13 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour\",\"series\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/ jazz cocktail hour\",\"title\":\"Jazz Cocktail Hour\",\"url\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/\",\"description\":\"Carole King & JamesTaylor Meet The Beatles February 13 @ 7:30 PM\",\"categories\":\"\",\"start\":1802494800,\"end\":1802581199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/jazzcocktailfeb/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-e87104833331a0dcbfe0d37cbd9b0c1b": {
+      "source": "Colonial Theatre",
+      "source_id": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii",
+      "series": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii",
+      "title": "Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III",
+      "url": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/",
+      "description": "Mar 16, 2027",
+      "categories": "",
+      "start": 1805169600,
+      "end": 1805255999,
+      "location": "Colonial Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Colonial Theatre",
+      "venue_key": "colonial theatre",
+      "arts_organization": "Colonial Theatre",
+      "covered_company": false,
+      "id": "discovery-e87104833331a0dcbfe0d37cbd9b0c1b",
+      "member_keys": [
+        "Colonial Theatre|https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Colonial Theatre",
+          "source_id": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii",
+          "series": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii",
+          "title": "Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III",
+          "url": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/",
+          "description": "Mar 16, 2027",
+          "categories": "",
+          "start": 1805169600,
+          "end": 1805255999,
+          "location": "Colonial Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Colonial Theatre",
+          "venue_key": "colonial theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Colonial Theatre",
+          "url": "https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/"
+        }
+      ],
+      "first_seen": 1797397496.34102,
+      "updated_at": 1797397496.34102,
+      "sequence": 0,
+      "signature": "{\"title\":\"Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III\",\"description\":\"Mar 16, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii\",\"series\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii\",\"title\":\"Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III\",\"url\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/\",\"description\":\"Mar 16, 2027\",\"categories\":\"\",\"start\":1805169600,\"end\":1805255999,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

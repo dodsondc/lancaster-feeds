@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797323907.14673,
+  "checked_at": 1797397299.99299,
   "events": [
     {
       "source": "Visit Lancaster City",
@@ -32,23 +32,6 @@
       "price": "Not supplied by this calendar; check event details",
       "start": 1797192000,
       "end": 1807907400,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/1172/29955720/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1172",
-      "title": "Cookies with Santa",
-      "description": "Join Us for a Sweet Visit with Santa! A cozy, no-rush meet-and-greet with Santa featuring cookies, milk, and unlimited photos! A 2-hour magical evening with Santa in our beautiful Gingerbread Village Sweet treats: enjoy cookies and milk during your time with Santa Photo memories: unlimited personal photos with Santa, bring your own camera! Gingerbread fun: explore our 12 beautifully decorated Gingerbread Village playhouses Event Date Tuesday, December 15, 2026 Time 5:00 pm – 7:00 pm Tickets $24.99 per child (ages 13 months and older) $19.99 per adult 12 months and under: free with purchase of an adult ticket Recommended for children ages 8 and under.",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1172/1797343200000",
-      "location": "Tiny Town, 533 Janet Avenue, Lancaster, PA 17601, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797343200,
-      "end": 1797379200,
       "all_day": false,
       "status": "CONFIRMED"
     },

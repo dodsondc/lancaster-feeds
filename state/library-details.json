@@ -24,205 +24,6 @@
         "branch": "Manheim Township"
       }
     },
-    "139913": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "139913",
-        "series": "https://calendar.lancasterlibraries.org/series/lancaster-nursing-900-e-king-st-lancaster-pa-17602-bookmobile",
-        "title": "Lancaster Nursing - 900 E King St, Lancaster, PA 17602",
-        "description": "This stop is ONLY for seniors and employees at Lancaster Nursing. At this stop, patrons can register for a library card, check out or return materials, and request holds for future stops. The materials at this stop are checked out for a full month (until the next BKM visit) and can be returned at any library within the system of Lancaster County.",
-        "categories": "",
-        "url": "https://calendar.lancasterlibraries.org/event/lancaster-nursing-900-e-king-st-lancaster-pa-17602-139913",
-        "location": "Bookmobile Library",
-        "price": "Not supplied by this calendar; check event details",
-        "start": 1796738400,
-        "end": 1796742000,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [],
-        "branch": "Bookmobile"
-      }
-    },
-    "129789": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "129789",
-        "series": "https://calendar.lancasterlibraries.org/series/friends-of-the-library-meeting-quarryville",
-        "title": "Friends of the Library Meeting",
-        "description": "Join the Friends of the Library for their monthly meeting. All are welcome! More information about the Friends of the Library can be found on their webpage.",
-        "categories": "Community, Fundraiser",
-        "url": "https://calendar.lancasterlibraries.org/event/friends-library-meeting-129789",
-        "location": "Quarryville Library, QVL C.X. Carlson Cultural Room, 357 Buck Road,  Quarryville , PA, 17566",
-        "price": "Not supplied by this calendar; check event details",
-        "start": 1796742000,
-        "end": 1796749200,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults"
-        ],
-        "program_types": [
-          "Community",
-          "Fundraiser"
-        ],
-        "branch": "Quarryville"
-      }
-    },
-    "140013": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "140013",
-        "series": "https://calendar.lancasterlibraries.org/series/calvary-homes-502-elizabeth-dr-lancaster-pa-17601-bookmobile",
-        "title": "Calvary Homes - 502 Elizabeth Dr, Lancaster, PA 17601",
-        "description": "This stop is ONLY for seniors and employees at Calvary Homes. At this stop, patrons can register for a library card, check out or return materials, and request holds for future stops. The materials at this stop are checked out for a full month (until the next BKM visit) and can be returned at any library within the system of Lancaster County.",
-        "categories": "",
-        "url": "https://calendar.lancasterlibraries.org/event/calvary-homes-502-elizabeth-dr-lancaster-pa-17601-140013",
-        "location": "Bookmobile Library",
-        "price": "Not supplied by this calendar; check event details",
-        "start": 1796743800,
-        "end": 1796747400,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [],
-        "branch": "Bookmobile"
-      }
-    },
-    "198094": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "198094",
-        "series": "https://calendar.lancasterlibraries.org/series/mahjong-club-ephrata",
-        "title": "Mahjong Club",
-        "description": "Matching tiles has never been this much fun! Learn and play American Mahjong right here at the Library. All skill levels welcome. Ages 18+.",
-        "categories": "Gaming",
-        "url": "https://calendar.lancasterlibraries.org/event/mahjong-club-198094",
-        "location": "Ephrata Library, EPH 1/2 Multipurpose Room Projector Side, 550 South Reading Rd., Ephrata, PA, 17522",
-        "price": "Free",
-        "start": 1796751000,
-        "end": 1796758200,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [
-          "Gaming"
-        ],
-        "branch": "Ephrata"
-      }
-    },
-    "140317": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "140317",
-        "series": "https://calendar.lancasterlibraries.org/series/long-community-at-highland-600-e-roseville-rd-lancaster-pa-17601-bookmobile",
-        "title": "Long Community at Highland - 600 E Roseville Rd, Lancaster, PA 17601",
-        "description": "This stop is ONLY for seniors and employees at Long Community of Highlands. At this stop, patrons can register for a library card, check out or return materials, and request holds for future stops. The materials at this stop are checked out for a full month (until the next BKM visit) and can be returned at any library within the system of Lancaster County.",
-        "categories": "",
-        "url": "https://calendar.lancasterlibraries.org/event/long-community-highland-600-e-roseville-rd-lancaster-pa-17601-140317",
-        "location": "Bookmobile Library",
-        "price": "Not supplied by this calendar; check event details",
-        "start": 1796752800,
-        "end": 1796756400,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [],
-        "branch": "Bookmobile"
-      }
-    },
-    "147002": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "147002",
-        "series": "https://calendar.lancasterlibraries.org/series/baked-book-club-lititz",
-        "title": "Baked Book Club",
-        "description": "Meets at the library on the second Tuesday of the month at 2 p.m. We read a book, discuss it, and enjoy a dessert to go along with the book. Contact Diane at dguscott@lititzlibrary.org for more information and to receive the book list. Online registration begins two weeks prior.",
-        "categories": "Book Club",
-        "url": "https://calendar.lancasterlibraries.org/event/baked-book-club-147002",
-        "location": "Lititz Library, LTZ Board Room, 651 Kissel Hill Road, Lititz, PA, 17543",
-        "price": "Free",
-        "start": 1796756400,
-        "end": 1796761800,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [
-          "Book Club"
-        ],
-        "branch": "Lititz"
-      }
-    },
-    "140217": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "140217",
-        "series": "https://calendar.lancasterlibraries.org/series/greenfield-isaacs-parking-lot-on-greenfield-rd-lancaster-pa-17601-bookmobile",
-        "title": "Greenfield - Isaac's parking lot on Greenfield Rd, Lancaster, PA 17601",
-        "description": "This stop is for everyone. At this stop, patrons can register for a library card, check out or return materials, and request holds for future stops. The materials at this stop are checked out for a full month (until the next BKM visit) and can be returned at any library within the system of Lancaster County.",
-        "categories": "",
-        "url": "https://calendar.lancasterlibraries.org/event/greenfield-isaacs-parking-lot-greenfield-rd-lancaster-pa-17601-140217",
-        "location": "Bookmobile Library",
-        "price": "Not supplied by this calendar; check event details",
-        "start": 1796763600,
-        "end": 1796769000,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Everyone"
-        ],
-        "program_types": [],
-        "branch": "Bookmobile"
-      }
-    },
-    "152124": {
-      "checked_at": 1792344821.36641,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "152124",
-        "series": "https://calendar.lancasterlibraries.org/series/knitting-club-lititz",
-        "title": "Knitting Club",
-        "description": "Knitting Club typically meets the 1st and 3rd Monday of the month, from 10 a.m. until noon and the second and last Tuesday of each month from 6 p.m. – 7:30 p.m. Knitting Club is for people who knit and like to share the craft. This is not a class or instruction, just a friendly gathering to knit and work on projects. Must bring all your own supplies. Crocheters also welcome. No registration required.",
-        "categories": "Arts & Crafts",
-        "url": "https://calendar.lancasterlibraries.org/event/knitting-club-152124",
-        "location": "Lititz Library, LTZ Board Room, 651 Kissel Hill Road, Lititz, PA, 17543",
-        "price": "Not supplied by this calendar; check event details",
-        "start": 1796770800,
-        "end": 1796778000,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [
-          "Arts & Crafts"
-        ],
-        "branch": "Lititz"
-      }
-    },
     "187748": {
       "checked_at": 1796768594.07679,
       "event": {
@@ -1656,7 +1457,7 @@
       }
     },
     "187751": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187751",
@@ -1729,7 +1530,7 @@
       }
     },
     "165075": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "165075",
@@ -1980,7 +1781,7 @@
       }
     },
     "165132": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "165132",
@@ -2005,7 +1806,7 @@
       }
     },
     "160330": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "160330",
@@ -2054,7 +1855,7 @@
       }
     },
     "157249": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "157249",
@@ -2131,7 +1932,7 @@
       }
     },
     "187752": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187752",
@@ -2156,7 +1957,7 @@
       }
     },
     "148312": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "148312",
@@ -2207,7 +2008,7 @@
       }
     },
     "179916": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "179916",
@@ -2284,7 +2085,7 @@
       }
     },
     "157525": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "157525",
@@ -2439,7 +2240,7 @@
       }
     },
     "155444": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "155444",
@@ -2540,7 +2341,7 @@
       }
     },
     "187753": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187753",
@@ -2694,7 +2495,7 @@
       }
     },
     "154556": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "154556",
@@ -2747,7 +2548,7 @@
       }
     },
     "176805": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "176805",
@@ -2796,7 +2597,7 @@
       }
     },
     "187754": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187754",
@@ -2846,7 +2647,7 @@
       }
     },
     "165076": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "165076",
@@ -3024,7 +2825,7 @@
       }
     },
     "187756": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187756",
@@ -3074,7 +2875,7 @@
       }
     },
     "176857": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "176857",
@@ -3126,7 +2927,7 @@
       }
     },
     "187757": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187757",
@@ -3151,7 +2952,7 @@
       }
     },
     "165077": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "165077",
@@ -3178,7 +2979,7 @@
       }
     },
     "157250": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "157250",
@@ -3205,7 +3006,7 @@
       }
     },
     "187758": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "187758",
@@ -3454,7 +3255,7 @@
       }
     },
     "206535": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "206535",
@@ -3627,7 +3428,7 @@
       }
     },
     "165078": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "165078",
@@ -3831,7 +3632,7 @@
       }
     },
     "198220": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "198220",
@@ -3980,7 +3781,7 @@
       }
     },
     "204694": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204694",
@@ -4084,7 +3885,7 @@
       }
     },
     "204690": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204690",
@@ -4815,32 +4616,6 @@
         "branch": "Adamstown"
       }
     },
-    "209792": {
-      "checked_at": 1796768594.07679,
-      "event": {
-        "source": "Lancaster Libraries",
-        "source_id": "209792",
-        "series": "https://calendar.lancasterlibraries.org/series/handling-the-holidays-keep-your-glow-on-manheim-township",
-        "title": "Handling the Holidays: Keep Your Glow On ✨",
-        "description": "The holidays bring joy, but they can also bring overwhelm, busy schedules, and unexpected curveballs. Join us for an empowering session focused on staying grounded, protecting your peace, and navigating the season with confidence. We’ll cover practical boundary-setting, stress reduction, and thoughtful budget-friendly standby gift ideas ($25 and under!) so you’re prepared for whatever comes your way. Walk away with tactical tools, recommended reading, and a game plan to keep glowing all month long.✨",
-        "categories": "Health & Wellness",
-        "url": "https://calendar.lancasterlibraries.org/event/reserved-program-209792",
-        "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-        "price": "Free",
-        "start": 1796770800,
-        "end": 1796777100,
-        "all_day": false,
-        "status": "CONFIRMED",
-        "age_groups": [
-          "Adults",
-          "Seniors"
-        ],
-        "program_types": [
-          "Health & Wellness"
-        ],
-        "branch": "Manheim Township"
-      }
-    },
     "214122": {
       "checked_at": 1796963035.45171,
       "event": {
@@ -4895,7 +4670,7 @@
       }
     },
     "213802": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213802",
@@ -4921,7 +4696,7 @@
       }
     },
     "214123": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214123",
@@ -4948,7 +4723,7 @@
       }
     },
     "181459": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "181459",
@@ -4974,7 +4749,7 @@
       }
     },
     "210891": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "210891",
@@ -5000,7 +4775,7 @@
       }
     },
     "213636": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213636",
@@ -5026,7 +4801,7 @@
       }
     },
     "179917": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "179917",
@@ -5053,7 +4828,7 @@
       }
     },
     "213637": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213637",
@@ -5079,7 +4854,7 @@
       }
     },
     "179918": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "179918",
@@ -5106,7 +4881,7 @@
       }
     },
     "214125": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214125",
@@ -5133,7 +4908,7 @@
       }
     },
     "213964": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213964",
@@ -5159,7 +4934,7 @@
       }
     },
     "211270": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "211270",
@@ -5185,7 +4960,7 @@
       }
     },
     "213638": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213638",
@@ -5211,7 +4986,7 @@
       }
     },
     "213690": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213690",
@@ -5238,7 +5013,7 @@
       }
     },
     "214126": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214126",
@@ -5265,7 +5040,7 @@
       }
     },
     "213210": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213210",
@@ -5291,7 +5066,7 @@
       }
     },
     "213787": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213787",
@@ -5317,7 +5092,7 @@
       }
     },
     "213769": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213769",
@@ -5343,7 +5118,7 @@
       }
     },
     "213580": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213580",
@@ -5370,7 +5145,7 @@
       }
     },
     "213639": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213639",
@@ -5396,7 +5171,7 @@
       }
     },
     "212145": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "212145",
@@ -5421,7 +5196,7 @@
       }
     },
     "208553": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "208553",
@@ -5446,7 +5221,7 @@
       }
     },
     "213691": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213691",
@@ -5473,7 +5248,7 @@
       }
     },
     "211864": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "211864",
@@ -5499,7 +5274,7 @@
       }
     },
     "213965": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213965",
@@ -5525,7 +5300,7 @@
       }
     },
     "198030": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "198030",
@@ -5551,7 +5326,7 @@
       }
     },
     "213581": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213581",
@@ -5578,7 +5353,7 @@
       }
     },
     "213910": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213910",
@@ -5604,7 +5379,7 @@
       }
     },
     "213640": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213640",
@@ -5630,7 +5405,7 @@
       }
     },
     "185535": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "185535",
@@ -5656,7 +5431,7 @@
       }
     },
     "213803": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213803",
@@ -5682,7 +5457,7 @@
       }
     },
     "213692": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213692",
@@ -5709,7 +5484,7 @@
       }
     },
     "214128": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214128",
@@ -5736,7 +5511,7 @@
       }
     },
     "213398": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213398",
@@ -5762,7 +5537,7 @@
       }
     },
     "206933": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "206933",
@@ -5789,7 +5564,7 @@
       }
     },
     "213966": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213966",
@@ -5815,7 +5590,7 @@
       }
     },
     "211271": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "211271",
@@ -5841,7 +5616,7 @@
       }
     },
     "213583": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213583",
@@ -5868,7 +5643,7 @@
       }
     },
     "213642": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213642",
@@ -5894,7 +5669,7 @@
       }
     },
     "198221": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "198221",
@@ -5920,7 +5695,7 @@
       }
     },
     "213694": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213694",
@@ -5947,7 +5722,7 @@
       }
     },
     "204695": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204695",
@@ -5973,7 +5748,7 @@
       }
     },
     "213967": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213967",
@@ -5999,7 +5774,7 @@
       }
     },
     "213788": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213788",
@@ -6025,7 +5800,7 @@
       }
     },
     "213770": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213770",
@@ -6051,7 +5826,7 @@
       }
     },
     "213584": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213584",
@@ -6078,7 +5853,7 @@
       }
     },
     "213643": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213643",
@@ -6104,7 +5879,7 @@
       }
     },
     "212146": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "212146",
@@ -6129,7 +5904,7 @@
       }
     },
     "208554": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "208554",
@@ -6154,7 +5929,7 @@
       }
     },
     "213695": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213695",
@@ -6181,7 +5956,7 @@
       }
     },
     "204661": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204661",
@@ -6207,7 +5982,7 @@
       }
     },
     "204662": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204662",
@@ -6233,7 +6008,7 @@
       }
     },
     "213211": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213211",
@@ -6259,7 +6034,7 @@
       }
     },
     "204663": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204663",
@@ -6285,7 +6060,7 @@
       }
     },
     "198031": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "198031",
@@ -6311,7 +6086,7 @@
       }
     },
     "213585": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213585",
@@ -6338,7 +6113,7 @@
       }
     },
     "213911": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213911",
@@ -6364,7 +6139,7 @@
       }
     },
     "213644": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213644",
@@ -6390,7 +6165,7 @@
       }
     },
     "185536": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "185536",
@@ -6416,7 +6191,7 @@
       }
     },
     "213804": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213804",
@@ -6442,7 +6217,7 @@
       }
     },
     "213900": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213900",
@@ -6469,7 +6244,7 @@
       }
     },
     "213696": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213696",
@@ -6496,7 +6271,7 @@
       }
     },
     "213968": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213968",
@@ -6522,7 +6297,7 @@
       }
     },
     "213934": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213934",
@@ -6548,7 +6323,7 @@
       }
     },
     "213935": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213935",
@@ -6574,7 +6349,7 @@
       }
     },
     "213937": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213937",
@@ -6600,7 +6375,7 @@
       }
     },
     "214615": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214615",
@@ -6626,7 +6401,7 @@
       }
     },
     "213399": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213399",
@@ -6652,7 +6427,7 @@
       }
     },
     "213586": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213586",
@@ -6679,7 +6454,7 @@
       }
     },
     "214414": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214414",
@@ -6705,7 +6480,7 @@
       }
     },
     "213645": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213645",
@@ -6731,7 +6506,7 @@
       }
     },
     "213697": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213697",
@@ -6758,7 +6533,7 @@
       }
     },
     "213938": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213938",
@@ -6784,7 +6559,7 @@
       }
     },
     "213939": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213939",
@@ -6810,7 +6585,7 @@
       }
     },
     "213940": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213940",
@@ -6836,7 +6611,7 @@
       }
     },
     "213941": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213941",
@@ -6862,7 +6637,7 @@
       }
     },
     "215398": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "215398",
@@ -6941,7 +6716,7 @@
       }
     },
     "215255": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "215255",
@@ -6967,7 +6742,7 @@
       }
     },
     "214058": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214058",
@@ -6995,7 +6770,7 @@
       }
     },
     "211272": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "211272",
@@ -7021,7 +6796,7 @@
       }
     },
     "213587": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213587",
@@ -7048,7 +6823,7 @@
       }
     },
     "213646": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213646",
@@ -7074,7 +6849,7 @@
       }
     },
     "198222": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "198222",
@@ -7100,7 +6875,7 @@
       }
     },
     "213698": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213698",
@@ -7127,7 +6902,7 @@
       }
     },
     "204696": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "204696",
@@ -7153,7 +6928,7 @@
       }
     },
     "213969": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213969",
@@ -7179,7 +6954,7 @@
       }
     },
     "214059": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214059",
@@ -7207,7 +6982,7 @@
       }
     },
     "213789": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213789",
@@ -7233,7 +7008,7 @@
       }
     },
     "216829": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "216829",
@@ -7244,8 +7019,8 @@
         "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-216829",
         "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
         "price": "Not supplied by this calendar; check event details",
-        "start": 1800313200,
-        "end": 1800320400,
+        "start": 1800311400,
+        "end": 1800318600,
         "all_day": false,
         "status": "CONFIRMED",
         "age_groups": [
@@ -7260,7 +7035,7 @@
       }
     },
     "217126": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217126",
@@ -7285,7 +7060,7 @@
       }
     },
     "217116": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217116",
@@ -7312,7 +7087,7 @@
       }
     },
     "217127": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217127",
@@ -7337,7 +7112,7 @@
       }
     },
     "217196": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217196",
@@ -7362,7 +7137,7 @@
       }
     },
     "217128": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217128",
@@ -7387,7 +7162,7 @@
       }
     },
     "217129": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217129",
@@ -7412,7 +7187,7 @@
       }
     },
     "217130": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217130",
@@ -7437,7 +7212,7 @@
       }
     },
     "217103": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217103",
@@ -7463,7 +7238,7 @@
       }
     },
     "217131": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217131",
@@ -7488,7 +7263,7 @@
       }
     },
     "217132": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217132",
@@ -7513,7 +7288,7 @@
       }
     },
     "217133": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217133",
@@ -7538,7 +7313,7 @@
       }
     },
     "217134": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217134",
@@ -7563,7 +7338,7 @@
       }
     },
     "217135": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217135",
@@ -7588,7 +7363,7 @@
       }
     },
     "217136": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217136",
@@ -7613,7 +7388,7 @@
       }
     },
     "217117": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217117",
@@ -7640,7 +7415,7 @@
       }
     },
     "217137": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217137",
@@ -7665,7 +7440,7 @@
       }
     },
     "217197": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217197",
@@ -7690,7 +7465,7 @@
       }
     },
     "217138": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217138",
@@ -7715,7 +7490,7 @@
       }
     },
     "217139": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217139",
@@ -7740,7 +7515,7 @@
       }
     },
     "217140": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217140",
@@ -7765,7 +7540,7 @@
       }
     },
     "217104": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217104",
@@ -7791,7 +7566,7 @@
       }
     },
     "217141": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217141",
@@ -7816,7 +7591,7 @@
       }
     },
     "217142": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217142",
@@ -7841,7 +7616,7 @@
       }
     },
     "217143": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217143",
@@ -7866,7 +7641,7 @@
       }
     },
     "217144": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217144",
@@ -7891,7 +7666,7 @@
       }
     },
     "217145": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217145",
@@ -7916,7 +7691,7 @@
       }
     },
     "217146": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217146",
@@ -7941,7 +7716,7 @@
       }
     },
     "217118": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217118",
@@ -7968,7 +7743,7 @@
       }
     },
     "217147": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217147",
@@ -7993,7 +7768,7 @@
       }
     },
     "217198": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217198",
@@ -8018,7 +7793,7 @@
       }
     },
     "217148": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217148",
@@ -8043,7 +7818,7 @@
       }
     },
     "217149": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217149",
@@ -8068,7 +7843,7 @@
       }
     },
     "213771": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213771",
@@ -8094,7 +7869,7 @@
       }
     },
     "213588": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213588",
@@ -8121,7 +7896,7 @@
       }
     },
     "209067": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "209067",
@@ -8149,7 +7924,7 @@
       }
     },
     "213647": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213647",
@@ -8175,7 +7950,7 @@
       }
     },
     "212147": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "212147",
@@ -8200,7 +7975,7 @@
       }
     },
     "217150": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217150",
@@ -8225,7 +8000,7 @@
       }
     },
     "208555": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "208555",
@@ -8250,7 +8025,7 @@
       }
     },
     "217105": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217105",
@@ -8276,7 +8051,7 @@
       }
     },
     "213699": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213699",
@@ -8303,7 +8078,7 @@
       }
     },
     "213212": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "213212",
@@ -8329,7 +8104,7 @@
       }
     },
     "217151": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "217151",
@@ -8354,7 +8129,7 @@
       }
     },
     "214060": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "214060",
@@ -8382,7 +8157,7 @@
       }
     },
     "216830": {
-      "checked_at": 1797323907.14673,
+      "checked_at": 1797397299.99299,
       "event": {
         "source": "Lancaster Libraries",
         "source_id": "216830",
@@ -8393,8 +8168,8 @@
         "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-216830",
         "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
         "price": "Not supplied by this calendar; check event details",
-        "start": 1805148000,
-        "end": 1805155200,
+        "start": 1805146200,
+        "end": 1805153400,
         "all_day": false,
         "status": "CONFIRMED",
         "age_groups": [
@@ -8406,6 +8181,32 @@
           "Community"
         ],
         "branch": "Lancaster"
+      }
+    },
+    "198032": {
+      "checked_at": 1797397299.99299,
+      "event": {
+        "source": "Lancaster Libraries",
+        "source_id": "198032",
+        "series": "https://calendar.lancasterlibraries.org/series/coterie-book-club-manheim-township",
+        "title": "Coterie Book Club",
+        "description": "Join us for engaging discussions and a shared love of reading! The Coterie Book Club gathers monthly to explore a diverse range of titles, from historical fiction to gripping true crime. Whether you’re a lifelong reader or looking to get back into the habit, all are welcome. Coterie Book Club meets the third Tuesday of each month from 1-2pm Registration is encouraged September: Daughter of Egypt by Marie Benedict October: The Lion Women of Tehran by Marjan Kamali November: An American Girl by Richard Fellinger January: Theo of Golden by Allen Levi February: The Measure by Nikki Erlick March: The Correspondent by Virginia Evans April: The Beast in the Clouds by Nathalia Holt May: The Lies They Told by Ellen Marie Wiseman",
+        "categories": "Book Club",
+        "url": "https://calendar.lancasterlibraries.org/event/coterie-book-club-198032",
+        "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+        "price": "Free",
+        "start": 1805216400,
+        "end": 1805220000,
+        "all_day": false,
+        "status": "CONFIRMED",
+        "age_groups": [
+          "Adults",
+          "Seniors"
+        ],
+        "program_types": [
+          "Book Club"
+        ],
+        "branch": "Manheim Township"
       }
     }
   }

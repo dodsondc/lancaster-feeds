@@ -8133,6 +8133,65 @@
       "updated_at": 1797324194.375,
       "sequence": 0,
       "signature": "{\"title\":\"Dangerous Corner\",\"description\":\"\",\"occurrences\":[{\"source\":\"Oyster Mill Playhouse\",\"source_id\":\"https://oystermillplayhouse.com/dangerous-corner dangerous corner\",\"series\":\"https://oystermillplayhouse.com/dangerous-corner dangerous corner\",\"title\":\"Dangerous Corner\",\"url\":\"https://oystermillplayhouse.com/dangerous-corner\",\"description\":\"\",\"categories\":\"\",\"start\":1820548800,\"end\":1822017599,\"location\":\"Oyster Mill Playhouse\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Oyster Mill Playhouse\",\"venue_key\":\"oyster mill playhouse\"}],\"sources\":[{\"name\":\"Oyster Mill Playhouse\",\"url\":\"https://oystermillplayhouse.com/dangerous-corner\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-73473dce9ab62dd68d096ce51e4211a2": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight",
+      "title": "The Rock Orchestra by Candlelight",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/",
+      "description": "The Rock Orchestra by Candlelight 3/16/2027 7:30 PM pin iconHershey Theatre Tickets for The Rock Orchestra by Candlelight on 3/16/2027 Info about The Rock Orchestra by Candlelight on 3/16/2027",
+      "categories": "",
+      "start": 1805169600,
+      "end": 1805255999,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-73473dce9ab62dd68d096ce51e4211a2",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight",
+          "title": "The Rock Orchestra by Candlelight",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/",
+          "description": "The Rock Orchestra by Candlelight 3/16/2027 7:30 PM pin iconHershey Theatre Tickets for The Rock Orchestra by Candlelight on 3/16/2027 Info about The Rock Orchestra by Candlelight on 3/16/2027",
+          "categories": "",
+          "start": 1805169600,
+          "end": 1805255999,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/"
+        }
+      ],
+      "first_seen": 1797397496.34102,
+      "updated_at": 1797397496.34102,
+      "sequence": 0,
+      "signature": "{\"title\":\"The Rock Orchestra by Candlelight\",\"description\":\"The Rock Orchestra by Candlelight 3/16/2027 7:30 PM pin iconHershey Theatre Tickets for The Rock Orchestra by Candlelight on 3/16/2027 Info about The Rock Orchestra by Candlelight on 3/16/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/ the rock orchestra by candlelight\",\"title\":\"The Rock Orchestra by Candlelight\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/\",\"description\":\"The Rock Orchestra by Candlelight 3/16/2027 7:30 PM pin iconHershey Theatre Tickets for The Rock Orchestra by Candlelight on 3/16/2027 Info about The Rock Orchestra by Candlelight on 3/16/2027\",\"categories\":\"\",\"start\":1805169600,\"end\":1805255999,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

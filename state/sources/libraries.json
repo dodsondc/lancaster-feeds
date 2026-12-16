@@ -1,123 +1,6 @@
 {
-  "checked_at": 1797323907.14673,
+  "checked_at": 1797397299.99299,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "152992",
-      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152992",
-      "title": "CareerLink Q&A Table",
-      "description": "Get help with your job search by visiting the CareerLink table in the library lobby every Tuesday between 10AM and 5PM. A CareerLink representative will be on site to help patrons with their career and job search n",
-      "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152992",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797310800,
-      "end": 1797397199,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "210132",
-      "series": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-210132",
-      "title": "Read with a Therapy Dog",
-      "description": "All ages are welcome to read, relax, or simply sit and chat with a certified therapy dog. Register for a 15-minute session with Carly or Lily and their trainer, Madison.",
-      "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-210132",
-      "location": "Strasburg-Heisler Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797310800,
-      "end": 1797397199,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Toddlers",
-        "Children",
-        "Tweens",
-        "Teens",
-        "Adults",
-        "Seniors",
-        "Everyone"
-      ],
-      "program_types": [],
-      "branch": "Strasburg-Heisler"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "154635",
-      "series": "https://calendar.lancasterlibraries.org/series/adult-coloring-program-lancaster",
-      "title": "Adult Coloring Program",
-      "description": "Get in touch with your inner child at LPL’s Adult Coloring Program 🖍 All are welcome to pop in the library for some laid-back adult coloring! Supplies will be provided including ornate coloring pages and a stress-free environment.",
-      "categories": "Arts & Crafts",
-      "url": "https://calendar.lancasterlibraries.org/event/adult-coloring-program-154635",
-      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797354000,
-      "end": 1797364800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Arts & Crafts"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "216142",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216142",
-      "title": "Knitwits",
-      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
-      "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216142",
-      "location": "Strasburg-Heisler Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797310800,
-      "end": 1797397199,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults",
-        "Seniors",
-        "Everyone"
-      ],
-      "program_types": [],
-      "branch": "Strasburg-Heisler"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "202541",
-      "series": "https://calendar.lancasterlibraries.org/series/victorian-christmas-customs-costumes-manheim-township",
-      "title": "Victorian Christmas: Customs & Costumes",
-      "description": "Step back in time and discover how many of our favorite holiday traditions began! Join historian Lynnette Miller from Landis Valley for a fascinating look into the holiday customs, festive decorations, and seasonal fashions of the Victorian era. From decorated evergreen trees and handmade gifts to period-appropriate winter attire, this presentation explores how Victorian-era families celebrated the holiday season. The presentation will be followed by a Q&A session with the audience. Free and open to the public. Registration is requested.",
-      "categories": "Presentation",
-      "url": "https://calendar.lancasterlibraries.org/event/victorian-christmas-customs-costumes-202541",
-      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797375600,
-      "end": 1797381900,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Presentation"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "187751",
@@ -706,30 +589,6 @@
       "price": "Free",
       "start": 1798135200,
       "end": 1798146000,
-      "all_day": false,
-      "status": "CANCELLED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "214124",
-      "series": "https://calendar.lancasterlibraries.org/series/pinochle-club-manheim-township",
-      "title": "Pinochle Club!",
-      "description": "Ready to bid, meld, and take tricks? Join the library’s new Pinochle Club! This is a casual drop-in meetup for players looking for some friendly competition. Registration is encouraged!",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/pinochle-club-214124",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1798210800,
-      "end": 1798225200,
       "all_day": false,
       "status": "CANCELLED",
       "age_groups": [
@@ -1812,8 +1671,8 @@
       "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-216829",
       "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
       "price": "Not supplied by this calendar; check event details",
-      "start": 1800313200,
-      "end": 1800320400,
+      "start": 1800311400,
+      "end": 1800318600,
       "all_day": false,
       "status": "CONFIRMED",
       "age_groups": [
@@ -4301,6 +4160,30 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "216830",
+      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-our-town-brewery-lancaster",
+      "title": "Silent Book Club at Our Town Brewery!",
+      "description": "All the perks of a book club, but none of the stress! Join us at Our Town Brewery this month for our meeting of the Silent Book Club, a program which gives you uninterrupted reading time and the chance to chat with fellow booklovers but leaves behind the headaches of reading deadlines and the pressure to sound insightful. Find us on the Brewery's 1st floor—we'll be the ones with the books! With no assigned title and no list of discussion questions, all you need to bring is your current read and your enthusiasm for literature! · Free and open to the public · Bring whatever you are currently reading · Come alone or with friends! Civic & Social Literacy",
+      "categories": "Book Club, Community",
+      "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-216830",
+      "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805146200,
+      "end": 1805153400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club",
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "214060",
       "series": "https://calendar.lancasterlibraries.org/series/family-history-for-beginners-a-6-week-course-manheim-township",
       "title": "Family History for Beginners: A 6-Week Course",
@@ -4326,16 +4209,16 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216830",
-      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-our-town-brewery-lancaster",
-      "title": "Silent Book Club at Our Town Brewery!",
-      "description": "All the perks of a book club, but none of the stress! Join us at Our Town Brewery this month for our meeting of the Silent Book Club, a program which gives you uninterrupted reading time and the chance to chat with fellow booklovers but leaves behind the headaches of reading deadlines and the pressure to sound insightful. Find us on the Brewery's 1st floor—we'll be the ones with the books! With no assigned title and no list of discussion questions, all you need to bring is your current read and your enthusiasm for literature! · Free and open to the public · Bring whatever you are currently reading · Come alone or with friends! Civic & Social Literacy",
-      "categories": "Book Club, Community",
-      "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-216830",
-      "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1805148000,
-      "end": 1805155200,
+      "source_id": "198032",
+      "series": "https://calendar.lancasterlibraries.org/series/coterie-book-club-manheim-township",
+      "title": "Coterie Book Club",
+      "description": "Join us for engaging discussions and a shared love of reading! The Coterie Book Club gathers monthly to explore a diverse range of titles, from historical fiction to gripping true crime. Whether you’re a lifelong reader or looking to get back into the habit, all are welcome. Coterie Book Club meets the third Tuesday of each month from 1-2pm Registration is encouraged September: Daughter of Egypt by Marie Benedict October: The Lion Women of Tehran by Marjan Kamali November: An American Girl by Richard Fellinger January: Theo of Golden by Allen Levi February: The Measure by Nikki Erlick March: The Correspondent by Virginia Evans April: The Beast in the Clouds by Nathalia Holt May: The Lies They Told by Ellen Marie Wiseman",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/coterie-book-club-198032",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1805216400,
+      "end": 1805220000,
       "all_day": false,
       "status": "CONFIRMED",
       "age_groups": [
@@ -4343,10 +4226,9 @@
         "Seniors"
       ],
       "program_types": [
-        "Book Club",
-        "Community"
+        "Book Club"
       ],
-      "branch": "Lancaster"
+      "branch": "Manheim Township"
     }
   ],
   "scheduled": false
