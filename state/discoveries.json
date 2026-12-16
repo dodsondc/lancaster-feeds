@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": 1797397299.99299,
+  "last_checked": 1797452222.05013,
   "items": {
     "discovery-4b1b648274ee7364aa4e3c2d534f31f9": {
       "source": "Visit Lancaster City",
@@ -17837,7 +17837,7 @@
       "description": "",
       "categories": "",
       "start": 1803618000,
-      "end": 1806724799,
+      "end": 1806811199,
       "location": "Dutch Apple Dinner Theatre, 510 Centerville Rd, Lancaster, PA",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -17867,7 +17867,7 @@
           "description": "",
           "categories": "",
           "start": 1803618000,
-          "end": 1806724799,
+          "end": 1806811199,
           "location": "Dutch Apple Dinner Theatre, 510 Centerville Rd, Lancaster, PA",
           "price": "Not supplied by this source; check event details",
           "all_day": true,
@@ -17892,9 +17892,9 @@
         }
       ],
       "first_seen": 1795371086.36526,
-      "updated_at": 1795892104.06656,
-      "sequence": 1,
-      "signature": "{\"title\":\"9 TO 5\",\"description\":\"\",\"occurrences\":[{\"source\":\"Dutch Apple Dinner Theatre\",\"source_id\":\"https://dutchapple.com/shows/9-to-5/\",\"series\":\"https://dutchapple.com/shows/9-to-5/\",\"title\":\"9 TO 5\",\"url\":\"https://dutchapple.com/shows/9-to-5/\",\"description\":\"\",\"categories\":\"\",\"start\":1803618000,\"end\":1806724799,\"location\":\"Dutch Apple Dinner Theatre, 510 Centerville Rd, Lancaster, PA\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"season_url\":\"https://dutchapple.com/our-shows/main-theatre-2027/\",\"poster\":\"https://dutchapple.com/wp-content/uploads/2026/04/9-to-5-web-square-768x768.jpg\",\"arts_role\":\"company\",\"interest\":\"Selected direct source: Dutch Apple Dinner Theatre\",\"venue_key\":\"dutch apple dinner theatre\"}],\"sources\":[{\"name\":\"Discover Lancaster\",\"url\":\"https://www.discoverlancaster.com/events/9-to-5-the-musical/\"},{\"name\":\"Dutch Apple Dinner Theatre\",\"url\":\"https://dutchapple.com/shows/9-to-5/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1797452222.05013,
+      "sequence": 2,
+      "signature": "{\"title\":\"9 TO 5\",\"description\":\"\",\"occurrences\":[{\"source\":\"Dutch Apple Dinner Theatre\",\"source_id\":\"https://dutchapple.com/shows/9-to-5/\",\"series\":\"https://dutchapple.com/shows/9-to-5/\",\"title\":\"9 TO 5\",\"url\":\"https://dutchapple.com/shows/9-to-5/\",\"description\":\"\",\"categories\":\"\",\"start\":1803618000,\"end\":1806811199,\"location\":\"Dutch Apple Dinner Theatre, 510 Centerville Rd, Lancaster, PA\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"season_url\":\"https://dutchapple.com/our-shows/main-theatre-2027/\",\"poster\":\"https://dutchapple.com/wp-content/uploads/2026/04/9-to-5-web-square-768x768.jpg\",\"arts_role\":\"company\",\"interest\":\"Selected direct source: Dutch Apple Dinner Theatre\",\"venue_key\":\"dutch apple dinner theatre\"}],\"sources\":[{\"name\":\"Discover Lancaster\",\"url\":\"https://www.discoverlancaster.com/events/9-to-5-the-musical/\"},{\"name\":\"Dutch Apple Dinner Theatre\",\"url\":\"https://dutchapple.com/shows/9-to-5/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-c45bedff0e9165d4206c08353d89f338": {
       "source": "Dutch Apple Dinner Theatre",
