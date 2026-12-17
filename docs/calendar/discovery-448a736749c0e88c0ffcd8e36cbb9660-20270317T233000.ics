@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-448a736749c0e88c0ffcd8e36cbb9660-20270317T233000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261217T171356Z
+LAST-MODIFIED:20261217T171356Z
+SEQUENCE:0
+DTSTART:20270317T233000Z
+SUMMARY:Cherish the Ladies
+DESCRIPTION:Wednesday\, March 17\, 2027 • 7:30 PM • Steinman Hall Celeb
+ rate St. Patrick’s Day with Cherish the Ladies! Through 40 years of grou
+ ndbreaking music\, the group has captivated audiences worldwide as one of 
+ the most celebrated Irish ensembles in history. Renowned for their exhilar
+ ating blend of traditional Irish music\, breathtaking vocals\, and propuls
+ ive Irish step dancing\, they have won the hearts of fans and critics alik
+ e. Tickets: Adults $35 • Students: $25\n\nPrice: $25 to $35\n\nSchedule 
+ listed: Mar 17\, 2027 · 07:30 PM EDT — end time not published\n\nSchedu
+ le supplied by Ware / Millersville\n\nTimes converted from America/New_Yor
+ k to UTC for calendar compatibility.\n\nNo ending time is published\; your
+  calendar may apply its own default duration.\n\nRegistration: https://art
+ smu.com/event/cherish-the-ladies/the-ware-center/\n\nAdding this calendar 
+ item does not register you. Check the original listing for changes\; impor
+ ted events do not automatically stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/cherish-the-ladies/the-ware-center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
