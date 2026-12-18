@@ -1,171 +1,6 @@
 {
-  "checked_at": 1797527636.38131,
+  "checked_at": 1797612410.76248,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187752",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187752",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797516000,
-      "end": 1797544800,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "148312",
-      "series": "https://calendar.lancasterlibraries.org/series/domestic-violence-services-q-a-table-lancaster",
-      "title": "Domestic Violence Services Q&A Table",
-      "description": "If you are a victim of domestic violence, hope and help is out there! Talk to Domestic Violence Services team members from Community Action Partnership to learn about the resources they offer, including crisis intervention, safety planning, safe housing options, and other forms of support.",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/domestic-violence-services-qa-table-148312",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797519600,
-      "end": 1797530400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "179916",
-      "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
-      "title": "Midday Mahjong",
-      "description": "🀄️✨Join us for an afternoon of strategy, skill, and socializing! 🀄️✨ Can't make it to our morning session? Pull up a chair for an afternoon of Mahjong fun! Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event This program is for adults aged +18",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/midday-mahjong-179916",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797530400,
-      "end": 1797541200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "157525",
-      "series": "https://calendar.lancasterlibraries.org/series/well-rooted-genealogy-drop-in-manheim-township",
-      "title": "Well Rooted: Genealogy Drop In",
-      "description": "Are you hitting a \"brick wall\" in your family tree research? Whether you are a seasoned researcher or just starting to wonder about your heritage, the library is here to help! Join us on the 3rd Thursday of every month at 3:00 PM for our Genealogy Drop-In Program. Our volunteers will be on hand to help you navigate databases, interpret census records, and organize your findings. If you have a specific research goal or a particularly tricky question, we encourage you to reach out to us ahead of time. Providing details in advance allows us to prepare resources specifically for your search. Send us an email at info@mtpl.info When: 3rd Thursdays at 3:00 PM Where: Morgan Center B Cost: Free and open to the public",
-      "categories": "Discussion, Presentation",
-      "url": "https://calendar.lancasterlibraries.org/event/well-rooted-genealogy-drop-157525",
-      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797537600,
-      "end": 1797543000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Discussion",
-        "Presentation"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "153977",
-      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-153977",
-      "title": "LCCL After School Alliance",
-      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an adv",
-      "categories": "Community, Health & Wellness",
-      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-153977",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797483600,
-      "end": 1797569999,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Children",
-        "Tweens",
-        "Teens",
-        "Adults"
-      ],
-      "program_types": [
-        "Community",
-        "Health & Wellness"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "154299",
-      "series": "https://calendar.lancasterlibraries.org/event/miniature-paint-night-154299",
-      "title": "Miniature Paint Night",
-      "description": "Join Lancaster Public Library and Chris Medalis as he shows you the techniques for painting your favorite characters, but in 1:56 scale! Have you never heard the terms \"dry brush,\" \"layering,\" or \"glazing?\" Then this program is for you!",
-      "categories": "Arts & Crafts, Community",
-      "url": "https://calendar.lancasterlibraries.org/event/miniature-paint-night-154299",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797483600,
-      "end": 1797569999,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults"
-      ],
-      "program_types": [
-        "Arts & Crafts",
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "155444",
-      "series": "https://calendar.lancasterlibraries.org/series/common-thread-crafting-club-manheim-township",
-      "title": "Common Thread Crafting Club",
-      "description": "Unravel your creativity and connect at Common Thread Crafting Club! Whether you’re a master of the needles or just starting your first row, join our bimonthly gathering for all things fiber. From knitting and crochet to felting and cross-stitch, bring your current project and enjoy an afternoon of shared patterns, helpful tips, and great conversation. No matter your craft, we’re all tied together by a love for making. Registration is not required",
-      "categories": "Arts & Crafts",
-      "url": "https://calendar.lancasterlibraries.org/event/knitting-club-155444",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797606000,
-      "end": 1797611400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Arts & Crafts"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "214123",
@@ -763,6 +598,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218263",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218263",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218263",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799125200,
+      "end": 1799211599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217116",
       "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
       "title": "Health Insurance Q&A Table",
@@ -1137,6 +994,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218251",
+      "series": "https://calendar.lancasterlibraries.org/series/free-health-screenings-lancaster",
+      "title": "FREE Health Screenings",
+      "description": "As part of our mission to connect people with information and experiences, we’re partnering with Penn State Health to provide our patrons with health assessments, supportive services, and appropriate general care. Visit with a team of nurses from Penn State Health to receive health assessments like cholesterol screenings and blood pressure checks, as well as referrals to social services. Walk-ins welcome · All ages Health Literacy",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/free-health-screenings-218251",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799676000,
+      "end": 1799690400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217128",
       "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
       "title": "PA 211 Resource Table",
@@ -1247,6 +1127,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218264",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218264",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218264",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799730000,
+      "end": 1799816399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -1571,6 +1473,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218265",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218265",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218265",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800334800,
+      "end": 1800421199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "198030",
       "series": "https://calendar.lancasterlibraries.org/series/coterie-book-club-manheim-township",
       "title": "Coterie Book Club",
@@ -1735,7 +1659,7 @@
       "source_id": "185535",
       "series": "https://calendar.lancasterlibraries.org/series/bad-art-club-lancaster",
       "title": "Bad Art Club",
-      "description": "Give yourself permission to play, make mistakes, have fun, and just make bad art. Whether you’re a seasoned creative struggling with art block or an arts enthusiast who's never picked up a pencil, Bad Art Club encourages you to release your fears, doubts and/or perfectionistic tendencies. THANK YOU for registering -- it will help us determine how many supplies we need! · Ages 18+ Monthly Projects: January: Vision Bingo Cards",
+      "description": "Give yourself permission to play, make mistakes, have fun, and just make bad art. Whether you’re a seasoned creative struggling with art block or an arts enthusiast who's never picked up a pencil, Bad Art Club encourages you to release your fears, doubts and/or perfectionistic tendencies. THANK YOU for registering -- it will help us determine how many supplies we need! · Ages 18+ Monthly Projects: January: Craft Night — Vision Bingo Cards February: Paint Your Partner Night March: Painted Paper Collage — Expanding the Image April: Rock Painting May: Play with Clay — Clay on Canvas June: Altering your Wardrobe Workshop July: Themed Zine Night August: Art Jam Night: An open studio (bring your own project) September: Abstract Painting: Word Interpretation October: Exquisite Corpse — Collage Edition November: Craft Night — Making Charms December: Paper Museum Card Civil & Social Literacy",
       "categories": "Arts & Crafts",
       "url": "https://calendar.lancasterlibraries.org/event/bad-art-club-185535",
       "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -1966,6 +1890,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218266",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218266",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218266",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800939600,
+      "end": 1801025999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "216145",
       "series": "https://calendar.lancasterlibraries.org/event/knitwits-216145",
       "title": "Knitwits",
@@ -2168,6 +2114,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218267",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218267",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218267",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801544400,
+      "end": 1801630799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2428,6 +2396,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218252",
+      "series": "https://calendar.lancasterlibraries.org/series/free-health-screenings-lancaster",
+      "title": "FREE Health Screenings",
+      "description": "As part of our mission to connect people with information and experiences, we’re partnering with Penn State Health to provide our patrons with health assessments, supportive services, and appropriate general care. Visit with a team of nurses from Penn State Health to receive health assessments like cholesterol screenings and blood pressure checks, as well as referrals to social services. Walk-ins welcome · All ages Health Literacy",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/free-health-screenings-218252",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802095200,
+      "end": 1802109600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217138",
       "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
       "title": "PA 211 Resource Table",
@@ -2447,6 +2438,33 @@
         "Community"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218225",
+      "series": "https://calendar.lancasterlibraries.org/event/frozen-movie-adventure-library-218225",
+      "title": "Frozen Movie Adventure at the Library",
+      "description": "Join us for a magical screening of Disney's Frozen! ❄️ Gather your family and friends and enjoy this heartwarming tale of sisterhood, bravery, and the power of love.",
+      "categories": "Movie & Film",
+      "url": "https://calendar.lancasterlibraries.org/event/frozen-movie-adventure-library-218225",
+      "location": "Manheim Township Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802062800,
+      "end": 1802149199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Babies",
+        "Toddlers",
+        "Children",
+        "Tweens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Movie & Film"
+      ],
+      "branch": "Manheim Township"
     },
     {
       "source": "Lancaster Libraries",
@@ -2493,6 +2511,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218268",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218268",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218268",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802149200,
+      "end": 1802235599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -2842,6 +2882,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218269",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218269",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218269",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802754000,
+      "end": 1802840399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "198031",
       "series": "https://calendar.lancasterlibraries.org/series/coterie-book-club-manheim-township",
       "title": "Coterie Book Club",
@@ -2960,7 +3022,7 @@
       "source_id": "185536",
       "series": "https://calendar.lancasterlibraries.org/series/bad-art-club-lancaster",
       "title": "Bad Art Club",
-      "description": "Give yourself permission to play, make mistakes, have fun, and just make bad art. Whether you’re a seasoned creative struggling with art block or an arts enthusiast who's never picked up a pencil, Bad Art Club encourages you to release your fears, doubts and/or perfectionistic tendencies. THANK YOU for registering -- it will help us determine how many supplies we need! · Ages 18+ Monthly Projects: January: Vision Bingo Cards",
+      "description": "Give yourself permission to play, make mistakes, have fun, and just make bad art. Whether you’re a seasoned creative struggling with art block or an arts enthusiast who's never picked up a pencil, Bad Art Club encourages you to release your fears, doubts and/or perfectionistic tendencies. THANK YOU for registering -- it will help us determine how many supplies we need! · Ages 18+ Monthly Projects: January: Craft Night — Vision Bingo Cards February: Paint Your Partner Night March: Painted Paper Collage — Expanding the Image April: Rock Painting May: Play with Clay — Clay on Canvas June: Altering your Wardrobe Workshop July: Themed Zine Night August: Art Jam Night: An open studio (bring your own project) September: Abstract Painting: Word Interpretation October: Exquisite Corpse — Collage Edition November: Craft Night — Making Charms December: Paper Museum Card Civil & Social Literacy",
       "categories": "Arts & Crafts",
       "url": "https://calendar.lancasterlibraries.org/event/bad-art-club-185536",
       "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -3188,6 +3250,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218270",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218270",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218270",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803358800,
+      "end": 1803445199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3419,6 +3503,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218271",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218271",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218271",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803963600,
+      "end": 1804049999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -3679,6 +3785,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218253",
+      "series": "https://calendar.lancasterlibraries.org/series/free-health-screenings-lancaster",
+      "title": "FREE Health Screenings",
+      "description": "As part of our mission to connect people with information and experiences, we’re partnering with Penn State Health to provide our patrons with health assessments, supportive services, and appropriate general care. Visit with a team of nurses from Penn State Health to receive health assessments like cholesterol screenings and blood pressure checks, as well as referrals to social services. Walk-ins welcome · All ages Health Literacy",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/free-health-screenings-218253",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804514400,
+      "end": 1804528800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217148",
       "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
       "title": "PA 211 Resource Table",
@@ -3769,6 +3898,28 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218272",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218272",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218272",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804568400,
+      "end": 1804654799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -4139,6 +4290,28 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218273",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218273",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218273",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805169600,
+      "end": 1805255999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "198032",
       "series": "https://calendar.lancasterlibraries.org/series/coterie-book-club-manheim-township",
       "title": "Coterie Book Club",
@@ -4257,7 +4430,7 @@
       "source_id": "185537",
       "series": "https://calendar.lancasterlibraries.org/series/bad-art-club-lancaster",
       "title": "Bad Art Club",
-      "description": "Give yourself permission to play, make mistakes, have fun, and just make bad art. Whether you’re a seasoned creative struggling with art block or an arts enthusiast who's never picked up a pencil, Bad Art Club encourages you to release your fears, doubts and/or perfectionistic tendencies. THANK YOU for registering -- it will help us determine how many supplies we need! · Ages 18+ Monthly Projects: January: Vision Bingo Cards",
+      "description": "Give yourself permission to play, make mistakes, have fun, and just make bad art. Whether you’re a seasoned creative struggling with art block or an arts enthusiast who's never picked up a pencil, Bad Art Club encourages you to release your fears, doubts and/or perfectionistic tendencies. THANK YOU for registering -- it will help us determine how many supplies we need! · Ages 18+ Monthly Projects: January: Craft Night — Vision Bingo Cards February: Paint Your Partner Night March: Painted Paper Collage — Expanding the Image April: Rock Painting May: Play with Clay — Clay on Canvas June: Altering your Wardrobe Workshop July: Themed Zine Night August: Art Jam Night: An open studio (bring your own project) September: Abstract Painting: Word Interpretation October: Exquisite Corpse — Collage Edition November: Craft Night — Making Charms December: Paper Museum Card Civil & Social Literacy",
       "categories": "Arts & Crafts",
       "url": "https://calendar.lancasterlibraries.org/event/bad-art-club-185537",
       "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
@@ -4297,6 +4470,126 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217153",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217153",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805374800,
+      "end": 1805403600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213901",
+      "series": "https://calendar.lancasterlibraries.org/series/making-sense-of-medicare-with-pa-medi-manheim-township",
+      "title": "Making Sense of Medicare with PA-MEDI",
+      "description": "Understanding Medicare can be difficult. PA-MEDI is here to help! We provide free, unbiased help to Medicare beneficiaries in Pennsylvania. We can assist individuals with: Eligibility & Enrollment Notices of Cost Original Medicare Medigap Medicare Advantage Prescription Drug (Part D) Benefits Switching & Comparing Plans Appeals Medicare Savings Programs Please call 717-299-7979 to set up an appointment. We will meet with you individually & confidentially to go over your Medicare questions.",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/medicare-review-office-aging-pa-medi-213901",
+      "location": "Manheim Township Library, MTP Study Room #119, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805378400,
+      "end": 1805400000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213700",
+      "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
+      "title": "Midday Mahjong",
+      "description": "🀄️✨Join us for an afternoon of strategy, skill, and socializing! 🀄️✨ Can't make it to our morning or evening session? Pull up a chair for an afternoon of Mahjong fun! Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event This program is for adults aged +18",
+      "categories": "Community, Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/midday-mahjong-213700",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1805389200,
+      "end": 1805400000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217031",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217031",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217031",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805342400,
+      "end": 1805428799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "212162",
+      "series": "https://calendar.lancasterlibraries.org/event/miniature-paint-night-212162",
+      "title": "Miniature Paint Night",
+      "description": "Join Lancaster Public Library and Chris Medalis as he shows you the techniques for painting your favorite characters, but in 1:56 scale! Have you never heard the terms \"dry brush,\" \"layering,\" or \"glazing?\" Then this program is for you!",
+      "categories": "Arts & Crafts, Community",
+      "url": "https://calendar.lancasterlibraries.org/event/miniature-paint-night-212162",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805342400,
+      "end": 1805428799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Arts & Crafts",
+        "Community"
+      ],
+      "branch": "Lancaster"
     }
   ],
   "scheduled": false
