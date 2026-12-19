@@ -4914,6 +4914,65 @@
       "updated_at": 1797397496.34102,
       "sequence": 0,
       "signature": "{\"title\":\"Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III\",\"description\":\"Mar 16, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii\",\"series\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/ phoenix chamber the colonial present phoenix chamber concert iii\",\"title\":\"Phoenix Chamber & The Colonial Present Phoenix Chamber: Concert III\",\"url\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/\",\"description\":\"Mar 16, 2027\",\"categories\":\"\",\"start\":1805169600,\"end\":1805255999,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/phoenix-chamber-concert-iii/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-57766d421c587a00dc677642931aab3c": {
+      "source": "Uptown! Knauer Performing Arts Center",
+      "source_id": "https://uptownwestchester.org/pf/daretodream/ dare to dream jr",
+      "series": "https://uptownwestchester.org/pf/daretodream/ dare to dream jr",
+      "title": "Dare To Dream Jr.",
+      "url": "https://uptownwestchester.org/pf/daretodream/",
+      "description": "Disney Musical RevueDreams Take the Stage March 19 – 20",
+      "categories": "",
+      "start": 1805428800,
+      "end": 1805601599,
+      "location": "Uptown! Knauer Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+      "venue_key": "uptown knauer performing arts center",
+      "arts_organization": "Uptown! Knauer Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-57766d421c587a00dc677642931aab3c",
+      "member_keys": [
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/daretodream/ dare to dream jr"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/daretodream/ dare to dream jr",
+          "series": "https://uptownwestchester.org/pf/daretodream/ dare to dream jr",
+          "title": "Dare To Dream Jr.",
+          "url": "https://uptownwestchester.org/pf/daretodream/",
+          "description": "Disney Musical RevueDreams Take the Stage March 19 – 20",
+          "categories": "",
+          "start": 1805428800,
+          "end": 1805601599,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/daretodream/"
+        }
+      ],
+      "first_seen": 1797695981.24015,
+      "updated_at": 1797695981.24015,
+      "sequence": 0,
+      "signature": "{\"title\":\"Dare To Dream Jr.\",\"description\":\"Disney Musical RevueDreams Take the Stage March 19 – 20\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/daretodream/ dare to dream jr\",\"series\":\"https://uptownwestchester.org/pf/daretodream/ dare to dream jr\",\"title\":\"Dare To Dream Jr.\",\"url\":\"https://uptownwestchester.org/pf/daretodream/\",\"description\":\"Disney Musical RevueDreams Take the Stage March 19 – 20\",\"categories\":\"\",\"start\":1805428800,\"end\":1805601599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/daretodream/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

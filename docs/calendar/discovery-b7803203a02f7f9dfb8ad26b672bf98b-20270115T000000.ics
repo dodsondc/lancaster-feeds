@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-b7803203a02f7f9dfb8ad26b672bf98b-20270115T000000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261219T155458Z
+LAST-MODIFIED:20261219T155458Z
+SEQUENCE:0
+DTSTART:20270115T000000Z
+DTEND:20270115T013000Z
+SUMMARY:Monthly Club Meeting – Exploring the North Museum’s Ornithology
+  Collection & Annual Member Social with Refreshments!
+DESCRIPTION:Kick off the new year with this unique once-a-year social oppor
+ tunity that features refreshments and an opportunity to explore the North 
+ Museum and their world-class ornithological collection. There is no cost f
+ or the evening and light refreshments will be provided for all attendees. 
+ Attendees will then have the opportunity to explore the entire museum and 
+ enjoy the museum’s ornithological collection at their leisure. Museum st
+ aff and members of the Museum are also invited to join us for this event! 
+ As Lancaster County Bird Club memberships are calendar-year based\, this e
+ vent will also provide members the opportunity to renew their memberships 
+ for 2027 in person!\n\nPrice: Not supplied by this calendar\; check event 
+ details\n\nSchedule listed: Jan 14\, 2027 · 07:00 PM EST – 08:30 PM EST
+ \n\nSchedule supplied by Lancaster County Bird Club\n\nTimes converted fro
+ m America/New_York to UTC for calendar compatibility.\n\n\n\nRegistration:
+  https://lancasterbirdclub.org/event/monthly-club-meeting-exploring-the-no
+ rth-museums-ornithology-collection-member-social-with-refreshments/\n\nAdd
+ ing this calendar item does not register you. Check the original listing f
+ or changes\; imported events do not automatically stay in sync.
+LOCATION:North Museum of Nature and Science\, 400 College Ave\, Lancaster\,
+  PA\, 17603
+URL:https://lancasterbirdclub.org/event/monthly-club-meeting-exploring-the-
+ north-museums-ornithology-collection-member-social-with-refreshments/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

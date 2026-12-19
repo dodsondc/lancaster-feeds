@@ -1,12 +1,12 @@
 {
-  "checked_at": 1797612410.76248,
+  "checked_at": 1797695698.77135,
   "events": [
     {
       "source": "Lancaster County Bird Club",
       "source_id": "1876",
       "series": "https://lancasterbirdclub.org/event/cbc4kids-and-adults-lancaster-central-park-2/",
-      "title": "CBC4KIDS (and Adults) – Lancaster Central Park",
-      "description": "John Lahr is the coordinator of this CBC4KIDS (and adults) which is designed to introduce young people to winter birding and nature at Lancaster County Central Park. A special event with Lancaster County Parks. John Lahr is coordinator of this CBC4KIDS (and adults) which is designed to introduce young people to winter birding and nature at Lancaster County Central Park. Any adults without children are also encouraged to join the group to experience the beauty of the park in winter and help provide mentorship. Please contact John (717-205-3030 or johnlahr324@gmail.com) if you have any questions or want to join the group.",
+      "title": "*CANCELLED* – CBC4KIDS (and Adults) – Lancaster Central Park",
+      "description": "**Event has been cancelled due to a lack of sign ups.** John Lahr is the coordinator of this CBC4KIDS (and adults) which is designed to introduce young people to winter birding and nature at Lancaster County Central Park. A special event with Lancaster County Parks. John Lahr is coordinator of this CBC4KIDS (and adults) which is designed to introduce young people to winter birding and nature at Lancaster County Central Park. Any adults without children are also encouraged to join the group to experience the beauty of the park in winter and help provide mentorship. Please contact John (717-205-3030 or johnlahr324@gmail.com) if you have any questions or want to join the group.",
       "categories": "",
       "url": "https://lancasterbirdclub.org/event/cbc4kids-and-adults-lancaster-central-park-2/",
       "location": "",
@@ -100,6 +100,26 @@
       "direct": true,
       "end_known": true,
       "poster": "https://lancasterbirdclub.org/wp-content/uploads/2023/07/lancaster-county-birds-7.jpg"
+    },
+    {
+      "source": "Lancaster County Bird Club",
+      "source_id": "1982",
+      "series": "https://lancasterbirdclub.org/event/monthly-club-meeting-exploring-the-north-museums-ornithology-collection-member-social-with-refreshments/",
+      "title": "Monthly Club Meeting – Exploring the North Museum’s Ornithology Collection & Annual Member Social with Refreshments!",
+      "description": "Kick off the new year with this unique once-a-year social opportunity that features refreshments and an opportunity to explore the North Museum and their world-class ornithological collection. There is no cost for the evening and light refreshments will be provided for all attendees. Attendees will then have the opportunity to explore the entire museum and enjoy the museum’s ornithological collection at their leisure. Museum staff and members of the Museum are also invited to join us for this event! As Lancaster County Bird Club memberships are calendar-year based, this event will also provide members the opportunity to renew their memberships for 2027 in person!",
+      "categories": "",
+      "url": "https://lancasterbirdclub.org/event/monthly-club-meeting-exploring-the-north-museums-ornithology-collection-member-social-with-refreshments/",
+      "location": "North Museum of Nature and Science, 400 College Ave, Lancaster, PA, 17603",
+      "organizers": [],
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799971200,
+      "end": 1799976600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://lancasterbirdclub.org/wp-content/uploads/2025/01/IMG_5871.jpg"
     }
   ],
   "scheduled": false

@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-4725d2a5271516d52e2312d5657b3fc8-20270319T233000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261219T155458Z
+LAST-MODIFIED:20261219T155458Z
+SEQUENCE:0
+DTSTART:20270319T233000Z
+DTEND:20270320T020000Z
+SUMMARY:West Art Welcomes Jake Xerxes Fussell!
+DESCRIPTION:West Art is thrilled to announce that Jake Xerxes Fussell is co
+ ming back to City Hall! Fussell is known for his thoughtful\, understated 
+ approach to writing\, with plenty of space in the music. He brings warmth 
+ and clarity to material that’s been passed down for generations. What be
+ tter place celebrate his brand-new record The Old Beloved Path\, than the 
+ old halls of a beautifully renovated church! Grab your friends and your ti
+ ckets\, and join us for an evening of special stories.\n\nPrice: Not suppl
+ ied by this source\; check event details\n\nSchedule listed: Mar 19\, 2027
+  · 07:30 PM EDT – 10:00 PM EDT\n\nSchedule supplied by West Art\n\nTime
+ s converted from America/New_York to UTC for calendar compatibility.\n\n\n
+ \nRegistration: https://www.westartlanc.com/concert/jake-xerxes-fussell\n\
+ nAdding this calendar item does not register you. Check the original listi
+ ng for changes\; imported events do not automatically stay in sync.
+LOCATION:West Art\, City Hall
+URL:https://www.westartlanc.com/concert/jake-xerxes-fussell
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
