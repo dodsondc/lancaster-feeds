@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-8a863455712c4d6c42f2af6a2a914906-20270320T170000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261220T160745Z
+LAST-MODIFIED:20261220T160745Z
+SEQUENCE:0
+DTSTART:20270320T170000Z
+DTEND:20270320T180000Z
+SUMMARY:Gardening in Small and Shared Spaces with Native Plants
+DESCRIPTION:Do you love plants but live in an apartment or have limited yar
+ d space? Attend this program presented by a Penn State University Master G
+ ardener to learn how to maximize the benefits of native plants in minimal 
+ space. Choose plants that are great for small spaces\, learn how to mainta
+ in small gardens\, and discover more about "pollinator patchwork" in citie
+ s like Lancaster. Ages 18+ Space is limited · Registration is required\n\
+ nPrice: Free\n\nSchedule listed: Mar 20\, 2027 · 01:00 PM EDT – 02:00 P
+ M EDT\n\nSchedule supplied by Lancaster Libraries\n\nTimes converted from 
+ America/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: h
+ ttps://calendar.lancasterlibraries.org/event/gardening-small-and-shared-sp
+ aces-native-plants-209063\n\nAdding this calendar item does not register y
+ ou. Check the original listing for changes\; imported events do not automa
+ tically stay in sync.
+LOCATION:Lancaster Library\, LPL Community Room\, 151 North Queen Street\, 
+ Lancaster\, PA\, 17603
+URL:https://calendar.lancasterlibraries.org/event/gardening-small-and-share
+ d-spaces-native-plants-209063
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

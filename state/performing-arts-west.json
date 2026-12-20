@@ -67,23 +67,23 @@
     },
     "discovery-9744a4c4d7f448db4081a868d262c448": {
       "source": "Appell Center",
-      "source_id": "5214",
-      "series": "https://appellcenter.org/show/tot-rock-3/",
+      "source_id": "5212",
+      "series": "https://appellcenter.org/show/tot-rock-2/",
       "title": "TOT ROCK",
       "description": "",
       "categories": "Family Events, Learning & Engagement",
-      "url": "https://appellcenter.org/show/tot-rock-3/",
+      "url": "https://appellcenter.org/show/tot-rock-2/",
       "location": "The Studio, 50 N George Street, York, PA, 17401",
       "organizers": [],
       "website": "",
       "price": "Not supplied by this calendar; check event details",
-      "start": 1797692400,
+      "start": 1800111600,
       "end": 1804345200,
       "all_day": false,
       "status": "CONFIRMED",
       "direct": true,
       "end_known": true,
-      "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg",
+      "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg",
       "arts_role": "venue",
       "interest": "Selected direct source: Appell Center",
       "venue_key": "the studio",
@@ -91,37 +91,14 @@
       "covered_company": false,
       "id": "discovery-9744a4c4d7f448db4081a868d262c448",
       "member_keys": [
-        "Appell Center|https://appellcenter.org/show/tot-rock-3/",
         "Appell Center|https://appellcenter.org/show/tot-rock-2/",
         "Appell Center|https://appellcenter.org/show/tot-rock/",
         "Appell Center|https://appellcenter.org/show/tot-rock-35/",
-        "Appell Center|https://appellcenter.org/show/tot-rock-34/"
+        "Appell Center|https://appellcenter.org/show/tot-rock-34/",
+        "Appell Center|https://appellcenter.org/show/tot-rock-3/"
       ],
       "kind": "Engagements",
       "occurrences": [
-        {
-          "source": "Appell Center",
-          "source_id": "5214",
-          "series": "https://appellcenter.org/show/tot-rock-3/",
-          "title": "TOT ROCK",
-          "description": "",
-          "categories": "Family Events, Learning & Engagement",
-          "url": "https://appellcenter.org/show/tot-rock-3/",
-          "location": "The Studio, 50 N George Street, York, PA, 17401",
-          "organizers": [],
-          "website": "",
-          "price": "Not supplied by this calendar; check event details",
-          "start": 1797692400,
-          "end": 1797692400,
-          "all_day": false,
-          "status": "CONFIRMED",
-          "direct": true,
-          "end_known": true,
-          "poster": "https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg",
-          "arts_role": "venue",
-          "interest": "Selected direct source: Appell Center",
-          "venue_key": "the studio"
-        },
         {
           "source": "Appell Center",
           "source_id": "5212",
@@ -218,10 +195,6 @@
       "sources": [
         {
           "name": "Appell Center",
-          "url": "https://appellcenter.org/show/tot-rock-3/"
-        },
-        {
-          "name": "Appell Center",
           "url": "https://appellcenter.org/show/tot-rock-2/"
         },
         {
@@ -238,9 +211,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1797324194.375,
-      "sequence": 2,
-      "signature": "{\"title\":\"TOT ROCK\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5214\",\"series\":\"https://appellcenter.org/show/tot-rock-3/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797692400,\"end\":1797692400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5212\",\"series\":\"https://appellcenter.org/show/tot-rock-2/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800111600,\"end\":1800111600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5210\",\"series\":\"https://appellcenter.org/show/tot-rock/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1801926000,\"end\":1801926000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW3.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4119\",\"series\":\"https://appellcenter.org/show/tot-rock-35/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-35/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1803135600,\"end\":1803135600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4116\",\"series\":\"https://appellcenter.org/show/tot-rock-34/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-34/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804345200,\"end\":1804345200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-3/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-35/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-34/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1797783203.97168,
+      "sequence": 3,
+      "signature": "{\"title\":\"TOT ROCK\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5212\",\"series\":\"https://appellcenter.org/show/tot-rock-2/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800111600,\"end\":1800111600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5210\",\"series\":\"https://appellcenter.org/show/tot-rock/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1801926000,\"end\":1801926000,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW3.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4119\",\"series\":\"https://appellcenter.org/show/tot-rock-35/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-35/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1803135600,\"end\":1803135600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4116\",\"series\":\"https://appellcenter.org/show/tot-rock-34/\",\"title\":\"TOT ROCK\",\"description\":\"\",\"categories\":\"Family Events, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/tot-rock-34/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1804345200,\"end\":1804345200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-2/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-35/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/tot-rock-34/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-8caf4dc981b9836adf5f37307da77b28": {
       "source": "Appell Center",
@@ -569,17 +542,17 @@
     },
     "discovery-78d9229b3ac83ede27b8473bdb126f8c": {
       "source": "Appell Center",
-      "source_id": "3695",
-      "series": "https://appellcenter.org/show/antonios-imagination-hour-4/",
+      "source_id": "4623",
+      "series": "https://appellcenter.org/show/antonios-imagination-hour-6/",
       "title": "ANTONIO’S IMAGINATION HOUR",
       "description": "",
       "categories": "Learning & Engagement",
-      "url": "https://appellcenter.org/show/antonios-imagination-hour-4/",
+      "url": "https://appellcenter.org/show/antonios-imagination-hour-6/",
       "location": "The Studio, 50 N George Street, York, PA, 17401",
       "organizers": [],
       "website": "",
       "price": "Not supplied by this calendar; check event details",
-      "start": 1797695100,
+      "start": 1800114300,
       "end": 1803138300,
       "all_day": false,
       "status": "CONFIRMED",
@@ -593,35 +566,12 @@
       "covered_company": false,
       "id": "discovery-78d9229b3ac83ede27b8473bdb126f8c",
       "member_keys": [
-        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-4/",
         "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-6/",
-        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-7/"
+        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-7/",
+        "Appell Center|https://appellcenter.org/show/antonios-imagination-hour-4/"
       ],
-      "kind": "Engagements",
+      "kind": "Events",
       "occurrences": [
-        {
-          "source": "Appell Center",
-          "source_id": "3695",
-          "series": "https://appellcenter.org/show/antonios-imagination-hour-4/",
-          "title": "ANTONIO’S IMAGINATION HOUR",
-          "description": "",
-          "categories": "Learning & Engagement",
-          "url": "https://appellcenter.org/show/antonios-imagination-hour-4/",
-          "location": "The Studio, 50 N George Street, York, PA, 17401",
-          "organizers": [],
-          "website": "",
-          "price": "Not supplied by this calendar; check event details",
-          "start": 1797695100,
-          "end": 1797695100,
-          "all_day": false,
-          "status": "CONFIRMED",
-          "direct": true,
-          "end_known": true,
-          "poster": "https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg",
-          "arts_role": "venue",
-          "interest": "Selected direct source: Appell Center",
-          "venue_key": "the studio"
-        },
         {
           "source": "Appell Center",
           "source_id": "4623",
@@ -672,10 +622,6 @@
       "sources": [
         {
           "name": "Appell Center",
-          "url": "https://appellcenter.org/show/antonios-imagination-hour-4/"
-        },
-        {
-          "name": "Appell Center",
           "url": "https://appellcenter.org/show/antonios-imagination-hour-6/"
         },
         {
@@ -684,9 +630,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1797324194.375,
-      "sequence": 1,
-      "signature": "{\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"3695\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1797695100,\"end\":1797695100,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4623\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800114300,\"end\":1800114300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4121\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1803138300,\"end\":1803138300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-4/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1797783203.97168,
+      "sequence": 2,
+      "signature": "{\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"4623\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800114300,\"end\":1800114300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"4121\",\"series\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\",\"title\":\"ANTONIO’S IMAGINATION HOUR\",\"description\":\"\",\"categories\":\"Learning & Engagement\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":[],\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1803138300,\"end\":1803138300,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-6/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/antonios-imagination-hour-7/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-aec196cb51b7b525f354a5e16daf86c1": {
       "source": "Appell Center",
@@ -8251,6 +8197,260 @@
       "updated_at": 1797612747.95982,
       "sequence": 0,
       "signature": "{\"title\":\"Theresa Caputo\",\"description\":\"Theresa Caputo 3/18/2027 7:30 PM pin iconHershey Theatre Tickets for Theresa Caputo on 3/18/2027 Info about Theresa Caputo on 3/18/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/theresa-caputo/ theresa caputo\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/theresa-caputo/ theresa caputo\",\"title\":\"Theresa Caputo\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/theresa-caputo/\",\"description\":\"Theresa Caputo 3/18/2027 7:30 PM pin iconHershey Theatre Tickets for Theresa Caputo on 3/18/2027 Info about Theresa Caputo on 3/18/2027\",\"categories\":\"\",\"start\":1805342400,\"end\":1805428799,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/theresa-caputo/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-1bf5c20d648336326c2ea392730c9ee3": {
+      "source": "Appell Center",
+      "source_id": "5324",
+      "series": "https://appellcenter.org/show/billy-goats-gruff-and-other-tales/",
+      "title": "BILLY GOATS GRUFF AND OTHER TALES",
+      "description": "",
+      "categories": "Family Events, New Season",
+      "url": "https://appellcenter.org/show/billy-goats-gruff-and-other-tales/",
+      "location": "Strand Theatre, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805554800,
+      "end": 1805554800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/BillyGoatsPREVIEW2.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "strand theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-1bf5c20d648336326c2ea392730c9ee3",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/billy-goats-gruff-and-other-tales/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "5324",
+          "series": "https://appellcenter.org/show/billy-goats-gruff-and-other-tales/",
+          "title": "BILLY GOATS GRUFF AND OTHER TALES",
+          "description": "",
+          "categories": "Family Events, New Season",
+          "url": "https://appellcenter.org/show/billy-goats-gruff-and-other-tales/",
+          "location": "Strand Theatre, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1805554800,
+          "end": 1805554800,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/BillyGoatsPREVIEW2.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "strand theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/billy-goats-gruff-and-other-tales/"
+        }
+      ],
+      "first_seen": 1797783203.97168,
+      "updated_at": 1797783203.97168,
+      "sequence": 0,
+      "signature": "{\"title\":\"BILLY GOATS GRUFF AND OTHER TALES\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5324\",\"series\":\"https://appellcenter.org/show/billy-goats-gruff-and-other-tales/\",\"title\":\"BILLY GOATS GRUFF AND OTHER TALES\",\"description\":\"\",\"categories\":\"Family Events, New Season\",\"url\":\"https://appellcenter.org/show/billy-goats-gruff-and-other-tales/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1805554800,\"end\":1805554800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/BillyGoatsPREVIEW2.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/billy-goats-gruff-and-other-tales/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-34de4710c89d2a7ddce79cbe08276e69": {
+      "source": "Appell Center",
+      "source_id": "4201",
+      "series": "https://appellcenter.org/show/havana-night-with-luis-santiago/",
+      "title": "HAVANA NIGHT with LUIS SANTIAGO",
+      "description": "",
+      "categories": "Dance",
+      "url": "https://appellcenter.org/show/havana-night-with-luis-santiago/",
+      "location": "The Studio, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805583600,
+      "end": 1805583600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/ChatGPT-Image-Jan-5-2026-01_59_44-PM.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "the studio",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-34de4710c89d2a7ddce79cbe08276e69",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/havana-night-with-luis-santiago/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "4201",
+          "series": "https://appellcenter.org/show/havana-night-with-luis-santiago/",
+          "title": "HAVANA NIGHT with LUIS SANTIAGO",
+          "description": "",
+          "categories": "Dance",
+          "url": "https://appellcenter.org/show/havana-night-with-luis-santiago/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1805583600,
+          "end": 1805583600,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/ChatGPT-Image-Jan-5-2026-01_59_44-PM.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/havana-night-with-luis-santiago/"
+        }
+      ],
+      "first_seen": 1797783203.97168,
+      "updated_at": 1797783203.97168,
+      "sequence": 0,
+      "signature": "{\"title\":\"HAVANA NIGHT with LUIS SANTIAGO\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"4201\",\"series\":\"https://appellcenter.org/show/havana-night-with-luis-santiago/\",\"title\":\"HAVANA NIGHT with LUIS SANTIAGO\",\"description\":\"\",\"categories\":\"Dance\",\"url\":\"https://appellcenter.org/show/havana-night-with-luis-santiago/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1805583600,\"end\":1805583600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/ChatGPT-Image-Jan-5-2026-01_59_44-PM.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/havana-night-with-luis-santiago/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-f5b9260297d3d18e9ecaf8f888f3c7ac": {
+      "source": "Appell Center",
+      "source_id": "6810",
+      "series": "https://appellcenter.org/show/caplive-low-cut-connie-solo/",
+      "title": "CAPLIVE: LOW CUT CONNIE (SOLO)",
+      "description": "",
+      "categories": "Concerts",
+      "url": "https://appellcenter.org/show/caplive-low-cut-connie-solo/",
+      "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805585400,
+      "end": 1805585400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/LowCutConniePREVIEW2.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "capitol theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-f5b9260297d3d18e9ecaf8f888f3c7ac",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/caplive-low-cut-connie-solo/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "6810",
+          "series": "https://appellcenter.org/show/caplive-low-cut-connie-solo/",
+          "title": "CAPLIVE: LOW CUT CONNIE (SOLO)",
+          "description": "",
+          "categories": "Concerts",
+          "url": "https://appellcenter.org/show/caplive-low-cut-connie-solo/",
+          "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1805585400,
+          "end": 1805585400,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/LowCutConniePREVIEW2.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "capitol theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/caplive-low-cut-connie-solo/"
+        }
+      ],
+      "first_seen": 1797783203.97168,
+      "updated_at": 1797783203.97168,
+      "sequence": 0,
+      "signature": "{\"title\":\"CAPLIVE: LOW CUT CONNIE (SOLO)\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6810\",\"series\":\"https://appellcenter.org/show/caplive-low-cut-connie-solo/\",\"title\":\"CAPLIVE: LOW CUT CONNIE (SOLO)\",\"description\":\"\",\"categories\":\"Concerts\",\"url\":\"https://appellcenter.org/show/caplive-low-cut-connie-solo/\",\"location\":\"Capitol Theatre, 50 N George St, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1805585400,\"end\":1805585400,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/LowCutConniePREVIEW2.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"capitol theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/caplive-low-cut-connie-solo/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-e89cdffa0ba89a0c412a4862d1df44d3": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway",
+      "title": "Hershey Symphony Presents: Big Band Broadway",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/",
+      "description": "Hershey Symphony Presents: Big Band Broadway 3/20/2027 7:30 PM pin iconHershey Theatre Tickets for Hershey Symphony Presents: Big Band Broadway on 3/20/2027 Info about Hershey Symphony Presents: Big Band Broadway on 3/20/2027",
+      "categories": "",
+      "start": 1805515200,
+      "end": 1805601599,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-e89cdffa0ba89a0c412a4862d1df44d3",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway",
+          "title": "Hershey Symphony Presents: Big Band Broadway",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/",
+          "description": "Hershey Symphony Presents: Big Band Broadway 3/20/2027 7:30 PM pin iconHershey Theatre Tickets for Hershey Symphony Presents: Big Band Broadway on 3/20/2027 Info about Hershey Symphony Presents: Big Band Broadway on 3/20/2027",
+          "categories": "",
+          "start": 1805515200,
+          "end": 1805601599,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/"
+        }
+      ],
+      "first_seen": 1797783203.97168,
+      "updated_at": 1797783203.97168,
+      "sequence": 0,
+      "signature": "{\"title\":\"Hershey Symphony Presents: Big Band Broadway\",\"description\":\"Hershey Symphony Presents: Big Band Broadway 3/20/2027 7:30 PM pin iconHershey Theatre Tickets for Hershey Symphony Presents: Big Band Broadway on 3/20/2027 Info about Hershey Symphony Presents: Big Band Broadway on 3/20/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/ hershey symphony presents big band broadway\",\"title\":\"Hershey Symphony Presents: Big Band Broadway\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/\",\"description\":\"Hershey Symphony Presents: Big Band Broadway 3/20/2027 7:30 PM pin iconHershey Theatre Tickets for Hershey Symphony Presents: Big Band Broadway on 3/20/2027 Info about Hershey Symphony Presents: Big Band Broadway on 3/20/2027\",\"categories\":\"\",\"start\":1805515200,\"end\":1805601599,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/hershey-symphony-presents-big-band-broadway/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

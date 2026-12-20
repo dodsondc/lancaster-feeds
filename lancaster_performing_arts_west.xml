@@ -9,7 +9,7 @@
       <title>🎭 Performing Arts Season Grid</title>
       <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html</link>
       <guid isPermaLink="false">lancaster:performing-arts-west-season-grid</guid>
-      <pubDate>Sat, 19 Dec 2026 15:59:41 +0000</pubDate>
+      <pubDate>Sun, 20 Dec 2026 16:13:23 +0000</pubDate>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
@@ -43,9 +43,6 @@
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
             <ul style="margin:0; padding-left:1em;">
-              <li>
-                <a href="https://www.openstagehbg.com/shows/acc2026">A Christmas Carol · Dec 12–19</a>
-              </li>
               <li>
                 <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Dec 15–23</a>
               </li>
@@ -518,6 +515,81 @@
 ]]></description>
     </item>
     <item>
+      <title>Mar 20, 2027 — 📍 Appell Center · CAPLIVE: LOW CUT CONNIE (SOLO)</title>
+      <link>https://appellcenter.org/show/caplive-low-cut-connie-solo/</link>
+      <guid isPermaLink="false">lancaster:discovery-f5b9260297d3d18e9ecaf8f888f3c7ac</guid>
+      <pubDate>Fri, 18 Dec 2026 23:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/LowCutConniePREVIEW2.jpg" alt="Poster for CAPLIVE: LOW CUT CONNIE (SOLO)"/>
+  </p>
+  <p>Events: Mar 20, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Mar 20, 2027 · 07:30 PM EDT – 07:30 PM EDT</p>
+  <p>
+    <a href="https://appellcenter.org/show/caplive-low-cut-connie-solo/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 20, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Mar 20, 2027 — 📍 Appell Center · HAVANA NIGHT with LUIS SANTIAGO</title>
+      <link>https://appellcenter.org/show/havana-night-with-luis-santiago/</link>
+      <guid isPermaLink="false">lancaster:discovery-34de4710c89d2a7ddce79cbe08276e69</guid>
+      <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/ChatGPT-Image-Jan-5-2026-01_59_44-PM.jpg" alt="Poster for HAVANA NIGHT with LUIS SANTIAGO"/>
+  </p>
+  <p>Events: Mar 20, 2027</p>
+  <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Mar 20, 2027 · 07:00 PM EDT – 07:00 PM EDT</p>
+  <p>
+    <a href="https://appellcenter.org/show/havana-night-with-luis-santiago/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 20, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Mar 20, 2027 — 📍 Appell Center · BILLY GOATS GRUFF AND OTHER TALES</title>
+      <link>https://appellcenter.org/show/billy-goats-gruff-and-other-tales/</link>
+      <guid isPermaLink="false">lancaster:discovery-1bf5c20d648336326c2ea392730c9ee3</guid>
+      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/BillyGoatsPREVIEW2.jpg" alt="Poster for BILLY GOATS GRUFF AND OTHER TALES"/>
+  </p>
+  <p>Events: Mar 20, 2027</p>
+  <p>Location: Strand Theatre, 50 N George Street, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Mar 20, 2027 · 11:00 AM EDT – 11:00 AM EDT</p>
+  <p>
+    <a href="https://appellcenter.org/show/billy-goats-gruff-and-other-tales/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 20, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Mar 18, 2027 — 📍 Hershey Theatre · Theresa Caputo</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/theresa-caputo/</link>
       <guid isPermaLink="false">lancaster:discovery-836b016a65be82743e91be33615f658a</guid>
@@ -660,8 +732,8 @@
 ]]></description>
     </item>
     <item>
-      <title>Dec 19, 2026 to Mar 06, 2027 — 📍 Appell Center · TOT ROCK</title>
-      <link>https://appellcenter.org/show/tot-rock-3/</link>
+      <title>Jan 16, 2027 to Mar 06, 2027 — 📍 Appell Center · TOT ROCK</title>
+      <link>https://appellcenter.org/show/tot-rock-2/</link>
       <guid isPermaLink="false">lancaster:discovery-9744a4c4d7f448db4081a868d262c448</guid>
       <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
       <category>Engagements</category>
@@ -669,21 +741,17 @@
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
-    <img src="https://appellcenter.org/wp-content/uploads/TotRockPREVIEW6.jpg" alt="Poster for TOT ROCK"/>
+    <img src="https://appellcenter.org/wp-content/uploads/TotRockPREVIEW4.jpg" alt="Poster for TOT ROCK"/>
   </p>
-  <p>Engagements: Dec 19, 2026 to Mar 06, 2027</p>
+  <p>Engagements: Jan 16, 2027 to Mar 06, 2027</p>
   <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
   <p>Price: Not supplied by this calendar; check event details</p>
   <p/>
   <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
-  <p>Dec 19, 2026 · 10:00 AM EST – 10:00 AM EST</p>
   <p>Jan 16, 2027 · 10:00 AM EST – 10:00 AM EST</p>
   <p>Feb 06, 2027 · 10:00 AM EST – 10:00 AM EST</p>
   <p>Feb 20, 2027 · 10:00 AM EST – 10:00 AM EST</p>
   <p>Mar 06, 2027 · 10:00 AM EST – 10:00 AM EST</p>
-  <p>
-    <a href="https://appellcenter.org/show/tot-rock-3/">Details: Appell Center</a>
-  </p>
   <p>
     <a href="https://appellcenter.org/show/tot-rock-2/">Details: Appell Center</a>
   </p>
@@ -841,28 +909,23 @@
 ]]></description>
     </item>
     <item>
-      <title>Dec 19, 2026 to Feb 20, 2027 — 📍 Appell Center · ANTONIO’S IMAGINATION HOUR</title>
-      <link>https://appellcenter.org/show/antonios-imagination-hour-4/</link>
+      <title>Jan 16, 2027 to Feb 20, 2027 — 📍 Appell Center · ANTONIO’S IMAGINATION HOUR</title>
+      <link>https://appellcenter.org/show/antonios-imagination-hour-6/</link>
       <guid isPermaLink="false">lancaster:discovery-78d9229b3ac83ede27b8473bdb126f8c</guid>
       <pubDate>Fri, 20 Nov 2026 15:45:00 +0000</pubDate>
-      <category>Engagements</category>
+      <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
     <img src="https://appellcenter.org/wp-content/uploads/20240629_160246616_iOS-scaled-e1731530608255.jpg" alt="Poster for ANTONIO’S IMAGINATION HOUR"/>
   </p>
-  <p>Engagements: Dec 19, 2026 to Feb 20, 2027</p>
+  <p>Events: Jan 16, 2027 to Feb 20, 2027</p>
   <p>Location: The Studio, 50 N George Street, York, PA, 17401</p>
   <p>Price: Not supplied by this calendar; check event details</p>
   <p/>
-  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
-  <p>Dec 19, 2026 · 10:45 AM EST – 10:45 AM EST</p>
   <p>Jan 16, 2027 · 10:45 AM EST – 10:45 AM EST</p>
   <p>Feb 20, 2027 · 10:45 AM EST – 10:45 AM EST</p>
-  <p>
-    <a href="https://appellcenter.org/show/antonios-imagination-hour-4/">Details: Appell Center</a>
-  </p>
   <p>
     <a href="https://appellcenter.org/show/antonios-imagination-hour-6/">Details: Appell Center</a>
   </p>
@@ -1728,72 +1791,6 @@
   </p>
   <p>Matched interests: Selected direct source: Hershey Theatre</p>
   <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 19, 2026 — 📍 West Shore Theatre · Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing</title>
-      <link>https://www.westshoretheatre.org/tickets/#grinch</link>
-      <guid isPermaLink="false">lancaster:discovery-e6b95a9857f8794ad282012f909c6de6</guid>
-      <pubDate>Sat, 19 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 19, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Dr. Seuss’s The Grinch (2018) Sensory Friendly Showing Saturday, December 19 1 p.m. 1 p.m. Tickets</p>
-  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#grinch">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 19, 2026 — 📍 West Shore Theatre · It’s a Wonderful Life 80th Anniversary</title>
-      <link>https://www.westshoretheatre.org/tickets/#wonderful</link>
-      <guid isPermaLink="false">lancaster:discovery-b583ca26ede1fdc5cada988889bbd744</guid>
-      <pubDate>Sat, 19 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 19, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>It’s a Wonderful Life 80th Anniversary Saturday, December 19 4 p.m. 4 p.m. Tickets</p>
-  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#wonderful">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 19, 2026 — 📍 West Shore Theatre · Elf</title>
-      <link>https://www.westshoretheatre.org/tickets/#elf</link>
-      <guid isPermaLink="false">lancaster:discovery-99539a8080402331a6e1b265a8889b6a</guid>
-      <pubDate>Sat, 19 Sep 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 19, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Elf Saturday, December 19 7 p.m. 7 p.m. Tickets</p>
-  <p>Dec 19, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#elf">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>

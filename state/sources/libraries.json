@@ -1,52 +1,6 @@
 {
-  "checked_at": 1797695698.77135,
+  "checked_at": 1797782865.10838,
   "events": [
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "181459",
-      "series": "https://calendar.lancasterlibraries.org/series/find-your-voice-4-weeks-to-fearless-public-speaking-manheim-township",
-      "title": "Find Your Voice: 4 Weeks to Fearless Public Speaking",
-      "description": "Fear of public speaking holding you back? Change that in just four weeks! Presented by Conestoga Toastmasters, this hands-on workshop gives you the tools, practice, and practical feedback you need to speak with clarity and confidence-- in meetings, presentations, and everyday life. Workshop Schedule: Session 1: Nov 28 Session 2: Dec 5 Session 3: Dec 12 Session 4: Dec 19 Space is strictly limited. Registration is required, and participants must commit to all four sessions. Grab your spot today and take the first step toward effortless communication!",
-      "categories": "Business & Career",
-      "url": "https://calendar.lancasterlibraries.org/event/boost-your-public-speaking-conestoga-toastmasters-181459",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797692400,
-      "end": 1797699600,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Business & Career"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "210891",
-      "series": "https://calendar.lancasterlibraries.org/series/crafternoon-at-mtpl-traditional-german-paper-stars-manheim-township",
-      "title": "Crafternoon at MTPL: Traditional German Paper Stars⭐",
-      "description": "Unwind and embrace a classic holiday crafting tradition! Join us at the library to learn the art of weaving and folding 3D German paper stars (also known as Fröbelsterne). Using four paper strips and a series of clever folds, you'll transform flat paper into intricate, eye-catching stars perfect for holiday tree ornaments, gift toppers, or festive window decorations. Whether you are an experienced paper crafter or completely new to the fold, step-by-step guidance will be provided. All paper and supplies are included-- just bring your patience and creativity!",
-      "categories": "Arts & Crafts",
-      "url": "https://calendar.lancasterlibraries.org/event/reserved-program-210891",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797703200,
-      "end": 1797710400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Arts & Crafts"
-      ],
-      "branch": "Manheim Township"
-    },
     {
       "source": "Lancaster Libraries",
       "source_id": "154637",
@@ -4589,6 +4543,30 @@
         "Arts & Crafts"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "209063",
+      "series": "https://calendar.lancasterlibraries.org/series/gardening-in-small-and-shared-spaces-with-native-plants-lancaster",
+      "title": "Gardening in Small and Shared Spaces with Native Plants",
+      "description": "Do you love plants but live in an apartment or have limited yard space? Attend this program presented by a Penn State University Master Gardener to learn how to maximize the benefits of native plants in minimal space. Choose plants that are great for small spaces, learn how to maintain small gardens, and discover more about \"pollinator patchwork\" in cities like Lancaster. Ages 18+ Space is limited · Registration is required",
+      "categories": "Community, Presentation",
+      "url": "https://calendar.lancasterlibraries.org/event/gardening-small-and-shared-spaces-native-plants-209063",
+      "location": "Lancaster Library, LPL Community Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Free",
+      "start": 1805562000,
+      "end": 1805565600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Presentation"
+      ],
+      "branch": "Lancaster"
     }
   ],
   "scheduled": false
