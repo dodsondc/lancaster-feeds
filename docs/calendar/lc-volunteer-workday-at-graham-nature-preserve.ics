@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lc-volunteer-workday-at-graham-nature-preserve@lancaster-feeds.dodsondc
+ .github.io
+DTSTAMP:20261221T201410Z
+LAST-MODIFIED:20261221T201410Z
+SEQUENCE:0
+DTSTART:20270313T140000Z
+DTEND:20270313T160000Z
+SUMMARY:Volunteer Workday at Graham Nature Preserve
+DESCRIPTION:Be a part of the solution and give back to nature!\n\nPrice: Fr
+ ee\n\nSchedule listed: Saturday\, March 13\, 9:00 AM-11:00 AM\n\nDate and 
+ time from public registration data\n\nTimes converted from America/New_Yor
+ k to UTC for calendar compatibility.\n\n\n\nRegistration: https://www.even
+ tbrite.com/e/2006515573093\n\nAdding this calendar item does not register 
+ you. Check the original listing for changes\; imported events do not autom
+ atically stay in sync.
+LOCATION:Graham Nature Preserve\, 562 Hillview Rd.\, York\, PA 17406\, York
+ \, PA
+URL:https://www.eventbrite.com/e/2006515573093
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

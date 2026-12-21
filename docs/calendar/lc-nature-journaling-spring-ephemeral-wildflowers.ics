@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lc-nature-journaling-spring-ephemeral-wildflowers@lancaster-feeds.dodso
+ ndc.github.io
+DTSTAMP:20261221T201410Z
+LAST-MODIFIED:20261221T201410Z
+SEQUENCE:0
+DTSTART:20270327T170000Z
+DTEND:20270327T190000Z
+SUMMARY:Nature Journaling: Spring Ephemeral Wildflowers
+DESCRIPTION:Join us as we connect with nature through creativity!\n\nPrice:
+  USD 12.51\n\nSchedule listed: Friday\, March 27\, 1:00 PM-3:00 PM\n\nDate
+  and time from public registration data\n\nTimes converted from America/Ne
+ w_York to UTC for calendar compatibility.\n\n\n\nRegistration: https://www
+ .eventbrite.com/e/2006847595180\n\nAdding this calendar item does not regi
+ ster you. Check the original listing for changes\; imported events do not 
+ automatically stay in sync.
+LOCATION:Shenks Ferry Wildflower Preserve\, 857 Green Hill Road South\, Con
+ estoga\, PA 17516\, Conestoga\, PA
+URL:https://www.eventbrite.com/e/2006847595180
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

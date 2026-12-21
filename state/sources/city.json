@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797782865.10838,
+  "checked_at": 1797884064.12584,
   "events": [
     {
       "source": "Visit Lancaster City",
@@ -32,23 +32,6 @@
       "price": "Not supplied by this calendar; check event details",
       "start": 1797192000,
       "end": 1807907400,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/833/29963220/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/833",
-      "title": "Annie",
-      "description": "Based on the popular comic strip by Harold Gray, Annie has become a worldwide phenomenon and was the winner of seven Tony Awards, including Best Musical. The beloved book and score by Tony Award winners, Thomas Meehan, Charles Strouse and Martin Charnin, features some of the greatest musical theatre hits ever written, including “Tomorrow.”",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/833/1797793200000",
-      "location": "Fulton Theatre, 12 North Prince Street, Lancaster, PA 17603, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797793200,
-      "end": 1797804000,
       "all_day": false,
       "status": "CONFIRMED"
     },

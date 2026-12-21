@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lc-amphibians-and-vernal-pools-love-in-in-the-water@lancaster-feeds.dod
+ sondc.github.io
+DTSTAMP:20261221T201410Z
+LAST-MODIFIED:20261221T201410Z
+SEQUENCE:0
+DTSTART:20270314T170000Z
+DTEND:20270314T190000Z
+SUMMARY:Amphibians and Vernal Pools – Love In in the Water
+DESCRIPTION:Explore the new wetlands at Wizard Ranch Nature Preserve and le
+ arn how some amphibians use seasonal puddles to complete their life cycle.
+ \n\nPrice: USD 12.51\n\nSchedule listed: Sunday\, March 14\, 1:00 PM-3:00 
+ PM\n\nDate and time from public registration data\n\nTimes converted from 
+ America/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: h
+ ttps://www.eventbrite.com/e/2006496235253\n\nAdding this calendar item doe
+ s not register you. Check the original listing for changes\; imported even
+ ts do not automatically stay in sync.
+LOCATION:Wizard Ranch Nature Preserve\, Accomac Road\, Hallam\, PA 17406\, 
+ Hallam\, PA
+URL:https://www.eventbrite.com/e/2006496235253
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

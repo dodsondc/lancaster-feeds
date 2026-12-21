@@ -7662,7 +7662,7 @@
       "website": "",
       "price": "Not supplied by this calendar; check event details",
       "start": 1800820800,
-      "end": 1800820800,
+      "end": 1805655600,
       "all_day": false,
       "status": "CONFIRMED",
       "direct": true,
@@ -7675,7 +7675,8 @@
       "covered_company": false,
       "id": "discovery-14b9c79b2946e62e79cfa54c19f75fe2",
       "member_keys": [
-        "Appell Center|https://appellcenter.org/show/improv-jam-3/"
+        "Appell Center|https://appellcenter.org/show/improv-jam-3/",
+        "Appell Center|https://appellcenter.org/show/improv-jam-2/"
       ],
       "kind": "Events",
       "occurrences": [
@@ -7701,18 +7702,45 @@
           "arts_role": "venue",
           "interest": "Selected direct source: Appell Center",
           "venue_key": "the studio"
+        },
+        {
+          "source": "Appell Center",
+          "source_id": "5706",
+          "series": "https://appellcenter.org/show/improv-jam-2/",
+          "title": "IMPROV JAM",
+          "description": "",
+          "categories": "Comedy, Learning & Engagement",
+          "url": "https://appellcenter.org/show/improv-jam-2/",
+          "location": "The Studio, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1805655600,
+          "end": 1805655600,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "the studio"
         }
       ],
       "sources": [
         {
           "name": "Appell Center",
           "url": "https://appellcenter.org/show/improv-jam-3/"
+        },
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/improv-jam-2/"
         }
       ],
       "first_seen": 1797324194.375,
-      "updated_at": 1797324194.375,
-      "sequence": 0,
-      "signature": "{\"title\":\"IMPROV JAM\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6881\",\"series\":\"https://appellcenter.org/show/improv-jam-3/\",\"title\":\"IMPROV JAM\",\"description\":\"\",\"categories\":\"Comedy, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/improv-jam-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800820800,\"end\":1800820800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/improv-jam-3/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+      "updated_at": 1797884470.48991,
+      "sequence": 1,
+      "signature": "{\"title\":\"IMPROV JAM\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6881\",\"series\":\"https://appellcenter.org/show/improv-jam-3/\",\"title\":\"IMPROV JAM\",\"description\":\"\",\"categories\":\"Comedy, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/improv-jam-3/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1800820800,\"end\":1800820800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"},{\"source\":\"Appell Center\",\"source_id\":\"5706\",\"series\":\"https://appellcenter.org/show/improv-jam-2/\",\"title\":\"IMPROV JAM\",\"description\":\"\",\"categories\":\"Comedy, Learning & Engagement\",\"url\":\"https://appellcenter.org/show/improv-jam-2/\",\"location\":\"The Studio, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1805655600,\"end\":1805655600,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/Improv-Comedy-Jam.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"the studio\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/improv-jam-3/\"},{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/improv-jam-2/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     },
     "discovery-79a68f06fefe403148b79f4916cd7f80": {
       "source": "Appell Center",
