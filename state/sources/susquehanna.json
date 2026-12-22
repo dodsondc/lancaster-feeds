@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797323907.14673,
+  "checked_at": 1797962333.12227,
   "events": [
     {
       "source": "Susquehanna Stage",
@@ -90,24 +90,6 @@
       "status": "CONFIRMED",
       "direct": true,
       "ticket_url": "https://susquehannastage.thundertix.com/"
-    },
-    {
-      "source": "Susquehanna Stage",
-      "source_id": "https://www.susquehannastage.com/shows-page/charliebrown",
-      "series": "https://www.susquehannastage.com/shows-page/charliebrown",
-      "title": "A Charlie Brown Christmas",
-      "url": "https://www.susquehannastage.com/shows-page/charliebrown",
-      "description": "**Join Charlie Brown and the gang for the heartwarming holiday TV classic that’s full of laughs, love, and a little Christmas magic!** When Charlie Brown feels the holiday spirit slipping away amid all the hustle and commercial craziness, his friends rally to remind him, and all of us, what the season is really about. v",
-      "categories": "",
-      "start": 1796965200,
-      "end": 1797829199,
-      "location": "Susquehanna Stage, 133 W Market St, Marietta, PA",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "ticket_url": "https://susquehannastage.thundertix.com/events/269629"
     }
   ],
   "scheduled": true

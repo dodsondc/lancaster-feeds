@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797323907.14673,
+  "checked_at": 1797962333.12227,
   "events": [
     {
       "source": "Mickey's Black Box",
@@ -100,6 +100,46 @@
       "direct": true,
       "end_known": true,
       "poster": "https://mickeysblackbox.com/app/uploads/2023/11/Private-Event-2-1.png"
+    },
+    {
+      "source": "Mickey's Black Box",
+      "source_id": "5485",
+      "series": "https://mickeysblackbox.com/event/anthrophobia-frank-phobias-60th-birthday-bash/",
+      "title": "Anthrophobia: Frank Phobia’s 60th Birthday Bash!",
+      "description": "Saturday March 6th, 2027 Doors | 6:00 PM Show | 6:30 PM General Admission Standing Room (Early Bird Access – Only first 50!) | $17.75 (all in price, including fees) General Admission Standing Room | $23.40 (all in price, including fees) Reserved Riser Seating | $29.55 (all in price, including fees) +$5 on All Day of Show Purchases This event is all ages – 21+ With Valid ID to Drink Come hungry! Snacks and light bites will be available at the canteen. ————————————————— Presented by Big Fan Presents ————————————————— Celebrate Frank Phobia’s 60th Birthday Bash with Anthrophobia & Special Guests on Saturday March 6th, 2027 at Mickey’s Black Box! With Special Guests: Spinebelt & Big Green Limousine Hosted by Comedian DON JAMIESON (That Metal Show / Crank Yankers / Terrorizing Telemarketers) and introducing…. MEET EATER (Current and former members of: Very Americans, Don’t Sleep, Very Fine Gentlemen, Anthrophobia, Weapons For Peace and Crobot!) ————————————————— *Ticket Alert* Tickets for Mickey’s Black Box are sold through TicketMaster, via our website, or in person at our Box Office. Any tickets purchased elsewhere will not be honored and we are not responsible for tickets purchased from any 3rd party sellers. Do not google the name of the band to search for tickets. Go to Mickeysblackbox.com ONLY. Mickeysblackbox.com will never direct you anywhere but the official TicketMaster event site. All bags are subject are to search upon entry. Tickets are non-refundable, save for instances in which performances are cancelled by Mickey’s Black Box. For more information about our venue or to make an ADA request, please visit the FAQ page of our website: https://mickeysblackbox.com/faq/ or call our box office line at (717) 723 – 8463.",
+      "categories": "",
+      "url": "https://mickeysblackbox.com/event/anthrophobia-frank-phobias-60th-birthday-bash/",
+      "location": "Mickey’s Black Box, 101 Rock Lititz Boulevard, Lititz, PA, 17543",
+      "organizers": "Mickey&#8217;s Black Box",
+      "website": "https://www.ticketmaster.com/event/02006591DA53D261",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804374000,
+      "end": 1804388400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://mickeysblackbox.com/app/uploads/2026/12/ANTHROPHOBIA-BDAY60-FB-1920x1005-1.jpg"
+    },
+    {
+      "source": "Mickey's Black Box",
+      "source_id": "5472",
+      "series": "https://mickeysblackbox.com/event/slow-an-easy-the-whitesnake-experience/",
+      "title": "Slow An Easy: The Whitesnake Experience",
+      "description": "Saturday March 20th, 2027 Doors | 6:00 PM Show | 7:00 PM General Admisison Standing Room | $30.60 + Fees Reserved Mezzanine Seating | $41.30 + Fees Reserved Balcony Seating | $43.35 + Fees This event is all ages – 21+ With Valid ID to Drink Come hungry! Snacks and light bites will be available at the canteen. ————————————————— Presented by Shenny Enterprises ————————————————— Catch Slow An Easy perform at Mickey’s Black Box on March 20th and see what all the buzz is about! Slow An Easy have taken the time to be able to reproduce some of Whitesnake’s biggest hits from the 70’s 80’s and 90’s. Those great vocals, those huge wailing guitars, the driving bass and the pounding thunder on the drums. They perform Whitesnakes greatest hits from the early days of Whitesnake, to Slip of the Tongue. So you know you will be sure to hear all of your favorite Whitesnake songs! Grab tickets and relive some of the greatest hair metal of the 80s with Slow An Easy! Check out Slow An Easy: The Whitesnake Experience here! ————————————————— *Ticket Alert* Tickets for Mickey’s Black Box are sold through TicketMaster, via our website, or in person at our Box Office. Any tickets purchased elsewhere will not be honored and we are not responsible for tickets purchased from any 3rd party sellers. Do not google the name of the band to search for tickets. Go to Mickeysblackbox.com ONLY. Mickeysblackbox.com will never direct you anywhere but the official TicketMaster event site. All bags are subject are to search upon entry. Tickets are non-refundable, save for instances in which performances are cancelled by Mickey’s Black Box. For more information about our venue or to make an ADA request, please visit the FAQ page of our website: https://mickeysblackbox.com/faq/ or call our box office line at (717) 723 – 8463.",
+      "categories": "",
+      "url": "https://mickeysblackbox.com/event/slow-an-easy-the-whitesnake-experience/",
+      "location": "Mickey’s Black Box, 101 Rock Lititz Boulevard, Lititz, PA, 17543",
+      "organizers": "Mickey&#8217;s Black Box",
+      "website": "https://www.ticketmaster.com/event/0200657D03C9C5E1",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805580000,
+      "end": 1805596200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://mickeysblackbox.com/app/uploads/2026/12/SLOW-AN-EASY-6-e1797192338550.png"
     }
   ],
   "scheduled": true

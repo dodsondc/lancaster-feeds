@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797884064.12584,
+  "checked_at": 1797962333.12227,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -19,75 +19,6 @@
         "Everyone"
       ],
       "program_types": [],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187753",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187753",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797861600,
-      "end": 1797890400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "154556",
-      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-our-town-brewery-lancaster",
-      "title": "Silent Book Club at Our Town Brewery!",
-      "description": "All the perks of a book club, but none of the stress! Join us at Our Town Brewery this month for our meeting of the Silent Book Club, a program which gives you uninterrupted reading time and the chance to chat with fellow booklovers but leaves behind the headaches of reading deadlines and the pressure to sound insightful. Find us on the Brewery's 1st floor—we'll be the ones with the books! With no assigned title and no list of discussion questions, all you need to bring is your current read and your enthusiasm for literature! · Free and open to the public · Bring whatever you are currently reading · Come alone or with friends!",
-      "categories": "Book Club, Community",
-      "url": "https://calendar.lancasterlibraries.org/event/silent-book-club-our-town-brewery-154556",
-      "location": "Lancaster Library, LPL Offsite Location, 252 N. Prince Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797894000,
-      "end": 1797901200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club",
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "176805",
-      "series": "https://calendar.lancasterlibraries.org/series/modern-monsters-a-horror-book-club-manheim-township",
-      "title": "Modern Monsters: A Horror Book Club",
-      "description": "Join us third Mondays of the month to dive into the most talked-about, chilling, and boundary-pushing books in the genre today. From haunted houses with a twist to supernatural slashers and cultural folk horror, we’re exploring the new classics that are keeping readers up at night. Come for the scares, stay for the survival strategies. June 15 - How to Sell a Haunted House by Grady Hendrix July 20 - My Heart is a Chainsaw by Stephen Grahm Jones August 17 - Bad Cree by Jessica Johns September 21 - We Used to Live Here by Marcus Kliewer October 19 - The Last House on Needless Street by Catriona Ward November 16 - The Reformatory by Tananarive Due December 21 - The Eyes are the Best Part by Monika Kim",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/modern-monsters-horror-book-club-176805",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1797895800,
-      "end": 1797901200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
       "branch": "Manheim Township"
     },
     {
@@ -547,6 +478,30 @@
       ],
       "program_types": [],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218660",
+      "series": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218660",
+      "title": "Read with a Therapy Dog",
+      "description": "All ages are welcome to read, relax, or simply sit and chat with a certified therapy dog. Register for a 15-minute session with Lily or Carly and their trainer, Madison.",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218660",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799125200,
+      "end": 1799211599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Toddlers",
+        "Children",
+        "Tweens",
+        "Teens",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -2069,6 +2024,30 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218661",
+      "series": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218661",
+      "title": "Read with a Therapy Dog",
+      "description": "All ages are welcome to read, relax, or simply sit and chat with a certified therapy dog. Register for a 15-minute session with Lily or Carly and their trainer, Madison.",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218661",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801544400,
+      "end": 1801630799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Toddlers",
+        "Children",
+        "Tweens",
+        "Teens",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217117",
       "series": "https://calendar.lancasterlibraries.org/series/health-insurance-q-a-table-lancaster",
       "title": "Health Insurance Q&A Table",
@@ -3138,6 +3117,30 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218664",
+      "series": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218664",
+      "title": "Read with a Therapy Dog",
+      "description": "All ages are welcome to read, relax, or simply sit and chat with a certified therapy dog. Register for a 15-minute session with Lily or Carly and their trainer, Madison.",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218664",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803099600,
+      "end": 1803185999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Toddlers",
+        "Children",
+        "Tweens",
+        "Teens",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217143",
       "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
       "title": "PA 211 Resource Table",
@@ -4106,6 +4109,30 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218665",
+      "series": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218665",
+      "title": "Read with a Therapy Dog",
+      "description": "All ages are welcome to read, relax, or simply sit and chat with a certified therapy dog. Register for a 15-minute session with Lily or Carly and their trainer, Madison.",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/read-therapy-dog-218665",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1804914000,
+      "end": 1805000399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Toddlers",
+        "Children",
+        "Tweens",
+        "Teens",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "213212",
       "series": "https://calendar.lancasterlibraries.org/series/small-talk-a-novella-book-club-manheim-township",
       "title": "Small Talk: A Novella Book Club",
@@ -4567,6 +4594,53 @@
         "Presentation"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217154",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217154",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805720400,
+      "end": 1805749200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "214061",
+      "series": "https://calendar.lancasterlibraries.org/series/family-history-for-beginners-a-6-week-course-manheim-township",
+      "title": "Family History for Beginners: A 6-Week Course",
+      "description": "Ever wanted to trace your roots but didn't know where to start? Join our new 6-Week Beginning Genealogy Course! Led by an experienced volunteer instructor, this hands-on workshop takes you from filling out a basic paper chart all the way to exploring historical census records, understanding DNA results, and using AI as a research assistant. Weeks 1–2: Standardizing family data, interviewing relatives, and verifying sources so your tree is built on facts, not guesswork. Weeks 3–4: Mastering the backbone of genealogy—U.S. Census records, historical newspapers, and major online databases like FamilySearch and Ancestry. Weeks 5–6: Demystifying autosomal DNA and ethnicity estimates, plus how to use AI tools to transcribe old handwriting, translate records, and summarize documents. What to bring: Any family notes, dates, or stories you already have, plus a notebook or laptop/tablet.",
+      "categories": "Community, Discussion, Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/family-history-beginners-6-week-course-214061",
+      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1805752800,
+      "end": 1805760000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Discussion",
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
     }
   ],
   "scheduled": false

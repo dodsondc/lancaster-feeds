@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-1df0c324379d48903fb6de259b4bc778-20270211T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261222T175853Z
+LAST-MODIFIED:20261222T175853Z
+SEQUENCE:0
+DTSTART:20270211T003000Z
+DTEND:20270211T030000Z
+SUMMARY:West Art Presents: Eliza Edens!
+DESCRIPTION:Brooklyn-based songwriter Eliza Edens brings their captivating 
+ blend of indie folk\, indie rock\, and thoughtful songwriting to West Art.
+  Bold and sincere\, their songs are like antique cameo necklaces–snapsho
+ ts of tenderness\, worn close to the heart. A palette of punchy electric g
+ uitars and drums\, gentle keys\, and flourishes of saxophone and electroni
+ c percussion accent Edens’ voice as they sing of lovers & lilacs\, grief
+  & gratitude\, and Freud’s “death drive.” Joining them are Mulligan\
+ , Pauls\, and Rast\, some of Lancaster's finest performers who are no stra
+ nger to our stages! See you there!\n\nPrice: Not supplied by this source\;
+  check event details\n\nSchedule listed: Feb 10\, 2027 · 07:30 PM EST –
+  10:00 PM EST\n\nSchedule supplied by West Art\n\nTimes converted from Ame
+ rica/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: http
+ s://www.westartlanc.com/concert/eliza-edens\n\nAdding this calendar item d
+ oes not register you. Check the original listing for changes\; imported ev
+ ents do not automatically stay in sync.
+LOCATION:West Art\, Sanctuary
+URL:https://www.westartlanc.com/concert/eliza-edens
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

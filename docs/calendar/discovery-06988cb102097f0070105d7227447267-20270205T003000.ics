@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-06988cb102097f0070105d7227447267-20270205T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261222T175853Z
+LAST-MODIFIED:20261222T175853Z
+SEQUENCE:0
+DTSTART:20270205T003000Z
+DTEND:20270205T030000Z
+SUMMARY:West Art Presents: trauma ray
+DESCRIPTION:Fort Worth\, Texas five-piece trauma ray brings a towering wall
+  of sound\, blending dreamy shoegaze\, gritty ’90s alternative rock\, an
+ d crushing post-hardcore influences. Pairing swirling layers of distorted 
+ guitars with soaring vocals and massive dynamic shifts\, the band finds th
+ e sweet spot between atmospheric beauty and sheer heaviness. Following the
+ ir acclaimed debut Chameleon and latest EP Carnival\, trauma ray have quic
+ kly become one of the most exciting names in the modern shoegaze scene. Do
+ n't miss their stop at West Art!\n\nPrice: Not supplied by this source\; c
+ heck event details\n\nSchedule listed: Feb 04\, 2027 · 07:30 PM EST – 1
+ 0:00 PM EST\n\nSchedule supplied by West Art\n\nTimes converted from Ameri
+ ca/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: https:
+ //www.westartlanc.com/concert/trauma-ray\n\nAdding this calendar item does
+  not register you. Check the original listing for changes\; imported event
+ s do not automatically stay in sync.
+LOCATION:West Art\, Sanctuary
+URL:https://www.westartlanc.com/concert/trauma-ray
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-f20f8bfa6348e560f35dc863997fcaf3-20270123T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261222T175853Z
+LAST-MODIFIED:20261222T175853Z
+SEQUENCE:0
+DTSTART:20270123T003000Z
+DTEND:20270123T030000Z
+SUMMARY:West Art Presents: SNACKTIME!
+DESCRIPTION:Straight from the 215\, it's SNACKTIME\, live at West Art! If y
+ ou joined us during their 4th of July show\, then you already know that th
+ ey're ready to bring the noise! And if you haven't heard of these Philly p
+ henoms\, before\, then let us be the first to telly ou that this isn't jus
+ t a band- it’s a feeling: a feeling of togetherness\, community\, and co
+ llective catharsis. And now the fast-rising septet is entering a new era o
+ f its deeply resonant songcraft and irresistibly vibey live shows with sin
+ gle “Can’t Imagine Why You’d Stay” on Sept. 2\, ahead of their deb
+ ut album in 2027. We're excited to welcome them back\, and we want YOU to 
+ be there! Beat those winter blues by getting your jam on with 'the funkies
+ t band in da land!'\n\nPrice: Not supplied by this source\; check event de
+ tails\n\nSchedule listed: Jan 22\, 2027 · 07:30 PM EST – 10:00 PM EST\n
+ \nSchedule supplied by West Art\n\nTimes converted from America/New_York t
+ o UTC for calendar compatibility.\n\n\n\nRegistration: https://www.westart
+ lanc.com/concert/snacktime\n\nAdding this calendar item does not register 
+ you. Check the original listing for changes\; imported events do not autom
+ atically stay in sync.
+LOCATION:West Art\, City Hall
+URL:https://www.westartlanc.com/concert/snacktime
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

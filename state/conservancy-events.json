@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_checked": 1797884050.11764,
+  "last_checked": 1797962318.25641,
   "items": {
     "lc-trail-fest": {
       "id": "lc-trail-fest",
@@ -223,7 +223,7 @@
       "title": "Phenology Hike at High Family Nature Preserve",
       "event_date": "2027-03-06",
       "raw_date": "Saturday, March 6, 1:00 – 3:30 PM",
-      "description": "Come help us observe at High Family Nature Preserve with the science of phenology!",
+      "description": "Come help us observe nature at High Family Nature Preserve with the science of phenology!",
       "url": "https://www.eventbrite.com/e/phenology-hike-at-high-family-nature-preserve-tickets-2006440593828",
       "location": "Old Trolley Line Park, 455 Beverly Rd, Elizabethtown, PA 17022, Elizabethtown, PA",
       "price": "USD 7.18",
@@ -232,9 +232,9 @@
       "date_source": "Date and time from public registration data",
       "status": "CONFIRMED",
       "first_seen": 1797884050.11764,
-      "updated_at": 1797884050.11764,
-      "sequence": 0,
-      "signature": "{\"id\":\"eb-2006440593828\",\"title\":\"Phenology Hike at High Family Nature Preserve\",\"event_date\":\"2027-03-06\",\"raw_date\":\"Saturday, March 6, 1:00 – 3:30 PM\",\"description\":\"Come help us observe at High Family Nature Preserve with the science of phenology!\",\"url\":\"https://www.eventbrite.com/e/phenology-hike-at-high-family-nature-preserve-tickets-2006440593828\",\"location\":\"Old Trolley Line Park, 455 Beverly Rd, Elizabethtown, PA 17022, Elizabethtown, PA\",\"price\":\"USD 7.18\",\"start\":1804356000,\"end\":1804365000,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1797884050.11764}"
+      "updated_at": 1797962318.25641,
+      "sequence": 1,
+      "signature": "{\"id\":\"eb-2006440593828\",\"title\":\"Phenology Hike at High Family Nature Preserve\",\"event_date\":\"2027-03-06\",\"raw_date\":\"Saturday, March 6, 1:00 – 3:30 PM\",\"description\":\"Come help us observe nature at High Family Nature Preserve with the science of phenology!\",\"url\":\"https://www.eventbrite.com/e/phenology-hike-at-high-family-nature-preserve-tickets-2006440593828\",\"location\":\"Old Trolley Line Park, 455 Beverly Rd, Elizabethtown, PA 17022, Elizabethtown, PA\",\"price\":\"USD 7.18\",\"start\":1804356000,\"end\":1804365000,\"date_source\":\"Date and time from public registration data\",\"status\":\"CONFIRMED\",\"first_seen\":1797884050.11764}"
     },
     "lc-volunteer-workday-at-graham-nature-preserve": {
       "id": "lc-volunteer-workday-at-graham-nature-preserve",

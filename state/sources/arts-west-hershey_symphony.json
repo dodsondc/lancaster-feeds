@@ -1,12 +1,12 @@
 {
-  "checked_at": 1797324194.375,
+  "checked_at": 1797962667.21555,
   "events": [
     {
       "source": "Hershey Symphony Orchestra",
       "source_id": "3081",
       "series": "https://hersheysymphony.org/event/american-rhapsody/",
       "title": "American Rhapsody",
-      "description": "Experience an unforgettable celebration of American music featuring renowned pianist Jeffrey Biegel performing Gershwin’s iconic Rhapsody in Blue and Peter Boyer’s patriotic Rhapsody in Red, White & Blue. The program also includes Bernstein’s electrifying Symphonic Dances from West Side Story and Copland’s spirited Outdoor Overture. Season tickets start at $108 and are available here. Individual concert tickets start at $29 each and are available here.",
+      "description": "Experience an unforgettable celebration of American music featuring renowned pianist Jeffrey Biegel performing Gershwin’s iconic Rhapsody in Blue and Peter Boyer’s patriotic Rhapsody in Red, White & Blue. The program also includes Bernstein’s electrifying Symphonic Dances from West Side Story and Copland’s spirited Outdoor Overture. Tickets start at $29 each and are available here.",
       "categories": "concert",
       "url": "https://hersheysymphony.org/event/american-rhapsody/",
       "location": "Hershey Theatre, Hershey Theatre, 15 E Caracas Ave, Hershey, PA, 17033",
@@ -27,7 +27,7 @@
       "source_id": "3083",
       "series": "https://hersheysymphony.org/event/big-band-broadway/",
       "title": "Big Band Broadway",
-      "description": "Broadway star Debbie Gravitte joins the Hershey Symphony Orchestra for an evening of show-stopping hits from the Great White Way. Featuring the energy of Broadway and the swing of the big band era, this concert promises unforgettable music and dazzling entertainment. Individual concert tickets start at $32 each and are available here.",
+      "description": "Broadway star Debbie Gravitte joins the Hershey Symphony Orchestra for an evening of show-stopping hits from the Great White Way. Featuring the energy of Broadway and the swing of the big band era, this concert promises unforgettable music and dazzling entertainment. Tickets start at $32 each and are available here.",
       "categories": "concert",
       "url": "https://hersheysymphony.org/event/big-band-broadway/",
       "location": "Hershey Theatre, Hershey Theatre, 15 E Caracas Ave, Hershey, PA, 17033",
@@ -48,7 +48,7 @@
       "source_id": "3085",
       "series": "https://hersheysymphony.org/event/east-meets-west/",
       "title": "East Meets West",
-      "description": "Conclude the season with a vibrant program filled with brilliance, energy, and joy. Haydn’s triumphant Symphony No. 104 and Rimsky-Korsakov’s colorful Russian Easter Overture bring the season to a thrilling and celebratory close. Season tickets start at $108 and are available here. Individual concert tickets start at $29 each and are available here.",
+      "description": "Conclude the season with a vibrant program filled with brilliance, energy, and joy. Haydn’s triumphant Symphony No. 104 and Rimsky-Korsakov’s colorful Russian Easter Overture bring the season to a thrilling and celebratory close. Tickets start at $29 each and are available here.",
       "categories": "concert",
       "url": "https://hersheysymphony.org/event/east-meets-west/",
       "location": "Hershey Theatre, Hershey Theatre, 15 E Caracas Ave, Hershey, PA, 17033",

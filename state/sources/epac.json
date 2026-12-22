@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797323907.14673,
+  "checked_at": 1797962333.12227,
   "events": [
     {
       "source": "Ephrata Performing Arts Center",
@@ -134,7 +134,7 @@
       "series": "https://www.epactheatre.org/2027-season/#aint-misbehavin",
       "title": "Ain't Misbehavin'",
       "url": "https://epactheatre.org/aintmisbehavin/",
-      "description": "Ain't Misbehavin' February 11-21 With its exuberant music, sharp wit, and irresistible rhythm, Ain’t Misbehavin’ captures the spirit, style, and unmistakable sound of an era that transformed American music. More Info",
+      "description": "Ain't Misbehavin' February 11-21 With its exuberant music, sharp wit, and irresistible rhythm, Ain’t Misbehavin’ captures the spirit, style, and unmistakable sound of an era that transformed American music. Get Tickets More Info",
       "categories": "",
       "start": 1802322000,
       "end": 1803272399,
@@ -145,7 +145,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/aint-misbehavin-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/aint-misbehavin-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292248"
     },
     {
       "source": "Ephrata Performing Arts Center",
@@ -153,7 +154,7 @@
       "series": "https://www.epactheatre.org/2027-season/#jagged-little-pill",
       "title": "Jagged Little Pill",
       "url": "https://epactheatre.org/jaggedlittlepill/",
-      "description": "Jagged Little Pill April 1-17 Featuring the music of Alanis Morissette, this musical uses her iconic songs to explore what happens when a family can no longer avoid the truths that have been hiding in plain sight. More Info",
+      "description": "Jagged Little Pill April 1-17 Featuring the music of Alanis Morissette, this musical uses her iconic songs to explore what happens when a family can no longer avoid the truths that have been hiding in plain sight. Get Tickets More Info",
       "categories": "",
       "start": 1806552000,
       "end": 1808020799,
@@ -164,7 +165,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/jlp-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/jlp-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292254"
     },
     {
       "source": "Ephrata Performing Arts Center",
@@ -172,7 +174,7 @@
       "series": "https://www.epactheatre.org/2027-season/#stupid-f-king-bird",
       "title": "Stupid F**king Bird",
       "url": "https://epactheatre.org/stupidbird/",
-      "description": "Stupid F**king Bird May 13-22 Blending Chekhov’s emotional complexity with a distinctly modern voice, Stupid F**king Bird explores the messy intersection of art, love, and the desire to be seen. More Info",
+      "description": "Stupid F**king Bird May 13-22 Blending Chekhov’s emotional complexity with a distinctly modern voice, Stupid F**king Bird explores the messy intersection of art, love, and the desire to be seen. Get Tickets More Info",
       "categories": "",
       "start": 1810180800,
       "end": 1811044799,
@@ -183,7 +185,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/sfb-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/sfb-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292255"
     },
     {
       "source": "Ephrata Performing Arts Center",
@@ -191,7 +194,7 @@
       "series": "https://www.epactheatre.org/2027-season/#oklahoma",
       "title": "Oklahoma!",
       "url": "https://epactheatre.org/oklahoma/",
-      "description": "Oklahoma! July 15-31 Oklahoma! reveals the unsettling tensions beneath the surface of a community defining who—and what—it wants to become, and told in a way that only EPAC can. More Info",
+      "description": "Oklahoma! July 15-31 Oklahoma! reveals the unsettling tensions beneath the surface of a community defining who—and what—it wants to become, and told in a way that only EPAC can. Get Tickets More Info",
       "categories": "",
       "start": 1815624000,
       "end": 1817092799,
@@ -202,7 +205,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/oklahoma-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/oklahoma-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292256"
     },
     {
       "source": "Ephrata Performing Arts Center",
@@ -210,7 +214,7 @@
       "series": "https://www.epactheatre.org/2027-season/#hamlet",
       "title": "Hamlet",
       "url": "https://epactheatre.org/hamlet/",
-      "description": "Hamlet September 2-11 A cornerstone of the theatrical canon, Hamlet remains as psychologically complex and hauntingly relevant as it was when Shakespeare first wrote it. More Info",
+      "description": "Hamlet September 2-11 A cornerstone of the theatrical canon, Hamlet remains as psychologically complex and hauntingly relevant as it was when Shakespeare first wrote it. Get Tickets More Info",
       "categories": "",
       "start": 1819857600,
       "end": 1820721599,
@@ -221,7 +225,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/hamlet-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/hamlet-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292257"
     },
     {
       "source": "Ephrata Performing Arts Center",
@@ -229,7 +234,7 @@
       "series": "https://www.epactheatre.org/2027-season/#little-shop-of-horrors",
       "title": "Little Shop of Horrors",
       "url": "https://epactheatre.org/littleshop/",
-      "description": "Little Shop of Horrors October 21-November 6 With a wickedly funny score, Little Shop of Horrors is a gleefully twisted story about the consequences of getting exactly what you wish for. More Info",
+      "description": "Little Shop of Horrors October 21-November 6 With a wickedly funny score, Little Shop of Horrors is a gleefully twisted story about the consequences of getting exactly what you wish for. Get Tickets More Info",
       "categories": "",
       "start": 1824091200,
       "end": 1825559999,
@@ -240,7 +245,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/little-shop-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/little-shop-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292258"
     },
     {
       "source": "Ephrata Performing Arts Center",
@@ -248,7 +254,7 @@
       "series": "https://www.epactheatre.org/2027-season/#anastasia",
       "title": "Anastasia",
       "url": "https://epactheatre.org/anastasia/",
-      "description": "Anastasia Young Performers Production December 3-23 Anastasia is a romantic musical about memory, identity, belonging, and finding the courage to decide who you want to become. More Info",
+      "description": "Anastasia Young Performers Production December 3-23 Anastasia is a romantic musical about memory, identity, belonging, and finding the courage to decide who you want to become. Get Tickets More Info",
       "categories": "",
       "start": 1827810000,
       "end": 1829624399,
@@ -259,7 +265,8 @@
       "status": "CONFIRMED",
       "direct": true,
       "season_url": "https://www.epactheatre.org/2027-season/",
-      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/anastasia-ad.png"
+      "poster": "https://www.epactheatre.org/wp-content/uploads/2026/10/anastasia-ad.png",
+      "ticket_url": "https://ci.ovationtix.com/EphrataPerformingArtsCenter/production/1292259"
     }
   ],
   "scheduled": true

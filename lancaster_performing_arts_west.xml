@@ -9,7 +9,7 @@
       <title>🎭 Performing Arts Season Grid</title>
       <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html</link>
       <guid isPermaLink="false">lancaster:performing-arts-west-season-grid</guid>
-      <pubDate>Mon, 21 Dec 2026 20:21:10 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 18:04:27 +0000</pubDate>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
@@ -44,13 +44,13 @@
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
             <ul style="margin:0; padding-left:1em;">
               <li>
-                <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Dec 15–23</a>
-              </li>
-              <li>
-                <a href="https://www.openstagehbg.com/shows/whosholiday27">Who's Holiday · Dec 15–22</a>
-              </li>
-              <li>
                 <a href="https://www.openstagehbg.com/shows/efflive">EFF Live! · Dec 22</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/emmetotter27">Emmet Otter's Jug-Band Christmas · Dec 22–23</a>
+              </li>
+              <li>
+                <a href="https://www.openstagehbg.com/shows/whosholiday27">Who's Holiday · Dec 22</a>
               </li>
               <li>
                 <a href="https://www.openstagehbg.com/shows/barpg">BaRPG · Dec 26</a>
@@ -84,7 +84,13 @@
               </li>
             </ul>
           </td>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
+            <ul style="margin:0; padding-left:1em;">
+              <li>
+                <a href="https://www.openstagehbg.com/shows/spongebob">The SpongeBob Musical: Youth Edition · Jan 14–17</a>
+              </li>
+            </ul>
+          </td>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
             <ul style="margin:0; padding-left:1em;">
               <li>
@@ -191,13 +197,7 @@
             </ul>
           </td>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
-            <ul style="margin:0; padding-left:1em;">
-              <li>
-                <a href="https://www.lebanoncommunitytheatre.org/cat-on-a-hot-tin-roof-auditions">CAT ON A HOT TIN ROOF · Mar 11–21</a>
-              </li>
-            </ul>
-          </td>
+          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
             <ul style="margin:0; padding-left:1em;">
@@ -663,6 +663,28 @@
 ]]></description>
     </item>
     <item>
+      <title>Mar 15, 2027 — 📍 Hershey Theatre · Dark Star Orchestra</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/dark-star-orchestra/</link>
+      <guid isPermaLink="false">lancaster:discovery-4e74875029b4793101c9310c5c417932</guid>
+      <pubDate>Mon, 14 Dec 2026 03:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Mar 15, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Dark Star Orchestra 3/15/2027 7:30 PM pin iconHershey Theatre Tickets for Dark Star Orchestra on 3/15/2027 Info about Dark Star Orchestra on 3/15/2027</p>
+  <p>Mar 15, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/dark-star-orchestra/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Dec 22, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Mar 14, 2027 — 📍 Hershey Theatre · Sonic Live in Concert</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/</link>
       <guid isPermaLink="false">lancaster:discovery-0666230cff9257598b0c215215f4e331</guid>
@@ -839,6 +861,31 @@
   </p>
   <p>Matched interests: Selected direct source: Hershey Theatre</p>
   <p>First detected: Dec 05, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Mar 02, 2027 — 📍 Appell Center · APPELL CENTER JAZZ ENSEMBLE – SPRING SESSION</title>
+      <link>https://appellcenter.org/show/appell-center-jazz-ensemble/</link>
+      <guid isPermaLink="false">lancaster:discovery-ae7500e3e3697fc769ba39ad593715d1</guid>
+      <pubDate>Mon, 30 Nov 2026 23:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/Sax-with-Band.jpg" alt="Poster for APPELL CENTER JAZZ ENSEMBLE – SPRING SESSION"/>
+  </p>
+  <p>Events: Mar 02, 2027</p>
+  <p>Location: Appell Center</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Mar 02, 2027 · 06:30 PM EST – 06:30 PM EST</p>
+  <p>
+    <a href="https://appellcenter.org/show/appell-center-jazz-ensemble/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 22, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>
@@ -1732,24 +1779,113 @@
 ]]></description>
     </item>
     <item>
-      <title>Dec 28, 2026 — 📍 West Shore Theatre · Steve Rudolph’s Holiday All-Star Big Band</title>
-      <link>https://www.westshoretheatre.org/tickets/#steve</link>
-      <guid isPermaLink="false">lancaster:discovery-d82f05eac6b10b2fdbfb0777ba5c5379</guid>
-      <pubDate>Mon, 28 Sep 2026 04:59:59 +0000</pubDate>
+      <title>Dec 24, 2026 — 📍 West Shore Theatre · National Lampoon’s Christmas Vacation</title>
+      <link>https://www.westshoretheatre.org/tickets/#lampoon</link>
+      <guid isPermaLink="false">lancaster:discovery-59d9f6cac041bfcd2291a8d8be59991c</guid>
+      <pubDate>Thu, 24 Sep 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
-  <p>Events: Dec 28, 2026</p>
+  <p>Events: Dec 24, 2026</p>
   <p>Location: West Shore Theatre</p>
   <p>Price: Not supplied by this source; check event details</p>
-  <p>Steve Rudolph’s Holiday All-Star Big Band Monday, December 28 7 p.m. 7 p.m. Tickets</p>
-  <p>Dec 28, 2026 — date listed; check opening/performance times</p>
+  <p>National Lampoon’s Christmas Vacation Thursday, December 24 10 a.m., 1 &amp; 4 p.m. 10 a.m., 1 &amp; 4 p.m. Tickets</p>
+  <p>Dec 24, 2026 — date listed; check opening/performance times</p>
   <p>
-    <a href="https://www.westshoretheatre.org/tickets/#steve">Details: West Shore Theatre</a>
+    <a href="https://www.westshoretheatre.org/tickets/#lampoon">Details: West Shore Theatre</a>
   </p>
   <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+  <p>First detected: Dec 22, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 23, 2026 — 📍 West Shore Theatre · The Polar Express Pajama Party</title>
+      <link>https://www.westshoretheatre.org/tickets/#polar</link>
+      <guid isPermaLink="false">lancaster:discovery-99a5d111714f3bc68dff58ccb2967b06</guid>
+      <pubDate>Wed, 23 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 23, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>The Polar Express Pajama Party Wednesday, December 23 1 p.m. 1 p.m. Tickets</p>
+  <p>Dec 23, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#polar">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 23, 2026 — 📍 West Shore Theatre · Elf</title>
+      <link>https://www.westshoretheatre.org/tickets/#elf</link>
+      <guid isPermaLink="false">lancaster:discovery-99539a8080402331a6e1b265a8889b6a</guid>
+      <pubDate>Wed, 23 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 23, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Elf Wednesday, December 23 4 p.m. 4 p.m. Tickets</p>
+  <p>Dec 23, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#elf">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 22, 2026 to Dec 23, 2026 — 📍 West Shore Theatre · A Christmas Story</title>
+      <link>https://www.westshoretheatre.org/tickets/#story</link>
+      <guid isPermaLink="false">lancaster:discovery-48a5c3edf513fa18dd6973ca6cf4a28b</guid>
+      <pubDate>Wed, 23 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 22, 2026 to Dec 23, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>A Christmas Story Wednesday, December 23 7 p.m. 7 p.m. Tickets</p>
+  <p>Dec 22, 2026 — date listed; check opening/performance times</p>
+  <p>Dec 23, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#story">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 22, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Dec 22, 2026 — 📍 West Shore Theatre · White Christmas</title>
+      <link>https://www.westshoretheatre.org/tickets/#white</link>
+      <guid isPermaLink="false">lancaster:discovery-c57dfb98f4aa7aaccff5d7c4bd0506cc</guid>
+      <pubDate>Tue, 22 Sep 2026 04:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Dec 22, 2026</p>
+  <p>Location: West Shore Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>White Christmas Tuesday, December 22 4 p.m. 4 p.m. Tickets</p>
+  <p>Dec 22, 2026 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.westshoretheatre.org/tickets/#white">Details: West Shore Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: West Shore Theatre</p>
+  <p>First detected: Dec 07, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>

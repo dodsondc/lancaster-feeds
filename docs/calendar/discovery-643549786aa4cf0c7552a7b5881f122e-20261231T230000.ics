@@ -1,0 +1,31 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-643549786aa4cf0c7552a7b5881f122e-20261231T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261222T175853Z
+LAST-MODIFIED:20261222T175853Z
+SEQUENCE:0
+DTSTART:20261231T230000Z
+DTEND:20270101T010000Z
+SUMMARY:West Art Presents: The NYE Kids Dance Party
+DESCRIPTION:Who said New Year's Eve was just for the adults? Join us for ou
+ r kids' New Year's Eve Dance Party from 6-8pm! Expect plenty of dancing\, 
+ lights\, and excitement! Hot Jam Radio will be spinning tunes\, and the Ar
+ t Bar will be open all night long! Psst... heard that there might be free 
+ juice boxes too (one per child)! Note - Please leave any confetti\, noisem
+ akers and balloons at home! Thanks so much!\n\nPrice: Not supplied by this
+  source\; check event details\n\nSchedule listed: Dec 31\, 2026 · 06:00 P
+ M EST – 08:00 PM EST\n\nSchedule supplied by West Art\n\nTimes converted
+  from America/New_York to UTC for calendar compatibility.\n\n\n\nRegistrat
+ ion: https://www.westartlanc.com/event/kids-nye-party\n\nAdding this calen
+ dar item does not register you. Check the original listing for changes\; i
+ mported events do not automatically stay in sync.
+LOCATION:West Art\, Sanctuary
+URL:https://www.westartlanc.com/event/kids-nye-party
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

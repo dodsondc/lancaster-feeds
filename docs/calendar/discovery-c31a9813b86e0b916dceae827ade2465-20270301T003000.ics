@@ -1,0 +1,32 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-c31a9813b86e0b916dceae827ade2465-20270301T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261222T175853Z
+LAST-MODIFIED:20261222T175853Z
+SEQUENCE:0
+DTSTART:20270301T003000Z
+DTEND:20270301T030000Z
+SUMMARY:West Art Presents: Chad Taylor's Mercy Revival!
+DESCRIPTION:West Art is proud to host Chad Taylor's Mercy Revival for one u
+ nforgettable weekend! Experience two nights and three completely different
+  musical experiences. From a full-band\, fully electric performance on Sat
+ urday to an intimate and unplugged evening of stories and songs on Sunday\
+ , each night offers something entirely its own. Come for one night or make
+  a weekend of it! Limited VIP Weekend packages are also available for an e
+ xclusive experience with Chad.\n\nPrice: Not supplied by this source\; che
+ ck event details\n\nSchedule listed: Feb 28\, 2027 · 07:30 PM EST – 10:
+ 00 PM EST\n\nSchedule supplied by West Art\n\nTimes converted from America
+ /New_York to UTC for calendar compatibility.\n\n\n\nRegistration: https://
+ www.westartlanc.com/concert/chad-taylor\n\nAdding this calendar item does 
+ not register you. Check the original listing for changes\; imported events
+  do not automatically stay in sync.
+LOCATION:West Art\, Sanctuary
+URL:https://www.westartlanc.com/concert/chad-taylor
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

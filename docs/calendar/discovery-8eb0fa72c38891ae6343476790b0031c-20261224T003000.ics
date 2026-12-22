@@ -1,0 +1,30 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-8eb0fa72c38891ae6343476790b0031c-20261224T003000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261222T175853Z
+LAST-MODIFIED:20261222T175853Z
+SEQUENCE:0
+DTSTART:20261224T003000Z
+DTEND:20261224T020000Z
+SUMMARY:A Bluegrass Christmas Special feat Emma Rast & Daniel Ullom\, joine
+ d by Jordan & Mark Rast
+DESCRIPTION:Home for the holidays\, Emma Rast and Daniel Ullom are joining 
+ forces with hometown heroes Jordan and Mark Rast for an evening of fiddle 
+ tunes\, banjo bangers\, and heartfelt singing numbers. Pull up a chair or 
+ bring your dancing shoes and join us in cozy merriment!\n\nPrice: Not supp
+ lied by this source\; check event details\n\nSchedule listed: Dec 23\, 202
+ 6 · 07:30 PM EST – 09:00 PM EST\n\nSchedule supplied by West Art\n\nTim
+ es converted from America/New_York to UTC for calendar compatibility.\n\n\
+ n\nRegistration: https://www.westartlanc.com/event/rast-jam\n\nAdding this
+  calendar item does not register you. Check the original listing for chang
+ es\; imported events do not automatically stay in sync.
+LOCATION:West Art\, Art Bar
+URL:https://www.westartlanc.com/event/rast-jam
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

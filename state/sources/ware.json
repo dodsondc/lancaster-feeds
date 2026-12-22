@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797323907.14673,
+  "checked_at": 1797962333.12227,
   "events": [
     {
       "source": "Ware / Millersville",
@@ -161,7 +161,7 @@
       "end_known": false,
       "status": "CONFIRMED",
       "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/2027.02.05-Sun-Will-Rise.jpg"
+      "poster": "https://artsmu.com/wp-content/uploads/2026/08/Delisle-and-Jeanius.png"
     },
     {
       "source": "Ware / Millersville",
@@ -596,7 +596,7 @@
       "end_known": false,
       "status": "CONFIRMED",
       "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/11/milo-the-magnificent.jpg",
+      "poster": "https://artsmu.com/wp-content/uploads/2026/12/milo-the-magnificent.jpg",
       "ticket_url": "https://www.etix.com/ticket/p/57686638/milo-the-magnificent-lancaster-ware-center-for-the-arts?partner_id=100"
     },
     {
@@ -615,7 +615,7 @@
       "end_known": false,
       "status": "CONFIRMED",
       "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/electric-root-let-love-lead-a-celebration-of-black-music.jpg",
+      "poster": "https://artsmu.com/wp-content/uploads/2026/12/electric-root-let-love-lead-a-celebration-of-black-music.jpg",
       "ticket_url": "https://www.etix.com/ticket/p/79910725/electric-rootlet-love-leada-celebration-of-black-music-lancaster-ware-center-for-the-arts?partner_id=100"
     },
     {
@@ -635,43 +635,6 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://artsmu.com/wp-content/uploads/2026/08/branford-marsalis-and-dianne-reeves-celebrate-john-coltrane.jpg"
-    },
-    {
-      "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/tommy-dorsey-orchestra-sentimental-for-the-season/the-ware-center/",
-      "series": "https://artsmu.com/event/tommy-dorsey-orchestra-sentimental-for-the-season/the-ware-center/",
-      "title": "Tommy Dorsey Orchestra – Sentimental for the Season",
-      "url": "https://artsmu.com/event/tommy-dorsey-orchestra-sentimental-for-the-season/the-ware-center/",
-      "description": "Friday, December 18, 2026 • 7:30 PM • Steinman Hall In Big Band history, the Tommy Dorsey Orchestra is recognized as one of the best all-around dance bands—it could swing with the best of them, and no other band could come close to Tommy’s when it came to creating warm, sentimental ballads. Today’s one and only Tommy Dorsey Orchestra continues this great tradition. Experience explosive Big Band entertainment at its finest with this swinging show featuring holiday tunes and traditional favorites. Tickets: Adults $27 • Students: $19",
-      "categories": "Performing Arts Series",
-      "start": 1797640200,
-      "end": 1797640200,
-      "location": "The Ware Center",
-      "price": "$19 to $27",
-      "all_day": false,
-      "end_known": false,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/tommy-dorsey-orchestra-sentimental-for-the-season.jpg"
-    },
-    {
-      "source": "Ware / Millersville",
-      "source_id": "https://artsmu.com/event/lbbb-presents-our-best-brass-christmas/the-ware-center/",
-      "series": "https://artsmu.com/event/lbbb-presents-our-best-brass-christmas/the-ware-center/",
-      "title": "LBBB presents “Our Best Brass Christmas”",
-      "url": "https://artsmu.com/event/lbbb-presents-our-best-brass-christmas/the-ware-center/",
-      "description": "Sunday, December 20 • 3:00 PM • Steinman Hall Lancaster British Brass Band consists of 31 players. It draws its personnel from the four state regions of Pennsylvania, Maryland, Delaware and New Jersey. Originally conceived as a top-level, professional quality ensemble, it includes among its membership professional solo and ensemble players and music teacher/performers. The band members bring years of playing and teaching experience to the organization from such diverse institutions as The United States Marine Band, and the Lancaster, Harrisburg, Reading and York Symphony Orchestras. Many players are currently engaged as teachers in various public and private school venues and in such institutions of higher learning as West Chester, Millersville and Kutztown Universities, Lebanon Valley College, and The University of Delaware. Tickets: $25",
-      "categories": "",
-      "start": 1797796800,
-      "end": 1797796800,
-      "location": "The Ware Center",
-      "price": "25.00",
-      "all_day": false,
-      "end_known": false,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://artsmu.com/wp-content/uploads/2026/08/lbbb-presents-our-best-brass-christmas.jpg",
-      "ticket_url": "https://www.etix.com/ticket/p/51499096/lbbb-presents-our-best-brass-christmas-lancaster-ware-center-for-the-arts?partner_id=100"
     }
   ],
   "scheduled": true

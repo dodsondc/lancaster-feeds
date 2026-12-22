@@ -1,44 +1,6 @@
 {
-  "checked_at": 1797324194.375,
+  "checked_at": 1797962667.21555,
   "events": [
-    {
-      "source": "Miller Center for the Arts",
-      "source_id": "https://millercenter.racc.edu/rocky-mountain-christmas rocky mountain christmas tribute to john denver ft ted vigil",
-      "series": "https://millercenter.racc.edu/rocky-mountain-christmas rocky mountain christmas tribute to john denver ft ted vigil",
-      "title": "Rocky Mountain Christmas: Tribute to John Denver Ft. Ted Vigil",
-      "url": "https://millercenter.racc.edu/rocky-mountain-christmas",
-      "description": "Tuesday, December 15, 2026 at 7:30pm",
-      "categories": "",
-      "start": 1797310800,
-      "end": 1797397199,
-      "location": "Miller Center for the Arts",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "arts_role": "venue",
-      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-09/webImageDenverXmas_0.png?h=201fd0b0&itok=jW_L2LSS"
-    },
-    {
-      "source": "Miller Center for the Arts",
-      "source_id": "https://millercenter.racc.edu/free-rudolph-family-movie-night-miller-center rudolph",
-      "series": "https://millercenter.racc.edu/free-rudolph-family-movie-night-miller-center rudolph",
-      "title": "Rudolph",
-      "url": "https://millercenter.racc.edu/free-rudolph-family-movie-night-miller-center",
-      "description": "Wednesday, December 16, 2026 at 5:30pm",
-      "categories": "",
-      "start": 1797397200,
-      "end": 1797483599,
-      "location": "Miller Center for the Arts",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "arts_role": "venue",
-      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/rudolph-web.jpg?h=0bdd89fb&itok=u_4k6d9b"
-    },
     {
       "source": "Miller Center for the Arts",
       "source_id": "https://millercenter.racc.edu/racc-presents-prom racc presents the prom",
@@ -231,14 +193,14 @@
     },
     {
       "source": "Miller Center for the Arts",
-      "source_id": "https://millercenter.racc.edu/barefoot-jimmys-christmas-island barefoot jimmys christmas island holiday concert jimmy buffett tribute",
-      "series": "https://millercenter.racc.edu/barefoot-jimmys-christmas-island barefoot jimmys christmas island holiday concert jimmy buffett tribute",
-      "title": "Barefoot Jimmy's Christmas Island: Holiday Concert & Jimmy Buffett Tribute",
-      "url": "https://millercenter.racc.edu/barefoot-jimmys-christmas-island",
-      "description": "Thursday, December 17, 2026 at 7pm",
+      "source_id": "https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo",
+      "series": "https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo",
+      "title": "Berks Jazz Fest Logo",
+      "url": "https://millercenter.racc.edu/berks-jazz-fest",
+      "description": "Friday, April 2, 2027 - Sunday, April 11, 2027",
       "categories": "",
-      "start": 1797483600,
-      "end": 1797569999,
+      "start": 1806638400,
+      "end": 1807502399,
       "location": "Miller Center for the Arts",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -246,7 +208,7 @@
       "status": "CONFIRMED",
       "direct": true,
       "arts_role": "venue",
-      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-11/Barefoot%20Jimmy%201080%20x%20680.png?h=201fd0b0&itok=8_B19pSN"
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/BJF27_1080x680.jpg?h=de7e5f9d&itok=xQbFOclB"
     }
   ],
   "scheduled": true
