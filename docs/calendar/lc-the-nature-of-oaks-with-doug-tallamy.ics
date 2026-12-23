@@ -1,0 +1,28 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:lc-the-nature-of-oaks-with-doug-tallamy@lancaster-feeds.dodsondc.github
+ .io
+DTSTAMP:20261223T175431Z
+LAST-MODIFIED:20261223T175431Z
+SEQUENCE:0
+DTSTART:20270330T230000Z
+DTEND:20270331T003000Z
+SUMMARY:The Nature of Oaks with Doug Tallamy
+DESCRIPTION:Join Lancaster Conservancy and Willow Valley Communities for an
+  evening with renowned conservationist and author Doug Tallamy!\n\nTICKETS
+  ON SALE BEGINNING DECEMBER 29\n\nPrice: Not published\; check registratio
+ n\n\nSchedule listed: Tuesday\, March 30\, 7:00 PM-8:30 PM\n\nYear inferre
+ d from listing month/day/weekday\n\nTimes converted from America/New_York 
+ to UTC for calendar compatibility.\n\n\n\nRegistration: https://www.lancas
+ terconservancy.org/events/\n\nAdding this calendar item does not register 
+ you. Check the original listing for changes\; imported events do not autom
+ atically stay in sync.
+LOCATION:Not announced in listing
+URL:https://www.lancasterconservancy.org/events/
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

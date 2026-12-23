@@ -8671,7 +8671,7 @@
       "url": "https://www.westshoretheatre.org/tickets/#story",
       "description": "A Christmas Story Wednesday, December 23 7 p.m. 7 p.m. Tickets",
       "categories": "",
-      "start": 1797915600,
+      "start": 1798002000,
       "end": 1798088399,
       "location": "West Shore Theatre",
       "price": "Not supplied by this source; check event details",
@@ -8690,26 +8690,6 @@
       ],
       "kind": "Events",
       "occurrences": [
-        {
-          "source": "West Shore Theatre",
-          "source_id": "https://www.westshoretheatre.org/tickets/#story a christmas story",
-          "series": "https://www.westshoretheatre.org/tickets/#story a christmas story",
-          "title": "A Christmas Story",
-          "url": "https://www.westshoretheatre.org/tickets/#story",
-          "description": "A Christmas Story Tuesday, December 22 7 p.m. 7 p.m. Tickets",
-          "categories": "",
-          "start": 1797915600,
-          "end": 1798001999,
-          "location": "West Shore Theatre",
-          "price": "Not supplied by this source; check event details",
-          "all_day": true,
-          "end_known": true,
-          "status": "CONFIRMED",
-          "direct": true,
-          "arts_role": "venue",
-          "interest": "Selected direct source: West Shore Theatre",
-          "venue_key": "west shore theatre"
-        },
         {
           "source": "West Shore Theatre",
           "source_id": "https://www.westshoretheatre.org/tickets/#story a christmas story",
@@ -8738,9 +8718,9 @@
         }
       ],
       "first_seen": 1797962667.21555,
-      "updated_at": 1797962667.21555,
-      "sequence": 0,
-      "signature": "{\"title\":\"A Christmas Story\",\"description\":\"A Christmas Story Wednesday, December 23 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#story a christmas story\",\"series\":\"https://www.westshoretheatre.org/tickets/#story a christmas story\",\"title\":\"A Christmas Story\",\"url\":\"https://www.westshoretheatre.org/tickets/#story\",\"description\":\"A Christmas Story Tuesday, December 22 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1797915600,\"end\":1798001999,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"},{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#story a christmas story\",\"series\":\"https://www.westshoretheatre.org/tickets/#story a christmas story\",\"title\":\"A Christmas Story\",\"url\":\"https://www.westshoretheatre.org/tickets/#story\",\"description\":\"A Christmas Story Wednesday, December 23 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1798002000,\"end\":1798088399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#story\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1798048737.85218,
+      "sequence": 1,
+      "signature": "{\"title\":\"A Christmas Story\",\"description\":\"A Christmas Story Wednesday, December 23 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#story a christmas story\",\"series\":\"https://www.westshoretheatre.org/tickets/#story a christmas story\",\"title\":\"A Christmas Story\",\"url\":\"https://www.westshoretheatre.org/tickets/#story\",\"description\":\"A Christmas Story Wednesday, December 23 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1798002000,\"end\":1798088399,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#story\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-59d9f6cac041bfcd2291a8d8be59991c": {
       "source": "West Shore Theatre",

@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797962333.12227,
+  "checked_at": 1798048487.24124,
   "events": [
     {
       "source": "Discover Lancaster",
@@ -109,54 +109,6 @@
       "location": "510 Centerville Rd., Lancaster, PA 17601",
       "start": 1796398200,
       "end": 1798912800,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
-      "source_id": "6515939",
-      "series": "https://www.discoverlancaster.com/events/illumination-2/",
-      "title": "Illumination",
-      "url": "https://www.discoverlancaster.com/events/illumination-2/",
-      "website": "https://www.primatheatre.org/illumination",
-      "description": "Lancaster's Original Candlelit Concert Experience Step into the glow, where candlelight, harmony, and the beauty of the holiday season surround you. This intimate experience returns newly imagined — beloved songs reborn in-the-round by radiant performers and rich live music. Every seat is wrapped in warmth and wonder, offering moments of peace and a welcome rise of joy in the midst of the season’s rush. Immerse yourself in this soul-stirring concert that reminds us of what still feels sacred and leaves you carrying a little more light with you. November: Friday-Sunday, Dec. 3-6, 8-13, 15-23",
-      "categories": "After Five, Christmas and the Holidays, Downtown Lancaster, Family Fun, Music & Dance, Theatre, Film, Performances",
-      "location": "Prima Theatre, 941 Wheatland Avenue , Lancaster, PA 17603",
-      "start": 1797915600,
-      "end": 1798001999,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
-      "source_id": "6892081",
-      "series": "https://www.discoverlancaster.com/events/festive-felt-decor-sewing/",
-      "title": "Festive Felt Decor Sewing",
-      "url": "https://www.discoverlancaster.com/events/festive-felt-decor-sewing/",
-      "website": "https://www.felted-fox.com/product/festive-felt-decor-sewing/KTGEGYASOYZBJ7X2KTMLCLEW?cp=true&sa=fal",
-      "description": "Get into the holiday spirit with this cheerful hands-on workshop! We’ll create simple embroidered and stuffed felt tree or star — charming keepsakes that add a handmade touch to your seasonal décor. You’ll learn basic hand-sewing and embellishing techniques, making this class perfect for beginners. Stitch up something special to keep or gift! This will be an adults-only workshop, for ages 21+. Participants may bring their own food and alcoholic or n/a beverages to enjoy during the workshop. ",
-      "categories": "After Five, Christmas and the Holidays, Classes & Workshops",
-      "location": "The Felted Fox, 2029 Miller Rd, East Petersburg, PA 17520",
-      "start": 1797980400,
-      "end": 1797987600,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
-      "source_id": "6515939",
-      "series": "https://www.discoverlancaster.com/events/illumination-2/",
-      "title": "Illumination",
-      "url": "https://www.discoverlancaster.com/events/illumination-2/",
-      "website": "https://www.primatheatre.org/illumination",
-      "description": "Lancaster's Original Candlelit Concert Experience Step into the glow, where candlelight, harmony, and the beauty of the holiday season surround you. This intimate experience returns newly imagined — beloved songs reborn in-the-round by radiant performers and rich live music. Every seat is wrapped in warmth and wonder, offering moments of peace and a welcome rise of joy in the midst of the season’s rush. Immerse yourself in this soul-stirring concert that reminds us of what still feels sacred and leaves you carrying a little more light with you. November: Friday-Sunday, Dec. 3-6, 8-13, 15-23",
-      "categories": "After Five, Christmas and the Holidays, Downtown Lancaster, Family Fun, Music & Dance, Theatre, Film, Performances",
-      "location": "Prima Theatre, 941 Wheatland Avenue , Lancaster, PA 17603",
-      "start": 1798002000,
-      "end": 1798088399,
       "all_day": true,
       "status": "CONFIRMED",
       "price": "Not supplied by this calendar; check event details"

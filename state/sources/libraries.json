@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797962333.12227,
+  "checked_at": 1798048487.24124,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -20,28 +20,6 @@
       ],
       "program_types": [],
       "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "152993",
-      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152993",
-      "title": "CareerLink Q&A Table",
-      "description": "Get help with your job search by visiting the CareerLink table in the library lobby every Tuesday between 10AM and 5PM. A CareerLink representative will be on site to help patrons with their career and job search n",
-      "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-152993",
-      "location": "Lancaster Library",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797915600,
-      "end": 1798001999,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Teens",
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [],
-      "branch": "Lancaster"
     },
     {
       "source": "Lancaster Libraries",
@@ -205,12 +183,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216143",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216143",
-      "title": "Knitwits",
+      "source_id": "218772",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218772",
+      "title": "KNITWITS - Knit and Crochet with Community",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
       "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216143",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218772",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1798520400,
@@ -218,6 +196,7 @@
       "all_day": true,
       "status": "CONFIRMED",
       "age_groups": [
+        "Tweens",
         "Teens",
         "Adults",
         "Seniors",
@@ -549,6 +528,30 @@
         "Health & Wellness"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218773",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218773",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218773",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799125200,
+      "end": 1799211599,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -1037,12 +1040,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216144",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216144",
-      "title": "Knitwits",
+      "source_id": "218774",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218774",
+      "title": "KNITWITS - Knit and Crochet with Community",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
       "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216144",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218774",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1799730000,
@@ -1050,6 +1053,7 @@
       "all_day": true,
       "status": "CONFIRMED",
       "age_groups": [
+        "Tweens",
         "Teens",
         "Adults",
         "Seniors",
@@ -1400,6 +1404,30 @@
         "Book Club"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218775",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218775",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218775",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1800334800,
+      "end": 1800421199,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -1797,12 +1825,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216145",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216145",
-      "title": "Knitwits",
+      "source_id": "218776",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218776",
+      "title": "KNITWITS - Knit and Crochet with Community",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
       "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216145",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218776",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1800939600,
@@ -1810,6 +1838,7 @@
       "all_day": true,
       "status": "CONFIRMED",
       "age_groups": [
+        "Tweens",
         "Teens",
         "Adults",
         "Seniors",
@@ -2069,6 +2098,30 @@
         "Health & Wellness"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218777",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218777",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218777",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1801544400,
+      "end": 1801630799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -2445,12 +2498,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216146",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216146",
-      "title": "Knitwits",
+      "source_id": "218778",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218778",
+      "title": "KNITWITS - Knit and Crochet with Community",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
       "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216146",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218778",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1802149200,
@@ -2458,6 +2511,7 @@
       "all_day": true,
       "status": "CONFIRMED",
       "age_groups": [
+        "Tweens",
         "Teens",
         "Adults",
         "Seniors",
@@ -2836,6 +2890,30 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218779",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218779",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218779",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1802754000,
+      "end": 1802840399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217141",
       "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
       "title": "PA 211 Resource Table",
@@ -3208,12 +3286,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216147",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216147",
-      "title": "Knitwits",
+      "source_id": "218780",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218780",
+      "title": "KNITWITS - Knit and Crochet with Community",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
       "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216147",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218780",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1803358800,
@@ -3221,6 +3299,7 @@
       "all_day": true,
       "status": "CONFIRMED",
       "age_groups": [
+        "Tweens",
         "Teens",
         "Adults",
         "Seniors",
@@ -3482,6 +3561,30 @@
         "Health & Wellness"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218781",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218781",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218781",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1803963600,
+      "end": 1804049999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -3856,12 +3959,12 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "216148",
-      "series": "https://calendar.lancasterlibraries.org/event/knitwits-216148",
-      "title": "Knitwits",
+      "source_id": "218782",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218782",
+      "title": "KNITWITS - Knit and Crochet with Community",
       "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
       "categories": "",
-      "url": "https://calendar.lancasterlibraries.org/event/knitwits-216148",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218782",
       "location": "Strasburg-Heisler Library",
       "price": "Not supplied by this calendar; check event details",
       "start": 1804568400,
@@ -3869,6 +3972,7 @@
       "all_day": true,
       "status": "CONFIRMED",
       "age_groups": [
+        "Tweens",
         "Teens",
         "Adults",
         "Seniors",
@@ -4292,6 +4396,30 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "218783",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218783",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218783",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805169600,
+      "end": 1805255999,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "217152",
       "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
       "title": "PA 211 Resource Table",
@@ -4641,6 +4769,52 @@
         "Technology Class"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218274",
+      "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218274",
+      "title": "CareerLink Q&A Table",
+      "description": "Get help with your job search when you visit the CareerLink table in the library's lobby. A CareerLink representative will be on site to help patrons with their career and job search needs, including writing a resu",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218274",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805774400,
+      "end": 1805860799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Teens",
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "218784",
+      "series": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218784",
+      "title": "KNITWITS - Knit and Crochet with Community",
+      "description": "Bring your knitting and crocheting to the library for a relaxed time of idea-sharing, friendly conversation, and helping one another along the way. All ages and all skill levels are invited!",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/knitwits-knit-and-crochet-community-218784",
+      "location": "Strasburg-Heisler Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1805774400,
+      "end": 1805860799,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Tweens",
+        "Teens",
+        "Adults",
+        "Seniors",
+        "Everyone"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     }
   ],
   "scheduled": false

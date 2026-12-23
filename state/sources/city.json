@@ -1,5 +1,5 @@
 {
-  "checked_at": 1797962333.12227,
+  "checked_at": 1798048487.24124,
   "events": [
     {
       "source": "Visit Lancaster City",
@@ -32,40 +32,6 @@
       "price": "Not supplied by this calendar; check event details",
       "start": 1797192000,
       "end": 1807907400,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/1176/29966370/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1176",
-      "title": "Supper Club | The Feast of the Seven Fishes",
-      "description": "Gather around the table for a holiday tradition worth savoring. This December, we're celebrating the tradition of the Seven Fishes with a festive, multi-course seafood Supper Club at The Conway Room. Expect thoughtfully crafted courses, seasonal flavors, and an evening designed for sharing, celebrating, and enjoying a little extra holiday indulgence. Whether you're continuing a beloved holiday tradition or experiencing it for the first time, join us for a special evening of seafood and holiday hospitality. Tickets are now available! Gather your favorite people and reserve your seats for our Seven Fishes Supper Club.",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1176/1797982200000",
-      "location": "The Conway Room, 28 East King Street, Lancaster, PA 17602, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797982200,
-      "end": 1797991200,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/834/29966430/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/834",
-      "title": "Annie",
-      "description": "Based on the popular comic strip by Harold Gray, Annie has become a worldwide phenomenon and was the winner of seven Tony Awards, including Best Musical. The beloved book and score by Tony Award winners, Thomas Meehan, Charles Strouse and Martin Charnin, features some of the greatest musical theatre hits ever written, including “Tomorrow.”",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/834/1797985800000",
-      "location": "Fulton Theatre, 12 North Prince Street, Lancaster, PA 17603, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1797985800,
-      "end": 1797996600,
       "all_day": false,
       "status": "CONFIRMED"
     },

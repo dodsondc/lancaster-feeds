@@ -6,6 +6,32 @@
     <description>Upcoming Lancaster Conservancy events with registration and individual calendar-file links. Dates, prices and locations come from public listings; missing details are labeled.</description>
     <language>en-us</language>
     <item>
+      <title>Mar 30, 2027 — The Nature of Oaks with Doug Tallamy</title>
+      <link>https://www.lancasterconservancy.org/events/</link>
+      <guid isPermaLink="false">conservancy:lc-the-nature-of-oaks-with-doug-tallamy</guid>
+      <pubDate>Wed, 23 Dec 2026 05:00:00 +0000</pubDate>
+      <category>Events</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Mar 30, 2027 · 07:00 PM EDT – 08:30 PM EDT</p>
+  <p>Year inferred from listing month/day/weekday</p>
+  <p>Location: Not announced in listing</p>
+  <p>Price: Not published; check registration</p>
+  <p>Join Lancaster Conservancy and Willow Valley Communities for an evening with renowned conservationist and author Doug Tallamy!
+
+TICKETS ON SALE BEGINNING DECEMBER 29</p>
+  <p>
+    <a href="https://dodsondc.github.io/lancaster-feeds/calendar/lc-the-nature-of-oaks-with-doug-tallamy.ics">Add to Calendar (.ics)</a>
+  </p>
+  <p>
+    <a href="https://www.lancasterconservancy.org/events/">Event details and registration</a>
+  </p>
+  <p>Adding to your calendar does not register you. Imported events do not automatically update; check the source for changes.</p>
+  <p>First detected: Dec 23, 2026 12:54 EST</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Mar 27, 2027 — Nature Journaling: Spring Ephemeral Wildflowers</title>
       <link>https://www.eventbrite.com/e/2006847595180</link>
       <guid isPermaLink="false">conservancy:lc-nature-journaling-spring-ephemeral-wildflowers</guid>
