@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798048487.24124,
+  "checked_at": 1798134211.86498,
   "events": [
     {
       "source": "Discover Lancaster",
@@ -109,38 +109,6 @@
       "location": "510 Centerville Rd., Lancaster, PA 17601",
       "start": 1796398200,
       "end": 1798912800,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
-      "source_id": "6892083",
-      "series": "https://www.discoverlancaster.com/events/christmas-tree-pinatas-workshop/",
-      "title": "Christmas Tree Pinatas Workshop",
-      "url": "https://www.discoverlancaster.com/events/christmas-tree-pinatas-workshop/",
-      "website": "https://www.felted-fox.com/product/christmas-tree-pinatas/MCGZDKRGIW3LHYT5K2DKCXXX?cp=true&sa=false&",
-      "description": "Need a little time to tackle those last-minute Christmas preparations? Drop the kids off for a fun-filled crafting session while you check a few things off your holiday to-do list! Kids will create their own festive Christmas tree piñatas using colorful crepe paper and fun decorations, then enjoy a little sweet treat to help pass the time until Santa arrives. And the fun doesn't stop when the candy is gone—these little trees double as silly Christmas hats! A merry little break for everyone! 🎄 Suitable for ages 6+. ",
-      "categories": "Christmas and the Holidays, Classes & Workshops, Family Fun",
-      "location": "The Felted Fox, 2029 Miller Rd, East Petersburg, PA 17520",
-      "start": 1798056000,
-      "end": 1798061400,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
-      "source_id": "6634530",
-      "series": "https://www.discoverlancaster.com/events/italian-christmas-eve-at-zest-cooking-school/",
-      "title": "Italian Christmas Eve at Zest Cooking School",
-      "url": "https://www.discoverlancaster.com/events/italian-christmas-eve-at-zest-cooking-school/",
-      "website": "https://zestchef.com/",
-      "description": "Celebrate the warmth and traditions of an Italian Christmas Eve with Chef Cat Alwine in this festive hands-on cooking class. Inspired by classic holiday recipes and regional flavors, you’ll learn traditional techniques while preparing a comforting menu perfect for gathering around the table with family and friends. Hands on. Ages 16 and up Olive all’Ascolana (Stuffed Fried Olives) Crispy Fried Seasonal Vegetables Spaghetti Aglio e Olio (Garlic & Oil Pasta) Insalata di Baccalà (Salted Cod Salad) ",
-      "categories": "After Five, Christmas and the Holidays, Classes & Workshops, Family Fun, Food & Drink, Multicultural",
-      "location": "Zest Cooking School, 35 S. Willowdale Drive, Lancaster, PA 17602",
-      "start": 1798066800,
-      "end": 1798074000,
       "all_day": true,
       "status": "CONFIRMED",
       "price": "Not supplied by this calendar; check event details"
