@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798134211.86498,
+  "checked_at": 1798220592.47118,
   "events": [
     {
       "source": "Discover Lancaster",
@@ -115,22 +115,6 @@
     },
     {
       "source": "Discover Lancaster",
-      "source_id": "6914421",
-      "series": "https://www.discoverlancaster.com/events/christmas-cupcake-decorating-workshop-3/",
-      "title": "Christmas Cupcake Decorating Workshop",
-      "url": "https://www.discoverlancaster.com/events/christmas-cupcake-decorating-workshop-3/",
-      "website": "https://www.lancastercupcake.com/",
-      "description": "Christmas Decorating Workshop 🎄🧁✨ Get ready for a merry and sweet Christmas experience filled with frosting, sprinkles, and holiday fun! Perfect for all ages, this hands-on workshop will guide you step-by-step as you decorate your own festive Christmas cupcakes. Each decorator will enjoy: 🧁 6 cupcakes (3 chocolate + 3 vanilla) 🎨 Frosting & decorating materials 👩‍🍳 45-minute guided instruction 🍓 Our signature homemade strawberry lemonade 📌 Important Ticket Info: • Pre-registration is required • All tickets are final (no refunds or exchanges) • Tickets cannot be transferred to another date • One ticket = one decorator = one seat • Supervising adults are welcome, but must purchase a ticket to be guaranteed a seat Gather your favorite people and join us for a sweet Christmas celebration! 🎅🏼🎄🧁 Grab your spot now! ❤️ ",
-      "categories": "Christmas and the Holidays, Classes & Workshops, Family Fun, Food & Drink",
-      "location": "Lancaster Cupcake - Granite Run, 260 Granite Run Dr, Lancaster, PA 17601",
-      "start": 1798124400,
-      "end": 1798128000,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
       "source_id": "6921664",
       "series": "https://www.discoverlancaster.com/events/amish-country-driving-tour/",
       "title": "Amish Country Driving Tour",
@@ -141,22 +125,6 @@
       "location": "Lancaster County, PA (self-guided driving tour), 342 N Queen Street, STE D, Lancaster, PA 17603",
       "start": 1798207200,
       "end": 1798236000,
-      "all_day": true,
-      "status": "CONFIRMED",
-      "price": "Not supplied by this calendar; check event details"
-    },
-    {
-      "source": "Discover Lancaster",
-      "source_id": "6150619",
-      "series": "https://www.discoverlancaster.com/events/kids-story-time-cupcake-decorating/",
-      "title": "Kid's Story Time & Cupcake Decorating",
-      "url": "https://www.discoverlancaster.com/events/kids-story-time-cupcake-decorating/",
-      "website": "https://www.lancastercupcake.com/in-store-events",
-      "description": "Join us for a fun-filled story time, followed by decorating a cupcake inspired by the book! Kids will also enjoy juice, a snack, and coloring while adults sip on a free latte or drink. Perfect for making sweet memories together! Every Monday & Friday at 10 AM",
-      "categories": "Classes & Workshops, Family Fun",
-      "location": "260 Granite Run Dr., Lancaster, PA 17601",
-      "start": 1798210800,
-      "end": 1798214400,
       "all_day": true,
       "status": "CONFIRMED",
       "price": "Not supplied by this calendar; check event details"
@@ -4653,6 +4621,22 @@
       "location": "260 Granite Run Dr., Lancaster, PA 17601",
       "start": 1805724000,
       "end": 1805727600,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "price": "Not supplied by this calendar; check event details"
+    },
+    {
+      "source": "Discover Lancaster",
+      "source_id": "6897723",
+      "series": "https://www.discoverlancaster.com/events/parent-and-child-spring-crepes-at-zest-cooking-school/",
+      "title": "Parent and Child: Spring Crepes at Zest Cooking School",
+      "url": "https://www.discoverlancaster.com/events/parent-and-child-spring-crepes-at-zest-cooking-school/",
+      "website": "https://zestchef.com/",
+      "description": "Celebrate the fresh flavors of spring with Chef Instructor Gwen Eberly in this delicious cooking adventure! In this fun-filled, hands-on class, kids and their grown-ups will discover the art of making delicate French crêpes from scratch while exploring a wonderful variety of sweet and savory fillings. Learn to mix, swirl, flip, and fill your own creations, experimenting with fresh seasonal ingredients and irresistible flavor combinations. Hands on. Ages 5 and up. Tickets are priced per person. Crepe Batter Chicken and Fresh Herb and Garlic Cream Ham and Gruyere Tomato and Pesto Fresh Fruit Hazelnut Spread Lemon and Sugar ",
+      "categories": "After Five, Classes & Workshops, Family Fun, Food & Drink",
+      "location": "Zest Cooking School, 35 S. Willowdale Drive, Suite 1723, Lancaster, PA 17602",
+      "start": 1806012000,
+      "end": 1806019200,
       "all_day": true,
       "status": "CONFIRMED",
       "price": "Not supplied by this calendar; check event details"

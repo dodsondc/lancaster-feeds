@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798134211.86498,
+  "checked_at": 1798220592.47118,
   "events": [
     {
       "source": "Visit Lancaster City",
@@ -15,23 +15,6 @@
       "price": "Not supplied by this calendar; check event details",
       "start": 1797192000,
       "end": 1807907400,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/1180/29968800/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1180",
-      "title": "Christmas Eve Brunch at Vécu",
-      "description": "Spend Christmas Eve morning in downtown Lancaster, then join us at Vécu for brunch. We’ll be serving Bananas Foster crêpes with brown butter bourbon caramel and pecan tuile, and braised short rib eggs Benedict with poached eggs and hollandaise. The bakery counter will also be open from 8 a.m. to 2 p.m. for pastries to take home.",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1180/1798128000000",
-      "location": "Vécu, 26 East King Street, Lancaster, PA 17602, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1798128000,
-      "end": 1798138800,
       "all_day": false,
       "status": "CONFIRMED"
     },

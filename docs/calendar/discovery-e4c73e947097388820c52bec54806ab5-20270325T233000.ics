@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-e4c73e947097388820c52bec54806ab5-20270325T233000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261225T174312Z
+LAST-MODIFIED:20261225T174312Z
+SEQUENCE:0
+DTSTART:20270325T233000Z
+SUMMARY:Terrance Simien & The Zydeco Experience
+DESCRIPTION:Thursday\, March 25\, 2027 • 7:30 PM • Steinman Hall Take a
+  multicultural tour of the world with Grammy-winner Terrance Simien\, insp
+ ired by the many countries he’s visited on tour. With accordion in hand\
+ , Simien creates a hypnotic blend of New Orleans funk-reggae-flavored worl
+ d-blues-American zydeco roots music that beckons you to your feet and into
+  the groove. Leading his Zydeco Experience band\, Simien has become one of
+  the most respected and accomplished artists in American roots music today
+ . Tickets: Adults $27 • Students: $19\n\nPrice: $19 to $27\n\nSchedule l
+ isted: Mar 25\, 2027 · 07:30 PM EDT — end time not published\n\nSchedul
+ e supplied by Ware / Millersville\n\nTimes converted from America/New_York
+  to UTC for calendar compatibility.\n\nNo ending time is published\; your 
+ calendar may apply its own default duration.\n\nRegistration: https://arts
+ mu.com/event/terrance-simien-the-zydeco-experience/the-ware-center/\n\nAdd
+ ing this calendar item does not register you. Check the original listing f
+ or changes\; imported events do not automatically stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/terrance-simien-the-zydeco-experience/the-ware
+ -center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
