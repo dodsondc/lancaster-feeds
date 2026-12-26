@@ -5150,6 +5150,65 @@
       "updated_at": 1797962667.21555,
       "sequence": 0,
       "signature": "{\"title\":\"Bicycle Thieves and the Art of Neorealism\",\"description\":\"Jan 17, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/film-seminar/bicycle-thieves-and-the-art-of-neorealism/ bicycle thieves and the art of neorealism\",\"series\":\"https://thecolonialtheatre.com/events/film-seminar/bicycle-thieves-and-the-art-of-neorealism/ bicycle thieves and the art of neorealism\",\"title\":\"Bicycle Thieves and the Art of Neorealism\",\"url\":\"https://thecolonialtheatre.com/events/film-seminar/bicycle-thieves-and-the-art-of-neorealism/\",\"description\":\"Jan 17, 2027\",\"categories\":\"\",\"start\":1800162000,\"end\":1800248399,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/film-seminar/bicycle-thieves-and-the-art-of-neorealism/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-a6afa2431252ed48119bc7abd7abdd93": {
+      "source": "Colonial Theatre",
+      "source_id": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys",
+      "series": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys",
+      "title": "Rising Sun Presents Gaelic Storm – A Night At PJ Murphy’s",
+      "url": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/",
+      "description": "Mar 26, 2027",
+      "categories": "",
+      "start": 1806033600,
+      "end": 1806119999,
+      "location": "Colonial Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Colonial Theatre",
+      "venue_key": "colonial theatre",
+      "arts_organization": "Colonial Theatre",
+      "covered_company": false,
+      "id": "discovery-a6afa2431252ed48119bc7abd7abdd93",
+      "member_keys": [
+        "Colonial Theatre|https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Colonial Theatre",
+          "source_id": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys",
+          "series": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys",
+          "title": "Rising Sun Presents Gaelic Storm – A Night At PJ Murphy’s",
+          "url": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/",
+          "description": "Mar 26, 2027",
+          "categories": "",
+          "start": 1806033600,
+          "end": 1806119999,
+          "location": "Colonial Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Colonial Theatre",
+          "venue_key": "colonial theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Colonial Theatre",
+          "url": "https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/"
+        }
+      ],
+      "first_seen": 1798304128.04523,
+      "updated_at": 1798304128.04523,
+      "sequence": 0,
+      "signature": "{\"title\":\"Rising Sun Presents Gaelic Storm – A Night At PJ Murphy’s\",\"description\":\"Mar 26, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys\",\"series\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys\",\"title\":\"Rising Sun Presents Gaelic Storm – A Night At PJ Murphy’s\",\"url\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/\",\"description\":\"Mar 26, 2027\",\"categories\":\"\",\"start\":1806033600,\"end\":1806119999,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

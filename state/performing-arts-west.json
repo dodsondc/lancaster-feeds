@@ -8780,6 +8780,71 @@
       "updated_at": 1797962667.21555,
       "sequence": 0,
       "signature": "{\"title\":\"National Lampoon’s Christmas Vacation\",\"description\":\"National Lampoon’s Christmas Vacation Thursday, December 24 10 a.m., 1 & 4 p.m. 10 a.m., 1 & 4 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#lampoon national lampoons christmas vacation\",\"series\":\"https://www.westshoretheatre.org/tickets/#lampoon national lampoons christmas vacation\",\"title\":\"National Lampoon’s Christmas Vacation\",\"url\":\"https://www.westshoretheatre.org/tickets/#lampoon\",\"description\":\"National Lampoon’s Christmas Vacation Thursday, December 24 10 a.m., 1 & 4 p.m. 10 a.m., 1 & 4 p.m. Tickets\",\"categories\":\"\",\"start\":1798088400,\"end\":1798174799,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#lampoon\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-934a5dc5ac2183a18fd9595af5a16695": {
+      "source": "Appell Center",
+      "source_id": "5715",
+      "series": "https://appellcenter.org/show/disenchanted/",
+      "title": "DISENCHANTED! The Hit Musical Comedy",
+      "description": "",
+      "categories": "Broadway",
+      "url": "https://appellcenter.org/show/disenchanted/",
+      "location": "Strand Theatre, 50 N George Street, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1806103800,
+      "end": 1806103800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/DisenchantedPREVIEW.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "strand theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-934a5dc5ac2183a18fd9595af5a16695",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/disenchanted/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "5715",
+          "series": "https://appellcenter.org/show/disenchanted/",
+          "title": "DISENCHANTED! The Hit Musical Comedy",
+          "description": "",
+          "categories": "Broadway",
+          "url": "https://appellcenter.org/show/disenchanted/",
+          "location": "Strand Theatre, 50 N George Street, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1806103800,
+          "end": 1806103800,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/DisenchantedPREVIEW.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "strand theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/disenchanted/"
+        }
+      ],
+      "first_seen": 1798304128.04523,
+      "updated_at": 1798304128.04523,
+      "sequence": 0,
+      "signature": "{\"title\":\"DISENCHANTED! The Hit Musical Comedy\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5715\",\"series\":\"https://appellcenter.org/show/disenchanted/\",\"title\":\"DISENCHANTED! The Hit Musical Comedy\",\"description\":\"\",\"categories\":\"Broadway\",\"url\":\"https://appellcenter.org/show/disenchanted/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1806103800,\"end\":1806103800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/DisenchantedPREVIEW.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/disenchanted/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
     }
   }
 }
