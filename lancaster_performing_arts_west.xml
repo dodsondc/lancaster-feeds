@@ -9,7 +9,7 @@
       <title>🎭 Performing Arts Season Grid</title>
       <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html</link>
       <guid isPermaLink="false">lancaster:performing-arts-west-season-grid</guid>
-      <pubDate>Sat, 26 Dec 2026 16:55:28 +0000</pubDate>
+      <pubDate>Sun, 27 Dec 2026 17:27:57 +0000</pubDate>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
@@ -43,9 +43,6 @@
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
             <ul style="margin:0; padding-left:1em;">
-              <li>
-                <a href="https://www.openstagehbg.com/shows/barpg">BaRPG · Dec 26</a>
-              </li>
               <li>
                 <a href="https://www.openstagehbg.com/shows/court-street-cabaret">Court Street Cabaret · Dec 27</a>
               </li>
@@ -502,6 +499,53 @@
       </tbody>
     </table>
   </div>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Mar 27, 2027 — 📍 Hershey Theatre · Zarna Garg</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/</link>
+      <guid isPermaLink="false">lancaster:discovery-dd303a2b25fd09899438c677aafbfd42</guid>
+      <pubDate>Sat, 26 Dec 2026 03:59:59 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Events: Mar 27, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027</p>
+  <p>Mar 27, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Dec 27, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Mar 27, 2027 — 📍 Appell Center · CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s</title>
+      <link>https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/</link>
+      <guid isPermaLink="false">lancaster:discovery-a8fe92522febfa47bc94627c35101f17</guid>
+      <pubDate>Fri, 25 Dec 2026 23:30:00 +0000</pubDate>
+      <category>Events</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>
+    <img src="https://appellcenter.org/wp-content/uploads/GaelicStormPREVIEW.jpg" alt="Poster for CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s"/>
+  </p>
+  <p>Events: Mar 27, 2027</p>
+  <p>Location: Capitol Theatre, 50 N George St, York, PA, 17401</p>
+  <p>Price: Not supplied by this calendar; check event details</p>
+  <p/>
+  <p>Mar 27, 2027 · 07:30 PM EDT – 07:30 PM EDT</p>
+  <p>
+    <a href="https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/">Details: Appell Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: Appell Center</p>
+  <p>First detected: Dec 27, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>

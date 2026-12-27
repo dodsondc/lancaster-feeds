@@ -8845,6 +8845,130 @@
       "updated_at": 1798304128.04523,
       "sequence": 0,
       "signature": "{\"title\":\"DISENCHANTED! The Hit Musical Comedy\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"5715\",\"series\":\"https://appellcenter.org/show/disenchanted/\",\"title\":\"DISENCHANTED! The Hit Musical Comedy\",\"description\":\"\",\"categories\":\"Broadway\",\"url\":\"https://appellcenter.org/show/disenchanted/\",\"location\":\"Strand Theatre, 50 N George Street, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1806103800,\"end\":1806103800,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/DisenchantedPREVIEW.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"strand theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/disenchanted/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-a8fe92522febfa47bc94627c35101f17": {
+      "source": "Appell Center",
+      "source_id": "6703",
+      "series": "https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/",
+      "title": "CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s",
+      "description": "",
+      "categories": "Concerts",
+      "url": "https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/",
+      "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+      "organizers": "Appell Center for the Performing Arts",
+      "website": "",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1806190200,
+      "end": 1806190200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "direct": true,
+      "end_known": true,
+      "poster": "https://appellcenter.org/wp-content/uploads/GaelicStormPREVIEW.jpg",
+      "arts_role": "venue",
+      "interest": "Selected direct source: Appell Center",
+      "venue_key": "capitol theatre",
+      "arts_organization": "Appell Center",
+      "covered_company": false,
+      "id": "discovery-a8fe92522febfa47bc94627c35101f17",
+      "member_keys": [
+        "Appell Center|https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Appell Center",
+          "source_id": "6703",
+          "series": "https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/",
+          "title": "CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s",
+          "description": "",
+          "categories": "Concerts",
+          "url": "https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/",
+          "location": "Capitol Theatre, 50 N George St, York, PA, 17401",
+          "organizers": "Appell Center for the Performing Arts",
+          "website": "",
+          "price": "Not supplied by this calendar; check event details",
+          "start": 1806190200,
+          "end": 1806190200,
+          "all_day": false,
+          "status": "CONFIRMED",
+          "direct": true,
+          "end_known": true,
+          "poster": "https://appellcenter.org/wp-content/uploads/GaelicStormPREVIEW.jpg",
+          "arts_role": "venue",
+          "interest": "Selected direct source: Appell Center",
+          "venue_key": "capitol theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Appell Center",
+          "url": "https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/"
+        }
+      ],
+      "first_seen": 1798392477.74234,
+      "updated_at": 1798392477.74234,
+      "sequence": 0,
+      "signature": "{\"title\":\"CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s\",\"description\":\"\",\"occurrences\":[{\"source\":\"Appell Center\",\"source_id\":\"6703\",\"series\":\"https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/\",\"title\":\"CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s\",\"description\":\"\",\"categories\":\"Concerts\",\"url\":\"https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/\",\"location\":\"Capitol Theatre, 50 N George St, York, PA, 17401\",\"organizers\":\"Appell Center for the Performing Arts\",\"website\":\"\",\"price\":\"Not supplied by this calendar; check event details\",\"start\":1806190200,\"end\":1806190200,\"all_day\":false,\"status\":\"CONFIRMED\",\"direct\":true,\"end_known\":true,\"poster\":\"https://appellcenter.org/wp-content/uploads/GaelicStormPREVIEW.jpg\",\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Appell Center\",\"venue_key\":\"capitol theatre\"}],\"sources\":[{\"name\":\"Appell Center\",\"url\":\"https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/\"}],\"price\":\"Not supplied by this calendar; check event details\"}"
+    },
+    "discovery-dd303a2b25fd09899438c677aafbfd42": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg",
+      "title": "Zarna Garg",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/",
+      "description": "Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027",
+      "categories": "",
+      "start": 1806120000,
+      "end": 1806206399,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-dd303a2b25fd09899438c677aafbfd42",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg",
+          "title": "Zarna Garg",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/",
+          "description": "Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027",
+          "categories": "",
+          "start": 1806120000,
+          "end": 1806206399,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/"
+        }
+      ],
+      "first_seen": 1798392477.74234,
+      "updated_at": 1798392477.74234,
+      "sequence": 0,
+      "signature": "{\"title\":\"Zarna Garg\",\"description\":\"Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg\",\"title\":\"Zarna Garg\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/\",\"description\":\"Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027\",\"categories\":\"\",\"start\":1806120000,\"end\":1806206399,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }
