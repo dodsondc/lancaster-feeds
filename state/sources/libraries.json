@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798392198.9119,
+  "checked_at": 1798493460.36077,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -1915,29 +1915,6 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "211271",
-      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-stoner-grille-manheim-township",
-      "title": "Silent Book Club at Stoner Grille 🤫📖",
-      "description": "Love reading, but hate group discussions and assigned reading lists? Join Manheim Township Public Library for a Silent Book Club at Stoner Grille-- all the community of a book club with none of the social pressure! Bring whatever you're currently reading (book, e-reader, graphic novel, or audiobook with headphones), grab a bite or a drink from Stoner Grille, and enjoy an hour of quiet reading alongside fellow book lovers. Schedule: 6:30 – 6:50pm: Arrive, order food/drinks, and settle in (optional casual chat!) 6:50 – 7:50pm: Silent reading hour 7:50 – 8:00pm: Wrap up & optional book sharing RSVP requested so we can reserve table space with the restaurant, but walk-ins are welcome! Attendees are responsible for purchasing their own food and drinks.",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/mtpl-silent-book-club-stoner-grille-211271",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1801524600,
-      "end": 1801530000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
       "source_id": "218267",
       "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218267",
       "title": "CareerLink Q&A Table",
@@ -2029,6 +2006,29 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "211271",
+      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-stoner-grille-manheim-township",
+      "title": "Silent Book Club at Stoner Grille 🤫📖",
+      "description": "Love reading, but hate group discussions and assigned reading lists? Join Manheim Township Public Library for a Silent Book Club at Stoner Grille-- all the community of a book club with none of the social pressure! Bring whatever you're currently reading (book, e-reader, graphic novel, or audiobook with headphones), grab a bite or a drink from Stoner Grille, and enjoy an hour of quiet reading alongside fellow book lovers. Schedule: 6:30 – 6:50pm: Arrive, order food/drinks, and settle in (optional casual chat!) 6:50 – 7:50pm: Silent reading hour 7:50 – 8:00pm: Wrap up & optional book sharing RSVP requested so we can reserve table space with the restaurant, but walk-ins are welcome! Attendees are responsible for purchasing their own food and drinks.",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/mtpl-silent-book-club-stoner-grille-211271",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1801611000,
+      "end": 1801616400,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
+      ],
+      "branch": "Manheim Township"
     },
     {
       "source": "Lancaster Libraries",
@@ -2566,6 +2566,26 @@
         "Book Club"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "219060",
+      "series": "https://calendar.lancasterlibraries.org/series/trivia-night-february-2027-strasburg-heisler",
+      "title": "Trivia Night- February 2027",
+      "description": "Join us for Trivia Night at the Strasburg-Heisler Library!! Gather your team and come test your Trivia knowledge! The library will provide pizza, salad, and cookies. The winning team gets a prize!! **Please limit teams to 6 members and register each member separately. This is a BYOB 21+ event.",
+      "categories": "",
+      "url": "https://calendar.lancasterlibraries.org/event/trivia-night-february-2027-219060",
+      "location": "Strasburg-Heisler Library, 143 Precision Avenue, Strasburg, PA, 17579",
+      "price": "Free",
+      "start": 1802300400,
+      "end": 1802307600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults"
+      ],
+      "program_types": [],
+      "branch": "Strasburg-Heisler"
     },
     {
       "source": "Lancaster Libraries",
@@ -3402,29 +3422,6 @@
     },
     {
       "source": "Lancaster Libraries",
-      "source_id": "211272",
-      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-stoner-grille-manheim-township",
-      "title": "Silent Book Club at Stoner Grille 🤫📖",
-      "description": "Love reading, but hate group discussions and assigned reading lists? Join Manheim Township Public Library for a Silent Book Club at Stoner Grille-- all the community of a book club with none of the social pressure! Bring whatever you're currently reading (book, e-reader, graphic novel, or audiobook with headphones), grab a bite or a drink from Stoner Grille, and enjoy an hour of quiet reading alongside fellow book lovers. Schedule: 6:30 – 6:50pm: Arrive, order food/drinks, and settle in (optional casual chat!) 6:50 – 7:50pm: Silent reading hour 7:50 – 8:00pm: Wrap up & optional book sharing RSVP requested so we can reserve table space with the restaurant, but walk-ins are welcome! Attendees are responsible for purchasing their own food and drinks.",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/mtpl-silent-book-club-stoner-grille-211272",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1803943800,
-      "end": 1803949200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
       "source_id": "218271",
       "series": "https://calendar.lancasterlibraries.org/event/careerlink-qa-table-218271",
       "title": "CareerLink Q&A Table",
@@ -3492,6 +3489,29 @@
       ],
       "program_types": [],
       "branch": "Strasburg-Heisler"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "211272",
+      "series": "https://calendar.lancasterlibraries.org/series/silent-book-club-at-stoner-grille-manheim-township",
+      "title": "Silent Book Club at Stoner Grille 🤫📖",
+      "description": "Love reading, but hate group discussions and assigned reading lists? Join Manheim Township Public Library for a Silent Book Club at Stoner Grille-- all the community of a book club with none of the social pressure! Bring whatever you're currently reading (book, e-reader, graphic novel, or audiobook with headphones), grab a bite or a drink from Stoner Grille, and enjoy an hour of quiet reading alongside fellow book lovers. Schedule: 6:30 – 6:50pm: Arrive, order food/drinks, and settle in (optional casual chat!) 6:50 – 7:50pm: Silent reading hour 7:50 – 8:00pm: Wrap up & optional book sharing RSVP requested so we can reserve table space with the restaurant, but walk-ins are welcome! Attendees are responsible for purchasing their own food and drinks.",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/mtpl-silent-book-club-stoner-grille-211272",
+      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1804030200,
+      "end": 1804035600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
+      ],
+      "branch": "Manheim Township"
     },
     {
       "source": "Lancaster Libraries",

@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798392198.9119,
+  "checked_at": 1798493460.36077,
   "events": [
     {
       "source": "Visit Lancaster City",
@@ -15,40 +15,6 @@
       "price": "Not supplied by this calendar; check event details",
       "start": 1797192000,
       "end": 1807907400,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/1029/29973300/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1029",
-      "title": "Yuletide at Historic Rock Ford",
-      "description": "Celebrate the Yuletide season in 1790s style as the Hand Mansion is adorned in festive holiday finery. Enjoy a visit filled with: Guides in the Mansion's rooms relating various aspects of the Yuletide season during the Hand family's residency at Rock Ford Dance demonstrations reminiscent of late 18th and early 19th century celebrations Live traditional music to set the Yuletide mood Open hearth cooking that brings the past to life In addition: The first floor of the Rock Ford Barn will be open to our Yuletide guests: Warm up with concessions such as hot chocolate Listen to live Early American Music by Forbes Road Frolic Enjoy a creative children's activity Relax around fire pits in the area in front of the Barn (weather permitting) For your convenience, restrooms will be available in the Barn Your timed entry ticket is for the Hand Mansion. Timed entries help spread out the crowd inside the Mansion. Guests explore the Mansion at their own pace with an average visit lasting about 60–75 minutes. Activities in the Hand Mansion and the Barn close promptly at 8 PM. If your timed entry ticket for the Hand Mansion is closer to 8 PM, please plan accordingly to include time to visit the Barn. Please note that the Snyder Gallery is not open during this event. Adults: $20 Senior: $18 Youth (6-17): $10",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/1029/1798398000000",
-      "location": "Historic Rock Ford, 881 Rockford Road, Lancaster, PA 17602, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1798398000,
-      "end": 1798419600,
-      "all_day": false,
-      "status": "CONFIRMED"
-    },
-    {
-      "source": "Visit Lancaster City",
-      "source_id": "TKF/6a345ad0afff871fa5d6af75/840/29973630/0/0",
-      "series": "https://calendar.visitlancastercity.com/visitlancastercity/detail/840",
-      "title": "Annie",
-      "description": "Based on the popular comic strip by Harold Gray, Annie has become a worldwide phenomenon and was the winner of seven Tony Awards, including Best Musical. The beloved book and score by Tony Award winners, Thomas Meehan, Charles Strouse and Martin Charnin, features some of the greatest musical theatre hits ever written, including “Tomorrow.”",
-      "categories": "",
-      "url": "https://calendar.visitlancastercity.com/visitlancastercity/detail/840/1798417800000",
-      "location": "Fulton Theatre, 12 North Prince Street, Lancaster, PA 17603, USA",
-      "organizers": "",
-      "website": "",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1798417800,
-      "end": 1798428600,
       "all_day": false,
       "status": "CONFIRMED"
     },
