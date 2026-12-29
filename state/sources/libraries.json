@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798493460.36077,
+  "checked_at": 1798570113.24078,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -19,51 +19,6 @@
         "Everyone"
       ],
       "program_types": [],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187756",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187756",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1798466400,
-      "end": 1798495200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "176857",
-      "series": "https://calendar.lancasterlibraries.org/series/swoon-squad-a-romance-tbr-book-club-manheim-township",
-      "title": "Swoon Squad: A Romance TBR Book Club",
-      "description": "Swoon Squad is a romance-centered book club with a twist. Instead of everyone reading the same assigned title, we choose a monthly trope and invite you to pick any book that fits the theme! Whether you're into sweet contemporary rom-coms, high-heat historical reads, or paranormal romance, there's a seat for you at our table! How it Works: Pick Your Own Adventure: We announce the month's trope, and you choose a book from your own TBR pile or the library shelves that features it. Low Pressure, High Fun: No more scrambling to finish a specific book you might not even like. Read at your own pace and bring your honest thoughts! The Discussion: We gather to swap recommendations, vent about our favorite (and least favorite) clichés, and discover new authors through each other's picks. Come ready to share your pick, discuss the tropes, and meet fellow romance fans in a comfortable library setting ❤️ June 29 - ⚔️Enemies to Lovers ⚔️ July 27 - 🥰😠Grumpy/Sunshine😠🥰 August 31 - 🏆Sports Romance🏆 September 28 - 📖Academic Romance📖 October 26 - 🧛Paranormal Romance🧛 November 30 - 🛏️Forced Proximity🛏️ December 28 - 🎁Holiday Romance🎁",
-      "categories": "Book Club",
-      "url": "https://calendar.lancasterlibraries.org/event/swoon-squad-romance-tbr-book-club-176857",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1798498800,
-      "end": 1798506000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Book Club"
-      ],
       "branch": "Manheim Township"
     },
     {
@@ -194,7 +149,7 @@
       "start": 1798673400,
       "end": 1798677900,
       "all_day": false,
-      "status": "CONFIRMED",
+      "status": "CANCELLED",
       "age_groups": [
         "Adults",
         "Seniors"
@@ -296,29 +251,6 @@
         "Community"
       ],
       "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "213964",
-      "series": "https://calendar.lancasterlibraries.org/series/common-thread-crafting-club-manheim-township",
-      "title": "Common Thread Crafting Club",
-      "description": "Unravel your creativity and connect at Common Thread Crafting Club! Whether you’re a master of the needles or just starting your first row, join our bimonthly gathering for all things crafty. From knitting and crochet to felting and cross-stitch, bring your current project and enjoy an afternoon of shared patterns, helpful tips, and great conversation. No matter your craft, we’re all tied together by a love for making. Drop in anytime, registration is not required!",
-      "categories": "Arts & Crafts",
-      "url": "https://calendar.lancasterlibraries.org/event/common-thread-crafting-club-213964",
-      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1799074800,
-      "end": 1799082000,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Arts & Crafts"
-      ],
-      "branch": "Manheim Township"
     },
     {
       "source": "Lancaster Libraries",
@@ -718,6 +650,29 @@
     },
     {
       "source": "Lancaster Libraries",
+      "source_id": "213964",
+      "series": "https://calendar.lancasterlibraries.org/series/common-thread-crafting-club-manheim-township",
+      "title": "Common Thread Crafting Club",
+      "description": "Unravel your creativity and connect at Common Thread Crafting Club! Whether you’re a master of the needles or just starting your first row, join our bimonthly gathering for all things crafty. From knitting and crochet to felting and cross-stitch, bring your current project and enjoy an afternoon of shared patterns, helpful tips, and great conversation. No matter your craft, we’re all tied together by a love for making. Drop in anytime, registration is not required!",
+      "categories": "Arts & Crafts",
+      "url": "https://calendar.lancasterlibraries.org/event/common-thread-crafting-club-213964",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1799420400,
+      "end": 1799427600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Arts & Crafts"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
       "source_id": "214126",
       "series": "https://calendar.lancasterlibraries.org/series/pinochle-club-manheim-township",
       "title": "Pinochle Club!",
@@ -831,29 +786,6 @@
         "Community"
       ],
       "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "213935",
-      "series": "https://calendar.lancasterlibraries.org/series/unbox-your-e-reader-e-book-basics-drop-in-manheim-township",
-      "title": "Unbox Your E-Reader: E-Book Basics Drop In!",
-      "description": "Got a new e-reader or tablet for the holidays? Learn how to borrow thousands of free e-books and audiobooks using your library card! We’ll help you get set up on your device and show you the ropes in a quiet one-on-one setting. No question is too weird! Please bring your charged device, your library card, and any app store passwords.",
-      "categories": "Technology Class",
-      "url": "https://calendar.lancasterlibraries.org/event/unbox-your-e-reader-e-book-basics-drop-213935",
-      "location": "Manheim Township Library, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1799704800,
-      "end": 1799708400,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Technology Class"
-      ],
-      "branch": "Manheim Township"
     },
     {
       "source": "Lancaster Libraries",
@@ -4855,6 +4787,76 @@
       "program_types": [
         "Community",
         "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217157",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217157",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1806325200,
+      "end": 1806354000,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "214062",
+      "series": "https://calendar.lancasterlibraries.org/series/family-history-for-beginners-a-6-week-course-manheim-township",
+      "title": "Family History for Beginners: A 6-Week Course",
+      "description": "Ever wanted to trace your roots but didn't know where to start? Join our new 6-Week Beginning Genealogy Course! Led by an experienced volunteer instructor, this hands-on workshop takes you from filling out a basic paper chart all the way to exploring historical census records, understanding DNA results, and using AI as a research assistant. Weeks 1–2: Standardizing family data, interviewing relatives, and verifying sources so your tree is built on facts, not guesswork. Weeks 3–4: Mastering the backbone of genealogy—U.S. Census records, historical newspapers, and major online databases like FamilySearch and Ancestry. Weeks 5–6: Demystifying autosomal DNA and ethnicity estimates, plus how to use AI tools to transcribe old handwriting, translate records, and summarize documents. What to bring: Any family notes, dates, or stories you already have, plus a notebook or laptop/tablet.",
+      "categories": "Community, Discussion, Technology Class",
+      "url": "https://calendar.lancasterlibraries.org/event/family-history-beginners-6-week-course-214062",
+      "location": "Manheim Township Library, MTP Morgan Center B, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1806357600,
+      "end": 1806364800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Discussion",
+        "Technology Class"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213400",
+      "series": "https://calendar.lancasterlibraries.org/series/swoon-squad-a-romance-tbr-book-club-manheim-township",
+      "title": "Swoon Squad: A Romance TBR Book Club",
+      "description": "Swoon Squad is a romance-centered book club with a twist. Instead of everyone reading the same assigned title, we choose a monthly trope and invite you to pick any book that fits the theme! Whether you're into sweet contemporary rom-coms, high-heat historical reads, or paranormal romance, there's a seat for you at our table! How it Works: Pick Your Own Adventure: We announce the month's trope, and you choose a book from your own TBR pile or the library shelves that features it. Low Pressure, High Fun: No more scrambling to finish a specific book you might not even like. Read at your own pace and bring your honest thoughts! The Discussion: We gather to swap recommendations, vent about our favorite (and least favorite) clichés, and discover new authors through each other's picks. Come ready to share your pick, discuss the tropes, and meet fellow romance fans in a comfortable library setting ❤️ January 25: 🕰️Historical Romance🕰️ February 22: 💍Fake Dating / Marriage of Convenience💍 March 29:⏳Second Chance Romance⏳ April 26: 💎Billionaire Romance💎 May 24: 🏡Small Town Romance🏡 June 28: ☀️Summer Fling☀️ July 26: 🐉Romantasy🐉 August 30: 💼Workplace Romance💼 September 27: 🛡️Romantic Suspense / Bodyguard🛡️ October 25: 🔮Witchy / Gothic Romance🔮 November 29: 🚫Forbidden Romance / Brother's Best Friend🚫 December 27:🎁Holiday Romance🎁",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/swoon-squad-romance-tbr-book-club-213400",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1806357600,
+      "end": 1806364800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
       ],
       "branch": "Manheim Township"
     }

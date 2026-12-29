@@ -2588,7 +2588,7 @@
       "description": "With The Philly Keys Live Music December 30 @ 7:30 PM",
       "categories": "",
       "start": 1798606800,
-      "end": 1798693199,
+      "end": 1805947199,
       "location": "Uptown! Knauer Performing Arts Center",
       "price": "Not supplied by this source; check event details",
       "all_day": true,
@@ -2602,9 +2602,12 @@
       "covered_company": false,
       "id": "discovery-b08fbc14632d9bb26db5f48d61e56763",
       "member_keys": [
-        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos"
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos",
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos",
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos",
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos"
       ],
-      "kind": "Events",
+      "kind": "Engagements",
       "occurrences": [
         {
           "source": "Uptown! Knauer Performing Arts Center",
@@ -2625,18 +2628,90 @@
           "arts_role": "venue",
           "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
           "venue_key": "uptown knauer performing arts center"
+        },
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos",
+          "series": "https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos",
+          "title": "Dueling Pianos",
+          "url": "https://uptownwestchester.org/pf/duelingpianosjanuary/",
+          "description": "With The Philly Keys Live Music January 20 @ 7:30 PM",
+          "categories": "",
+          "start": 1800421200,
+          "end": 1800507599,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        },
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos",
+          "series": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos",
+          "title": "Dueling Pianos",
+          "url": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20",
+          "description": "With The Philly Keys Live Music February 24 @ 7:30 PM",
+          "categories": "",
+          "start": 1803445200,
+          "end": 1803531599,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        },
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos",
+          "series": "https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos",
+          "title": "Dueling Pianos",
+          "url": "https://uptownwestchester.org/pf/duelingpianosmarch/",
+          "description": "With The Philly Keys Live Music March 24 @ 7:30 PM",
+          "categories": "",
+          "start": 1805860800,
+          "end": 1805947199,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
         }
       ],
       "sources": [
         {
           "name": "Uptown! Knauer Performing Arts Center",
           "url": "https://uptownwestchester.org/pf/duelingpianosdecember"
+        },
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/duelingpianosjanuary/"
+        },
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20"
+        },
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/duelingpianosmarch/"
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1797962667.21555,
-      "sequence": 1,
-      "signature": "{\"title\":\"Dueling Pianos\",\"description\":\"With The Philly Keys Live Music December 30 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosdecember\",\"description\":\"With The Philly Keys Live Music December 30 @ 7:30 PM\",\"categories\":\"\",\"start\":1798606800,\"end\":1798693199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosdecember\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1798570389.58151,
+      "sequence": 2,
+      "signature": "{\"title\":\"Dueling Pianos\",\"description\":\"With The Philly Keys Live Music December 30 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosdecember\",\"description\":\"With The Philly Keys Live Music December 30 @ 7:30 PM\",\"categories\":\"\",\"start\":1798606800,\"end\":1798693199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/\",\"description\":\"With The Philly Keys Live Music January 20 @ 7:30 PM\",\"categories\":\"\",\"start\":1800421200,\"end\":1800507599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20\",\"description\":\"With The Philly Keys Live Music February 24 @ 7:30 PM\",\"categories\":\"\",\"start\":1803445200,\"end\":1803531599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosmarch/\",\"description\":\"With The Philly Keys Live Music March 24 @ 7:30 PM\",\"categories\":\"\",\"start\":1805860800,\"end\":1805947199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosdecember\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosmarch/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-9445c09db2c940955a7f1fc00d7c7204": {
       "source": "Uptown! Knauer Performing Arts Center",
@@ -5209,6 +5284,242 @@
       "updated_at": 1798304128.04523,
       "sequence": 0,
       "signature": "{\"title\":\"Rising Sun Presents Gaelic Storm – A Night At PJ Murphy’s\",\"description\":\"Mar 26, 2027\",\"occurrences\":[{\"source\":\"Colonial Theatre\",\"source_id\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys\",\"series\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/ rising sun presents gaelic storm a night at pj murphys\",\"title\":\"Rising Sun Presents Gaelic Storm – A Night At PJ Murphy’s\",\"url\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/\",\"description\":\"Mar 26, 2027\",\"categories\":\"\",\"start\":1806033600,\"end\":1806119999,\"location\":\"Colonial Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Colonial Theatre\",\"venue_key\":\"colonial theatre\"}],\"sources\":[{\"name\":\"Colonial Theatre\",\"url\":\"https://thecolonialtheatre.com/events/live-music/gaelic-storm-a-night-at-pj-murphys/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-0a53d3edcc334fff7dbd308bfb8e6555": {
+      "source": "Steel River Playhouse",
+      "source_id": "https://www.steelriver-playhouse.org/ disenchanted",
+      "series": "https://www.steelriver-playhouse.org/ disenchanted",
+      "title": "DISENCHANTED",
+      "url": "https://www.steelriver-playhouse.org/",
+      "description": "DISENCHANTED: February 5th thru 21st",
+      "categories": "",
+      "start": 1801803600,
+      "end": 1803272399,
+      "location": "Steel River Playhouse",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "company",
+      "interest": "Selected direct source: Steel River Playhouse",
+      "venue_key": "steel river playhouse",
+      "arts_organization": "Steel River Playhouse",
+      "covered_company": true,
+      "id": "discovery-0a53d3edcc334fff7dbd308bfb8e6555",
+      "member_keys": [
+        "Steel River Playhouse|https://www.steelriver-playhouse.org/ disenchanted"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "Steel River Playhouse",
+          "source_id": "https://www.steelriver-playhouse.org/ disenchanted",
+          "series": "https://www.steelriver-playhouse.org/ disenchanted",
+          "title": "DISENCHANTED",
+          "url": "https://www.steelriver-playhouse.org/",
+          "description": "DISENCHANTED: February 5th thru 21st",
+          "categories": "",
+          "start": 1801803600,
+          "end": 1803272399,
+          "location": "Steel River Playhouse",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "company",
+          "interest": "Selected direct source: Steel River Playhouse",
+          "venue_key": "steel river playhouse"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Steel River Playhouse",
+          "url": "https://www.steelriver-playhouse.org/"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"DISENCHANTED\",\"description\":\"DISENCHANTED: February 5th thru 21st\",\"occurrences\":[{\"source\":\"Steel River Playhouse\",\"source_id\":\"https://www.steelriver-playhouse.org/ disenchanted\",\"series\":\"https://www.steelriver-playhouse.org/ disenchanted\",\"title\":\"DISENCHANTED\",\"url\":\"https://www.steelriver-playhouse.org/\",\"description\":\"DISENCHANTED: February 5th thru 21st\",\"categories\":\"\",\"start\":1801803600,\"end\":1803272399,\"location\":\"Steel River Playhouse\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"company\",\"interest\":\"Selected direct source: Steel River Playhouse\",\"venue_key\":\"steel river playhouse\"}],\"sources\":[{\"name\":\"Steel River Playhouse\",\"url\":\"https://www.steelriver-playhouse.org/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-c53525a662164bb5c6785a5589d71bc2": {
+      "source": "Uptown! Knauer Performing Arts Center",
+      "source_id": "https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk",
+      "series": "https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk",
+      "title": "Uptown Folk",
+      "url": "https://uptownwestchester.org/pf/uptownfolkjanuary/",
+      "description": "Lisa Jeanette & Vernon Papers January 13 @ 7:30 PM",
+      "categories": "",
+      "start": 1799816400,
+      "end": 1799902799,
+      "location": "Uptown! Knauer Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+      "venue_key": "uptown knauer performing arts center",
+      "arts_organization": "Uptown! Knauer Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-c53525a662164bb5c6785a5589d71bc2",
+      "member_keys": [
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk",
+          "series": "https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk",
+          "title": "Uptown Folk",
+          "url": "https://uptownwestchester.org/pf/uptownfolkjanuary/",
+          "description": "Lisa Jeanette & Vernon Papers January 13 @ 7:30 PM",
+          "categories": "",
+          "start": 1799816400,
+          "end": 1799902799,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/uptownfolkjanuary/"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"Uptown Folk\",\"description\":\"Lisa Jeanette & Vernon Papers January 13 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk\",\"series\":\"https://uptownwestchester.org/pf/uptownfolkjanuary/ uptown folk\",\"title\":\"Uptown Folk\",\"url\":\"https://uptownwestchester.org/pf/uptownfolkjanuary/\",\"description\":\"Lisa Jeanette & Vernon Papers January 13 @ 7:30 PM\",\"categories\":\"\",\"start\":1799816400,\"end\":1799902799,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/uptownfolkjanuary/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-bccd7e96c14cd9f46ae2151a586e538d": {
+      "source": "Uptown! Knauer Performing Arts Center",
+      "source_id": "https://uptownwestchester.org/pf/crawdaddio/ crawdaddio",
+      "series": "https://uptownwestchester.org/pf/crawdaddio/ crawdaddio",
+      "title": "Crawdaddio",
+      "url": "https://uptownwestchester.org/pf/crawdaddio/",
+      "description": "Zydeco Beats. Bayou Soul. Mardi Gras Fun! February 6 @ 7:30 PM",
+      "categories": "",
+      "start": 1801890000,
+      "end": 1801976399,
+      "location": "Uptown! Knauer Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+      "venue_key": "uptown knauer performing arts center",
+      "arts_organization": "Uptown! Knauer Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-bccd7e96c14cd9f46ae2151a586e538d",
+      "member_keys": [
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/crawdaddio/ crawdaddio"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/crawdaddio/ crawdaddio",
+          "series": "https://uptownwestchester.org/pf/crawdaddio/ crawdaddio",
+          "title": "Crawdaddio",
+          "url": "https://uptownwestchester.org/pf/crawdaddio/",
+          "description": "Zydeco Beats. Bayou Soul. Mardi Gras Fun! February 6 @ 7:30 PM",
+          "categories": "",
+          "start": 1801890000,
+          "end": 1801976399,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/crawdaddio/"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"Crawdaddio\",\"description\":\"Zydeco Beats. Bayou Soul. Mardi Gras Fun! February 6 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/crawdaddio/ crawdaddio\",\"series\":\"https://uptownwestchester.org/pf/crawdaddio/ crawdaddio\",\"title\":\"Crawdaddio\",\"url\":\"https://uptownwestchester.org/pf/crawdaddio/\",\"description\":\"Zydeco Beats. Bayou Soul. Mardi Gras Fun! February 6 @ 7:30 PM\",\"categories\":\"\",\"start\":1801890000,\"end\":1801976399,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/crawdaddio/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-02a6a6ad884a6d7c650ddd99d2768975": {
+      "source": "Uptown! Knauer Performing Arts Center",
+      "source_id": "https://uptownwestchester.org/pf/beginnings/ beginnings",
+      "series": "https://uptownwestchester.org/pf/beginnings/ beginnings",
+      "title": "Beginnings",
+      "url": "https://uptownwestchester.org/pf/beginnings/",
+      "description": "A Celebration of the Music of Chicago March 4 @ 8:00 PM",
+      "categories": "",
+      "start": 1804136400,
+      "end": 1804222799,
+      "location": "Uptown! Knauer Performing Arts Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+      "venue_key": "uptown knauer performing arts center",
+      "arts_organization": "Uptown! Knauer Performing Arts Center",
+      "covered_company": false,
+      "id": "discovery-02a6a6ad884a6d7c650ddd99d2768975",
+      "member_keys": [
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/beginnings/ beginnings"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Uptown! Knauer Performing Arts Center",
+          "source_id": "https://uptownwestchester.org/pf/beginnings/ beginnings",
+          "series": "https://uptownwestchester.org/pf/beginnings/ beginnings",
+          "title": "Beginnings",
+          "url": "https://uptownwestchester.org/pf/beginnings/",
+          "description": "A Celebration of the Music of Chicago March 4 @ 8:00 PM",
+          "categories": "",
+          "start": 1804136400,
+          "end": 1804222799,
+          "location": "Uptown! Knauer Performing Arts Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
+          "venue_key": "uptown knauer performing arts center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Uptown! Knauer Performing Arts Center",
+          "url": "https://uptownwestchester.org/pf/beginnings/"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"Beginnings\",\"description\":\"A Celebration of the Music of Chicago March 4 @ 8:00 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/beginnings/ beginnings\",\"series\":\"https://uptownwestchester.org/pf/beginnings/ beginnings\",\"title\":\"Beginnings\",\"url\":\"https://uptownwestchester.org/pf/beginnings/\",\"description\":\"A Celebration of the Music of Chicago March 4 @ 8:00 PM\",\"categories\":\"\",\"start\":1804136400,\"end\":1804222799,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/beginnings/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

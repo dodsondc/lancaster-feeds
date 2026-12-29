@@ -1,0 +1,39 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-9146e3d4877e1d7ca1c629b9d5233a59-20270226T000000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261229T184833Z
+LAST-MODIFIED:20261229T184833Z
+SEQUENCE:0
+DTSTART:20270226T000000Z
+DTEND:20270226T020000Z
+SUMMARY:West Art Presents: A Benefit for Lancaster Farm Sanctuary!
+DESCRIPTION:West Art is excited to host a benefit show for the Lancaster Fa
+ rm Sanctuary\, featuring performances by Andrew Pauls & Diane Cluck! Proce
+ eds from this event directly support this organization and its mission! Jo
+ in us for an evening of thoughtful songwriting\, captivating vocals\, and 
+ music that celebrates the beauty and wonder of the everyday. From Andrew's
+  award-winning storytelling to Diane's wonderfully unique blend of folk an
+ d vocal artistry\, this is a night of music with heart! And it's all in su
+ pport of a wonderful local cause! LANCASTER FARM SANCTUARY'S mission is re
+ scuing farmed animals and providing them sanctuary\, inspiring humans to l
+ ive with compassion and respect. By connecting with individuals\, educatin
+ g the general public\, and collaborating with organizations\, LFS works to
+  improve the lives of community members\, human and nonhuman alike. LFS’
+ s core values are Justice\, Integrity\, Compassion\, Responsibility\, and 
+ Courage.\n\nPrice: Not supplied by this source\; check event details\n\nSc
+ hedule listed: Feb 25\, 2027 · 07:00 PM EST – 09:00 PM EST\n\nSchedule 
+ supplied by West Art\n\nTimes converted from America/New_York to UTC for c
+ alendar compatibility.\n\n\n\nRegistration: https://www.westartlanc.com/co
+ ncert/farm-sanctuary-benefit\n\nAdding this calendar item does not registe
+ r you. Check the original listing for changes\; imported events do not aut
+ omatically stay in sync.
+LOCATION:West Art\, City Hall
+URL:https://www.westartlanc.com/concert/farm-sanctuary-benefit
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

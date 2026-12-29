@@ -1,16 +1,16 @@
 {
-  "checked_at": 1797962667.21555,
+  "checked_at": 1798570389.58151,
   "events": [
     {
       "source": "Steel River Playhouse",
-      "source_id": "https://www.steelriver-playhouse.org/ miracle on 34th street",
-      "series": "https://www.steelriver-playhouse.org/ miracle on 34th street",
-      "title": "Miracle on 34th Street",
+      "source_id": "https://www.steelriver-playhouse.org/ disenchanted",
+      "series": "https://www.steelriver-playhouse.org/ disenchanted",
+      "title": "DISENCHANTED",
       "url": "https://www.steelriver-playhouse.org/",
-      "description": "Miracle on 34th Street: December 4th thru 20th",
+      "description": "DISENCHANTED: February 5th thru 21st",
       "categories": "",
-      "start": 1796360400,
-      "end": 1797829199,
+      "start": 1801803600,
+      "end": 1803272399,
       "location": "Steel River Playhouse",
       "price": "Not supplied by this source; check event details",
       "all_day": true,

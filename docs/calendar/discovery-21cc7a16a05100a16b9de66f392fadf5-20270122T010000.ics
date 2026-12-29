@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-21cc7a16a05100a16b9de66f392fadf5-20270122T010000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261229T184833Z
+LAST-MODIFIED:20261229T184833Z
+SEQUENCE:0
+DTSTART:20270122T010000Z
+DTEND:20270122T023000Z
+SUMMARY:West Art Presents: Comedy with Kerryn Feehan!
+DESCRIPTION:West Art is excited to host Kerryn Feehan! Feehan is a New York
+  City-based comedian whose credits include Netflix's Tires\, Comedy Centra
+ l\, truTV\, TLC\, SiriusXM\, Barstool Sports\, and the Slamdance Film Fest
+ ival\, along with countless podcasts she's appeared on purely as a favor! 
+ A regular on the NYC comedy scene\, Kerryn can often be found performing a
+ t The Stand. She's also the host of the wildly popular podcast OnlyFeehans
+  and creator of the YouTube cartoon series Kerryn Sucks. It's gonna be a w
+ ild night with plenty of laughs\, so grab your friends and join us!\n\nPri
+ ce: Not supplied by this source\; check event details\n\nSchedule listed: 
+ Jan 21\, 2027 · 08:00 PM EST – 09:30 PM EST\n\nSchedule supplied by Wes
+ t Art\n\nTimes converted from America/New_York to UTC for calendar compati
+ bility.\n\n\n\nRegistration: https://www.westartlanc.com/event/comedy-kerr
+ yn-feehan\n\nAdding this calendar item does not register you. Check the or
+ iginal listing for changes\; imported events do not automatically stay in 
+ sync.
+LOCATION:West Art\, Sanctuary
+URL:https://www.westartlanc.com/event/comedy-kerryn-feehan
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

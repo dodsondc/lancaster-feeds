@@ -1,0 +1,27 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-5b7e0a91b23a04b83e52515e27508efc-20270321T230000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20261229T184833Z
+LAST-MODIFIED:20261229T184833Z
+SEQUENCE:2
+DTSTART:20270321T230000Z
+DTEND:20270322T010000Z
+SUMMARY:Jazz Night in the Art Bar!
+DESCRIPTION:Join us for live jazz in the Art Bar! Hosted by Cory Paternoste
+ r and the Sunday Standard combo!\n\nPrice: Not supplied by this source\; c
+ heck event details\n\nSchedule listed: Mar 21\, 2027 · 07:00 PM EDT – 0
+ 9:00 PM EDT\n\nSchedule supplied by West Art\n\nTimes converted from Ameri
+ ca/New_York to UTC for calendar compatibility.\n\n\n\nRegistration: https:
+ //www.westartlanc.com/event/event_sunday-jazz\n\nAdding this calendar item
+  does not register you. Check the original listing for changes\; imported 
+ events do not automatically stay in sync.
+LOCATION:West Art\, Art Bar
+URL:https://www.westartlanc.com/event/event_sunday-jazz
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

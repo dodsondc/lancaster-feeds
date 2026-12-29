@@ -1,25 +1,6 @@
 {
-  "checked_at": 1797962333.12227,
+  "checked_at": 1798570113.24078,
   "events": [
-    {
-      "source": "Prima Theatre",
-      "source_id": "6a075788b9e0164b5be500e2",
-      "series": "https://www.primatheatre.org/events/illumination",
-      "title": "Illumination",
-      "url": "https://www.primatheatre.org/events/illumination",
-      "description": "Step into the glow, where candlelight, harmony, and the beauty of the holiday season surround you. This intimate experience returns newly imagined — beloved songs reborn in-the-round by radiant performers and rich live music. Every seat is wrapped in warmth and wonder, offering moments of peace and a welcome rise of joy in the midst of the season’s rush. Immerse yourself in this soul-stirring concert that reminds us of what still feels sacred and leaves you carrying a little more light with you. Get Tickets PERFORMERS Ariel \"A Kay A\" Blackwood Madison Paige Buck Christian Moody Jay Poff Korri Kay - Swing Joshua William Green - Swing/Director MUSICIANS Ellington Carthan - Piano Brad Barkdoll - Guitar Maximilian Jacobs - Violin Kathy Lubbers - Drums Isaac Se Young Um - Cello Subscribe to the 2026-2027 season now to secure the best seats and save over $80! Subscribe Check out the Prima Pours menu and BYOB options! Stay in the loop: Sign up for Prima emails and be the first to know when tickets drop!",
-      "categories": "",
-      "start": 1795221000,
-      "end": 1798052400,
-      "location": "Prima Theatre, 941 Wheatland Avenue, Lancaster, PA",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "poster": "https://images.squarespace-cdn.com/content/v1/669f978190c90f72984824b8/1778866135043-27P8VAWLR7AHWNEFU0VW/26_ILLUMINATION_PIANO_1920x1080.jpg",
-      "ticket_url": "https://prima.my.salesforce-sites.com/ticket/#/events/a0SVb000002h2NBMAY"
-    },
     {
       "source": "Prima Theatre",
       "source_id": "6a076c1d77270f7508a2fd81",
@@ -113,6 +94,25 @@
       "status": "CONFIRMED",
       "direct": true,
       "poster": "https://images.squarespace-cdn.com/content/v1/669f978190c90f72984824b8/1778868529171-4ESPODZXDKHNJ4Z1FKOQ/26_PlaywithaPlay_1920x1080.jpg"
+    },
+    {
+      "source": "Prima Theatre",
+      "source_id": "6a075788b9e0164b5be500e2",
+      "series": "https://www.primatheatre.org/events/illumination",
+      "title": "Illumination",
+      "url": "https://www.primatheatre.org/events/illumination",
+      "description": "Step into the glow, where candlelight, harmony, and the beauty of the holiday season surround you. This intimate experience returns newly imagined — beloved songs reborn in-the-round by radiant performers and rich live music. Every seat is wrapped in warmth and wonder, offering moments of peace and a welcome rise of joy in the midst of the season’s rush. Immerse yourself in this soul-stirring concert that reminds us of what still feels sacred and leaves you carrying a little more light with you. Get Tickets PERFORMERS Ariel \"A Kay A\" Blackwood Madison Paige Buck Christian Moody Jay Poff Korri Kay - Swing Joshua William Green - Swing/Director MUSICIANS Ellington Carthan - Piano Brad Barkdoll - Guitar Maximilian Jacobs - Violin Kathy Lubbers - Drums Isaac Se Young Um - Cello Subscribe to the 2026-2027 season now to secure the best seats and save over $80! Subscribe Check out the Prima Pours menu and BYOB options! Stay in the loop: Sign up for Prima emails and be the first to know when tickets drop!",
+      "categories": "",
+      "start": 1795221000,
+      "end": 1798052400,
+      "location": "Prima Theatre, 941 Wheatland Avenue, Lancaster, PA",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "poster": "https://images.squarespace-cdn.com/content/v1/669f978190c90f72984824b8/1778866135043-27P8VAWLR7AHWNEFU0VW/26_ILLUMINATION_PIANO_1920x1080.jpg",
+      "ticket_url": "https://prima.my.salesforce-sites.com/ticket/#/events/a0SVb000002h2NBMAY"
     },
     {
       "source": "Prima Theatre",

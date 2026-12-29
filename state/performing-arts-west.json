@@ -8969,6 +8969,360 @@
       "updated_at": 1798392477.74234,
       "sequence": 0,
       "signature": "{\"title\":\"Zarna Garg\",\"description\":\"Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/ zarna garg\",\"title\":\"Zarna Garg\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/\",\"description\":\"Zarna Garg 3/27/2027 7:00 PM pin iconHershey Theatre Tickets for Zarna Garg on 3/27/2027 Info about Zarna Garg on 3/27/2027\",\"categories\":\"\",\"start\":1806120000,\"end\":1806206399,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-03a002c10272978b51734bd9d44923fd": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off",
+      "series": "https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off",
+      "title": "Warren Miller’s 77th Film, Days Off",
+      "url": "https://www.westshoretheatre.org/tickets/#days",
+      "description": "Warren Miller’s 77th Film, Days Off Tuesday, January 5 7:00 p.m. 7:00 p.m. Tickets",
+      "categories": "",
+      "start": 1799125200,
+      "end": 1799211599,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-03a002c10272978b51734bd9d44923fd",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off",
+          "series": "https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off",
+          "title": "Warren Miller’s 77th Film, Days Off",
+          "url": "https://www.westshoretheatre.org/tickets/#days",
+          "description": "Warren Miller’s 77th Film, Days Off Tuesday, January 5 7:00 p.m. 7:00 p.m. Tickets",
+          "categories": "",
+          "start": 1799125200,
+          "end": 1799211599,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#days"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"Warren Miller’s 77th Film, Days Off\",\"description\":\"Warren Miller’s 77th Film, Days Off Tuesday, January 5 7:00 p.m. 7:00 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off\",\"series\":\"https://www.westshoretheatre.org/tickets/#days warren millers 77th film days off\",\"title\":\"Warren Miller’s 77th Film, Days Off\",\"url\":\"https://www.westshoretheatre.org/tickets/#days\",\"description\":\"Warren Miller’s 77th Film, Days Off Tuesday, January 5 7:00 p.m. 7:00 p.m. Tickets\",\"categories\":\"\",\"start\":1799125200,\"end\":1799211599,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#days\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-82eecfb9a58c8a116413798d3db65ae0": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film",
+      "series": "https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film",
+      "title": "Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film)",
+      "url": "https://www.westshoretheatre.org/tickets/#baz",
+      "description": "Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film) Fridayday, January 8 – Sunday, January 10 Tickets",
+      "categories": "",
+      "start": 1799384400,
+      "end": 1799643599,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-82eecfb9a58c8a116413798d3db65ae0",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film",
+          "series": "https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film",
+          "title": "Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film)",
+          "url": "https://www.westshoretheatre.org/tickets/#baz",
+          "description": "Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film) Fridayday, January 8 – Sunday, January 10 Tickets",
+          "categories": "",
+          "start": 1799384400,
+          "end": 1799643599,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#baz"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film)\",\"description\":\"Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film) Fridayday, January 8 – Sunday, January 10 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film\",\"series\":\"https://www.westshoretheatre.org/tickets/#baz baz luhrmanns epic elvis presley in concert film\",\"title\":\"Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film)\",\"url\":\"https://www.westshoretheatre.org/tickets/#baz\",\"description\":\"Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film) Fridayday, January 8 – Sunday, January 10 Tickets\",\"categories\":\"\",\"start\":1799384400,\"end\":1799643599,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#baz\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-f99b927b958fd780abb1350ad5c01673": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#odyssey the odyssey",
+      "series": "https://www.westshoretheatre.org/tickets/#odyssey the odyssey",
+      "title": "The Odyssey",
+      "url": "https://www.westshoretheatre.org/tickets/#odyssey",
+      "description": "The Odyssey Friday, January 15 – Thursday, January 21 Tickets",
+      "categories": "",
+      "start": 1799989200,
+      "end": 1800593999,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-f99b927b958fd780abb1350ad5c01673",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#odyssey the odyssey"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#odyssey the odyssey",
+          "series": "https://www.westshoretheatre.org/tickets/#odyssey the odyssey",
+          "title": "The Odyssey",
+          "url": "https://www.westshoretheatre.org/tickets/#odyssey",
+          "description": "The Odyssey Friday, January 15 – Thursday, January 21 Tickets",
+          "categories": "",
+          "start": 1799989200,
+          "end": 1800593999,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#odyssey"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"The Odyssey\",\"description\":\"The Odyssey Friday, January 15 – Thursday, January 21 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#odyssey the odyssey\",\"series\":\"https://www.westshoretheatre.org/tickets/#odyssey the odyssey\",\"title\":\"The Odyssey\",\"url\":\"https://www.westshoretheatre.org/tickets/#odyssey\",\"description\":\"The Odyssey Friday, January 15 – Thursday, January 21 Tickets\",\"categories\":\"\",\"start\":1799989200,\"end\":1800593999,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#odyssey\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-fdfc28805801efbe077fbc840177ed01": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#rocky i play rocky",
+      "series": "https://www.westshoretheatre.org/tickets/#rocky i play rocky",
+      "title": "I Play Rocky",
+      "url": "https://www.westshoretheatre.org/tickets/#rocky",
+      "description": "I Play Rocky Friday, January 22 – Thursday, January 28 Tickets",
+      "categories": "",
+      "start": 1800594000,
+      "end": 1801198799,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-fdfc28805801efbe077fbc840177ed01",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#rocky i play rocky"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#rocky i play rocky",
+          "series": "https://www.westshoretheatre.org/tickets/#rocky i play rocky",
+          "title": "I Play Rocky",
+          "url": "https://www.westshoretheatre.org/tickets/#rocky",
+          "description": "I Play Rocky Friday, January 22 – Thursday, January 28 Tickets",
+          "categories": "",
+          "start": 1800594000,
+          "end": 1801198799,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#rocky"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"I Play Rocky\",\"description\":\"I Play Rocky Friday, January 22 – Thursday, January 28 Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#rocky i play rocky\",\"series\":\"https://www.westshoretheatre.org/tickets/#rocky i play rocky\",\"title\":\"I Play Rocky\",\"url\":\"https://www.westshoretheatre.org/tickets/#rocky\",\"description\":\"I Play Rocky Friday, January 22 – Thursday, January 28 Tickets\",\"categories\":\"\",\"start\":1800594000,\"end\":1801198799,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#rocky\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-ae51acf3b6d07188a60800ed67d4e5aa": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends",
+      "series": "https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends",
+      "title": "An Olde Towne Evening with Shea Quinn & Friends",
+      "url": "https://www.westshoretheatre.org/tickets/#shea",
+      "description": "An Olde Towne Evening with Shea Quinn & Friends Friday, January 29 7 p.m. 7 p.m. Tickets",
+      "categories": "",
+      "start": 1801198800,
+      "end": 1801285199,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-ae51acf3b6d07188a60800ed67d4e5aa",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends",
+          "series": "https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends",
+          "title": "An Olde Towne Evening with Shea Quinn & Friends",
+          "url": "https://www.westshoretheatre.org/tickets/#shea",
+          "description": "An Olde Towne Evening with Shea Quinn & Friends Friday, January 29 7 p.m. 7 p.m. Tickets",
+          "categories": "",
+          "start": 1801198800,
+          "end": 1801285199,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#shea"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"An Olde Towne Evening with Shea Quinn & Friends\",\"description\":\"An Olde Towne Evening with Shea Quinn & Friends Friday, January 29 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends\",\"series\":\"https://www.westshoretheatre.org/tickets/#shea an olde towne evening with shea quinn friends\",\"title\":\"An Olde Towne Evening with Shea Quinn & Friends\",\"url\":\"https://www.westshoretheatre.org/tickets/#shea\",\"description\":\"An Olde Towne Evening with Shea Quinn & Friends Friday, January 29 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1801198800,\"end\":1801285199,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#shea\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-d79e2cfefdac4343265504a69244060f": {
+      "source": "West Shore Theatre",
+      "source_id": "https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute",
+      "series": "https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute",
+      "title": "Class Act featuring Rita with Magnificent Men Tribute",
+      "url": "https://www.westshoretheatre.org/tickets/#class",
+      "description": "Class Act featuring Rita with Magnificent Men Tribute Saturday, January 30 7 p.m. 7 p.m. Tickets",
+      "categories": "",
+      "start": 1801285200,
+      "end": 1801371599,
+      "location": "West Shore Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: West Shore Theatre",
+      "venue_key": "west shore theatre",
+      "arts_organization": "West Shore Theatre",
+      "covered_company": false,
+      "id": "discovery-d79e2cfefdac4343265504a69244060f",
+      "member_keys": [
+        "West Shore Theatre|https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "West Shore Theatre",
+          "source_id": "https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute",
+          "series": "https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute",
+          "title": "Class Act featuring Rita with Magnificent Men Tribute",
+          "url": "https://www.westshoretheatre.org/tickets/#class",
+          "description": "Class Act featuring Rita with Magnificent Men Tribute Saturday, January 30 7 p.m. 7 p.m. Tickets",
+          "categories": "",
+          "start": 1801285200,
+          "end": 1801371599,
+          "location": "West Shore Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: West Shore Theatre",
+          "venue_key": "west shore theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "West Shore Theatre",
+          "url": "https://www.westshoretheatre.org/tickets/#class"
+        }
+      ],
+      "first_seen": 1798570389.58151,
+      "updated_at": 1798570389.58151,
+      "sequence": 0,
+      "signature": "{\"title\":\"Class Act featuring Rita with Magnificent Men Tribute\",\"description\":\"Class Act featuring Rita with Magnificent Men Tribute Saturday, January 30 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute\",\"series\":\"https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute\",\"title\":\"Class Act featuring Rita with Magnificent Men Tribute\",\"url\":\"https://www.westshoretheatre.org/tickets/#class\",\"description\":\"Class Act featuring Rita with Magnificent Men Tribute Saturday, January 30 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1801285200,\"end\":1801371599,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#class\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

@@ -1,24 +1,6 @@
 {
-  "checked_at": 1797962667.21555,
+  "checked_at": 1798570389.58151,
   "events": [
-    {
-      "source": "Hershey Theatre",
-      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/cirque-dreams-holidaze/ cirque dreams holidaze",
-      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/cirque-dreams-holidaze/ cirque dreams holidaze",
-      "title": "Cirque Dreams Holidaze",
-      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/cirque-dreams-holidaze/",
-      "description": "Cirque Dreams Holidaze 12/22/2026 7:30 PM pin iconHershey Theatre Tickets for Cirque Dreams Holidaze on 12/22/2026 Info about Cirque Dreams Holidaze on 12/22/2026",
-      "categories": "",
-      "start": 1797915600,
-      "end": 1798001999,
-      "location": "Hershey Theatre",
-      "price": "Not supplied by this source; check event details",
-      "all_day": true,
-      "end_known": true,
-      "status": "CONFIRMED",
-      "direct": true,
-      "arts_role": "venue"
-    },
     {
       "source": "Hershey Theatre",
       "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/colin-mochrie-and-brad-sherwood/ colin mochrie brad sherwood",
