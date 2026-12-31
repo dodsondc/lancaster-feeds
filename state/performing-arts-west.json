@@ -9323,6 +9323,65 @@
       "updated_at": 1798570389.58151,
       "sequence": 0,
       "signature": "{\"title\":\"Class Act featuring Rita with Magnificent Men Tribute\",\"description\":\"Class Act featuring Rita with Magnificent Men Tribute Saturday, January 30 7 p.m. 7 p.m. Tickets\",\"occurrences\":[{\"source\":\"West Shore Theatre\",\"source_id\":\"https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute\",\"series\":\"https://www.westshoretheatre.org/tickets/#class class act featuring rita with magnificent men tribute\",\"title\":\"Class Act featuring Rita with Magnificent Men Tribute\",\"url\":\"https://www.westshoretheatre.org/tickets/#class\",\"description\":\"Class Act featuring Rita with Magnificent Men Tribute Saturday, January 30 7 p.m. 7 p.m. Tickets\",\"categories\":\"\",\"start\":1801285200,\"end\":1801371599,\"location\":\"West Shore Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: West Shore Theatre\",\"venue_key\":\"west shore theatre\"}],\"sources\":[{\"name\":\"West Shore Theatre\",\"url\":\"https://www.westshoretheatre.org/tickets/#class\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-6e41e8ce3102f490888b0f16e3f16a27": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live",
+      "title": "The Wild Kratts Live!",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/",
+      "description": "The Wild Kratts Live! 3/31/2027 6:30 PM pin iconHershey Theatre Tickets for The Wild Kratts Live! on 3/31/2027 Info about The Wild Kratts Live! on 3/31/2027",
+      "categories": "",
+      "start": 1806465600,
+      "end": 1806551999,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-6e41e8ce3102f490888b0f16e3f16a27",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live"
+      ],
+      "kind": "Events",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live",
+          "title": "The Wild Kratts Live!",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/",
+          "description": "The Wild Kratts Live! 3/31/2027 6:30 PM pin iconHershey Theatre Tickets for The Wild Kratts Live! on 3/31/2027 Info about The Wild Kratts Live! on 3/31/2027",
+          "categories": "",
+          "start": 1806465600,
+          "end": 1806551999,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/"
+        }
+      ],
+      "first_seen": 1798742787.11262,
+      "updated_at": 1798742787.11262,
+      "sequence": 0,
+      "signature": "{\"title\":\"The Wild Kratts Live!\",\"description\":\"The Wild Kratts Live! 3/31/2027 6:30 PM pin iconHershey Theatre Tickets for The Wild Kratts Live! on 3/31/2027 Info about The Wild Kratts Live! on 3/31/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live\",\"title\":\"The Wild Kratts Live!\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/\",\"description\":\"The Wild Kratts Live! 3/31/2027 6:30 PM pin iconHershey Theatre Tickets for The Wild Kratts Live! on 3/31/2027 Info about The Wild Kratts Live! on 3/31/2027\",\"categories\":\"\",\"start\":1806465600,\"end\":1806551999,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

@@ -2581,13 +2581,13 @@
     },
     "discovery-b08fbc14632d9bb26db5f48d61e56763": {
       "source": "Uptown! Knauer Performing Arts Center",
-      "source_id": "https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos",
-      "series": "https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos",
+      "source_id": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos",
+      "series": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos",
       "title": "Dueling Pianos",
-      "url": "https://uptownwestchester.org/pf/duelingpianosdecember",
-      "description": "With The Philly Keys Live Music December 30 @ 7:30 PM",
+      "url": "https://uptownwestchester.org/pf/duelingpianosfebruary/%20",
+      "description": "With The Philly Keys Live Music February 24 @ 7:30 PM",
       "categories": "",
-      "start": 1798606800,
+      "start": 1800421200,
       "end": 1805947199,
       "location": "Uptown! Knauer Performing Arts Center",
       "price": "Not supplied by this source; check event details",
@@ -2602,33 +2602,13 @@
       "covered_company": false,
       "id": "discovery-b08fbc14632d9bb26db5f48d61e56763",
       "member_keys": [
-        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos",
         "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos",
         "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos",
-        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos"
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos",
+        "Uptown! Knauer Performing Arts Center|https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos"
       ],
       "kind": "Engagements",
       "occurrences": [
-        {
-          "source": "Uptown! Knauer Performing Arts Center",
-          "source_id": "https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos",
-          "series": "https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos",
-          "title": "Dueling Pianos",
-          "url": "https://uptownwestchester.org/pf/duelingpianosdecember",
-          "description": "With The Philly Keys Live Music December 30 @ 7:30 PM",
-          "categories": "",
-          "start": 1798606800,
-          "end": 1798693199,
-          "location": "Uptown! Knauer Performing Arts Center",
-          "price": "Not supplied by this source; check event details",
-          "all_day": true,
-          "end_known": true,
-          "status": "CONFIRMED",
-          "direct": true,
-          "arts_role": "venue",
-          "interest": "Selected direct source: Uptown! Knauer Performing Arts Center",
-          "venue_key": "uptown knauer performing arts center"
-        },
         {
           "source": "Uptown! Knauer Performing Arts Center",
           "source_id": "https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos",
@@ -2693,10 +2673,6 @@
       "sources": [
         {
           "name": "Uptown! Knauer Performing Arts Center",
-          "url": "https://uptownwestchester.org/pf/duelingpianosdecember"
-        },
-        {
-          "name": "Uptown! Knauer Performing Arts Center",
           "url": "https://uptownwestchester.org/pf/duelingpianosjanuary/"
         },
         {
@@ -2709,9 +2685,9 @@
         }
       ],
       "first_seen": 1795992680.99287,
-      "updated_at": 1798570389.58151,
-      "sequence": 2,
-      "signature": "{\"title\":\"Dueling Pianos\",\"description\":\"With The Philly Keys Live Music December 30 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosdecember dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosdecember\",\"description\":\"With The Philly Keys Live Music December 30 @ 7:30 PM\",\"categories\":\"\",\"start\":1798606800,\"end\":1798693199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/\",\"description\":\"With The Philly Keys Live Music January 20 @ 7:30 PM\",\"categories\":\"\",\"start\":1800421200,\"end\":1800507599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20\",\"description\":\"With The Philly Keys Live Music February 24 @ 7:30 PM\",\"categories\":\"\",\"start\":1803445200,\"end\":1803531599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosmarch/\",\"description\":\"With The Philly Keys Live Music March 24 @ 7:30 PM\",\"categories\":\"\",\"start\":1805860800,\"end\":1805947199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosdecember\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosmarch/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+      "updated_at": 1798742787.11262,
+      "sequence": 3,
+      "signature": "{\"title\":\"Dueling Pianos\",\"description\":\"With The Philly Keys Live Music February 24 @ 7:30 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/ dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/\",\"description\":\"With The Philly Keys Live Music January 20 @ 7:30 PM\",\"categories\":\"\",\"start\":1800421200,\"end\":1800507599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20 dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20\",\"description\":\"With The Philly Keys Live Music February 24 @ 7:30 PM\",\"categories\":\"\",\"start\":1803445200,\"end\":1803531599,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"},{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos\",\"series\":\"https://uptownwestchester.org/pf/duelingpianosmarch/ dueling pianos\",\"title\":\"Dueling Pianos\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosmarch/\",\"description\":\"With The Philly Keys Live Music March 24 @ 7:30 PM\",\"categories\":\"\",\"start\":1805860800,\"end\":1805947199,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosjanuary/\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosfebruary/%20\"},{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/duelingpianosmarch/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     },
     "discovery-9445c09db2c940955a7f1fc00d7c7204": {
       "source": "Uptown! Knauer Performing Arts Center",
