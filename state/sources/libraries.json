@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798742547.89743,
+  "checked_at": 1798829512.85768,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -19,52 +19,6 @@
         "Everyone"
       ],
       "program_types": [],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "187758",
-      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
-      "title": "PA 211 Resource Table",
-      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm First Thursday: 9am-3:30pm",
-      "categories": "Community",
-      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-187758",
-      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
-      "price": "Not supplied by this calendar; check event details",
-      "start": 1798725600,
-      "end": 1798747200,
-      "all_day": false,
-      "status": "CONFIRMED",
-      "age_groups": [
-        "Everyone"
-      ],
-      "program_types": [
-        "Community"
-      ],
-      "branch": "Lancaster"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "179918",
-      "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
-      "title": "Midday Mahjong",
-      "description": "🀄️✨Join us for an afternoon of strategy, skill, and socializing! 🀄️✨ Can't make it to our morning session? Pull up a chair for an afternoon of Mahjong fun! Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event This program is for adults aged +18",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/midday-mahjong-179918",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1798740000,
-      "end": 1798750800,
-      "all_day": false,
-      "status": "CANCELLED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
       "branch": "Manheim Township"
     },
     {
@@ -4928,6 +4882,101 @@
         "Gaming"
       ],
       "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217199",
+      "series": "https://calendar.lancasterlibraries.org/series/pa-211-resource-table-lancaster",
+      "title": "PA 211 Resource Table",
+      "description": "PA 211 staff will provide easily accessible walk-up assistance in the library's front lobby. Assistance includes information and referrals for a broad range of services: childcare, after-school programs, food banks, elder care, basic needs, health services, and more. PA 211 staff can also provide housing and homelessness intake screenings for residents of Berks and Lancaster counties. Monday, Wednesday, Thursday: 9am-5pm 1st Thursdays: 9am-3:30pm Health Literacy",
+      "categories": "Community",
+      "url": "https://calendar.lancasterlibraries.org/event/pa-211-resource-table-217199",
+      "location": "Lancaster Library, LPL Lobby, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1806584400,
+      "end": 1806607800,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Everyone"
+      ],
+      "program_types": [
+        "Community"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213702",
+      "series": "https://calendar.lancasterlibraries.org/series/midday-mahjong-manheim-township",
+      "title": "Midday Mahjong",
+      "description": "🀄️✨Join us for an afternoon of strategy, skill, and socializing! 🀄️✨ Can't make it to our morning or evening session? Pull up a chair for an afternoon of Mahjong fun! Note: This is a self-directed community group. While no formal instructor is provided, players of all levels are welcome to learn from one another. What to Bring: Sets and racks (at least one per four players) Your current 2026 National Mah Jongg League card A friendly, patient attitude! Community Guidelines Be Welcoming: We all started as beginners! Please be patient with those still learning to play The \"Rule of Five\": If a fifth player joins your table, we suggest the \"East Sits Out\" rotation—the player in the East position rotates out for one hand so everyone gets to play Fair Play: Tables are available on a first-come, first-served basis Please keep talk inclusive and the atmosphere kind Registration is Required for this event This program is for adults aged +18",
+      "categories": "Community, Gaming",
+      "url": "https://calendar.lancasterlibraries.org/event/midday-mahjong-213702",
+      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Free",
+      "start": 1806598800,
+      "end": 1806609600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Community",
+        "Gaming"
+      ],
+      "branch": "Manheim Township"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "217032",
+      "series": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217032",
+      "title": "LCCL After School Alliance",
+      "description": "Lancaster County Chooses Love is partnering with the Lancaster Public Library to provide a safe and supportive space for LGBTQIA+ individuals and their families during drop-in office hours. During these informal office hours, an advi",
+      "categories": "Community, Health & Wellness",
+      "url": "https://calendar.lancasterlibraries.org/event/lccl-after-school-alliance-217032",
+      "location": "Lancaster Library",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1806552000,
+      "end": 1806638399,
+      "all_day": true,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Children",
+        "Tweens",
+        "Teens",
+        "Adults"
+      ],
+      "program_types": [
+        "Community",
+        "Health & Wellness"
+      ],
+      "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "204697",
+      "series": "https://calendar.lancasterlibraries.org/series/the-neverland-book-club-lancaster",
+      "title": "The Neverland Book Club",
+      "description": "The book club where our reading tastes never grow up! Every month, we'll discuss one middle-grade or young adult book. Here are just a few of the reasons to join: - Short books (easier to read before book club!) - Revisiting nostalgic stories or finding new favorites - Discussing meaningful topics and themes (you might be surprised by how deep children's literature can get!) Registration is encouraged, but walk-ins are welcome! Reading List: January 7: Bridge to Terabithia by Katherine Paterson February 4: Roll of Thunder, Hear My Cry by Mildred D. Taylor March 4: Redwall by Brian Jacques April 1: Speak by Laurie Halse Anderson May 6: The Outsiders by S. E. Hinton June 3: Matilda by Roald Dahl July 1: Holes by Louis Sachar August 5: Looking for Alaska by John Green September 2: A Wrinkle in Time by Madeleine L'Engle October 7: The Giver by Lois Lowry November 4: The Secret Garden by Frances Hodgson Burnett December 2: Charlotte's Web by E. B. White This is a book club for adults (ages 18+) to discuss children's books. For a list of children's programs at LPL, please check our events calendar. Basic Literacy",
+      "categories": "Book Club",
+      "url": "https://calendar.lancasterlibraries.org/event/neverland-book-club-204697",
+      "location": "Lancaster Library, LPL Board Room, 151 North Queen Street, Lancaster, PA, 17603",
+      "price": "Free",
+      "start": 1806616800,
+      "end": 1806622200,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Book Club"
+      ],
+      "branch": "Lancaster"
     }
   ],
   "scheduled": false

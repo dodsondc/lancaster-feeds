@@ -9382,6 +9382,124 @@
       "updated_at": 1798742787.11262,
       "sequence": 0,
       "signature": "{\"title\":\"The Wild Kratts Live!\",\"description\":\"The Wild Kratts Live! 3/31/2027 6:30 PM pin iconHershey Theatre Tickets for The Wild Kratts Live! on 3/31/2027 Info about The Wild Kratts Live! on 3/31/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/ the wild kratts live\",\"title\":\"The Wild Kratts Live!\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/\",\"description\":\"The Wild Kratts Live! 3/31/2027 6:30 PM pin iconHershey Theatre Tickets for The Wild Kratts Live! on 3/31/2027 Info about The Wild Kratts Live! on 3/31/2027\",\"categories\":\"\",\"start\":1806465600,\"end\":1806551999,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-0bca9aa9dbef8e74068261d21ddd6c4e": {
+      "source": "Hershey Theatre",
+      "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson",
+      "series": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson",
+      "title": "Taylor Tomlinson",
+      "url": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/",
+      "description": "Taylor Tomlinson 4/1/2027 - 4/2/2027 7:00 PM pin iconHershey Theatre Tickets for Taylor Tomlinson on 4/1/2027 Info about Taylor Tomlinson on 4/1-2/2027",
+      "categories": "",
+      "start": 1806552000,
+      "end": 1806724799,
+      "location": "Hershey Theatre",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: Hershey Theatre",
+      "venue_key": "hershey theatre",
+      "arts_organization": "Hershey Theatre",
+      "covered_company": false,
+      "id": "discovery-0bca9aa9dbef8e74068261d21ddd6c4e",
+      "member_keys": [
+        "Hershey Theatre|https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "Hershey Theatre",
+          "source_id": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson",
+          "series": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson",
+          "title": "Taylor Tomlinson",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/",
+          "description": "Taylor Tomlinson 4/1/2027 - 4/2/2027 7:00 PM pin iconHershey Theatre Tickets for Taylor Tomlinson on 4/1/2027 Info about Taylor Tomlinson on 4/1-2/2027",
+          "categories": "",
+          "start": 1806552000,
+          "end": 1806724799,
+          "location": "Hershey Theatre",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: Hershey Theatre",
+          "venue_key": "hershey theatre"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Hershey Theatre",
+          "url": "https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/"
+        }
+      ],
+      "first_seen": 1798829706.20906,
+      "updated_at": 1798829706.20906,
+      "sequence": 0,
+      "signature": "{\"title\":\"Taylor Tomlinson\",\"description\":\"Taylor Tomlinson 4/1/2027 - 4/2/2027 7:00 PM pin iconHershey Theatre Tickets for Taylor Tomlinson on 4/1/2027 Info about Taylor Tomlinson on 4/1-2/2027\",\"occurrences\":[{\"source\":\"Hershey Theatre\",\"source_id\":\"https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson\",\"series\":\"https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/ taylor tomlinson\",\"title\":\"Taylor Tomlinson\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/\",\"description\":\"Taylor Tomlinson 4/1/2027 - 4/2/2027 7:00 PM pin iconHershey Theatre Tickets for Taylor Tomlinson on 4/1/2027 Info about Taylor Tomlinson on 4/1-2/2027\",\"categories\":\"\",\"start\":1806552000,\"end\":1806724799,\"location\":\"Hershey Theatre\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Hershey Theatre\",\"venue_key\":\"hershey theatre\"}],\"sources\":[{\"name\":\"Hershey Theatre\",\"url\":\"https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-897154fd17688a8a58d1703b0ec8bfe0": {
+      "source": "GIANT Center",
+      "source_id": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero",
+      "series": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero",
+      "title": "Disney On Ice presents Find Your Hero",
+      "url": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/",
+      "description": "Disney On Ice presents Find Your Hero 4/1/2027 - 4/4/2027 Times Vary pin iconGIANT Center Tickets for Disney On Ice presents Find Your Hero on 4/1/2027 Info about Disney On Ice presents Find Your Hero on 4/1-4/2027",
+      "categories": "",
+      "start": 1806552000,
+      "end": 1806897599,
+      "location": "GIANT Center",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "interest": "Selected direct source: GIANT Center",
+      "venue_key": "giant center",
+      "arts_organization": "GIANT Center",
+      "covered_company": false,
+      "id": "discovery-897154fd17688a8a58d1703b0ec8bfe0",
+      "member_keys": [
+        "GIANT Center|https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "GIANT Center",
+          "source_id": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero",
+          "series": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero",
+          "title": "Disney On Ice presents Find Your Hero",
+          "url": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/",
+          "description": "Disney On Ice presents Find Your Hero 4/1/2027 - 4/4/2027 Times Vary pin iconGIANT Center Tickets for Disney On Ice presents Find Your Hero on 4/1/2027 Info about Disney On Ice presents Find Your Hero on 4/1-4/2027",
+          "categories": "",
+          "start": 1806552000,
+          "end": 1806897599,
+          "location": "GIANT Center",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "interest": "Selected direct source: GIANT Center",
+          "venue_key": "giant center"
+        }
+      ],
+      "sources": [
+        {
+          "name": "GIANT Center",
+          "url": "https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/"
+        }
+      ],
+      "first_seen": 1798829706.20906,
+      "updated_at": 1798829706.20906,
+      "sequence": 0,
+      "signature": "{\"title\":\"Disney On Ice presents Find Your Hero\",\"description\":\"Disney On Ice presents Find Your Hero 4/1/2027 - 4/4/2027 Times Vary pin iconGIANT Center Tickets for Disney On Ice presents Find Your Hero on 4/1/2027 Info about Disney On Ice presents Find Your Hero on 4/1-4/2027\",\"occurrences\":[{\"source\":\"GIANT Center\",\"source_id\":\"https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero\",\"series\":\"https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/ disney on ice presents find your hero\",\"title\":\"Disney On Ice presents Find Your Hero\",\"url\":\"https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/\",\"description\":\"Disney On Ice presents Find Your Hero 4/1/2027 - 4/4/2027 Times Vary pin iconGIANT Center Tickets for Disney On Ice presents Find Your Hero on 4/1/2027 Info about Disney On Ice presents Find Your Hero on 4/1-4/2027\",\"categories\":\"\",\"start\":1806552000,\"end\":1806897599,\"location\":\"GIANT Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: GIANT Center\",\"venue_key\":\"giant center\"}],\"sources\":[{\"name\":\"GIANT Center\",\"url\":\"https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

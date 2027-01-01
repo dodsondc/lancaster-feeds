@@ -9,7 +9,7 @@
       <title>🎭 Performing Arts Season Grid</title>
       <link>https://dodsondc.github.io/lancaster-feeds/performing-arts-west/seasons.html</link>
       <guid isPermaLink="false">lancaster:performing-arts-west-season-grid</guid>
-      <pubDate>Thu, 31 Dec 2026 18:46:27 +0000</pubDate>
+      <pubDate>Fri, 01 Jan 2027 18:55:06 +0000</pubDate>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
 <div>
   <p>
@@ -33,19 +33,6 @@
         </tr>
       </thead>
       <tbody>
-        <tr>
-          <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">December 2026</th>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-          <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;"/>
-        </tr>
         <tr>
           <th scope="row" style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">January 2027</th>
           <td style="border:1px solid; padding:0.4em; vertical-align:top; min-width:8em;">
@@ -497,10 +484,56 @@
 ]]></description>
     </item>
     <item>
+      <title>Apr 01, 2027 to Apr 04, 2027 — 📍 GIANT Center · Disney On Ice presents Find Your Hero</title>
+      <link>https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/</link>
+      <guid isPermaLink="false">lancaster:discovery-897154fd17688a8a58d1703b0ec8bfe0</guid>
+      <pubDate>Fri, 01 Jan 2027 03:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Apr 01, 2027 to Apr 04, 2027</p>
+  <p>Location: GIANT Center</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Disney On Ice presents Find Your Hero 4/1/2027 - 4/4/2027 Times Vary pin iconGIANT Center Tickets for Disney On Ice presents Find Your Hero on 4/1/2027 Info about Disney On Ice presents Find Your Hero on 4/1-4/2027</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Apr 01, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/giant-center/events/disney-on-ice-presents-find-your-hero/">Details: GIANT Center</a>
+  </p>
+  <p>Matched interests: Selected direct source: GIANT Center</p>
+  <p>First detected: Jan 01, 2027 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
+      <title>Apr 01, 2027 to Apr 02, 2027 — 📍 Hershey Theatre · Taylor Tomlinson</title>
+      <link>https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/</link>
+      <guid isPermaLink="false">lancaster:discovery-0bca9aa9dbef8e74068261d21ddd6c4e</guid>
+      <pubDate>Wed, 30 Dec 2026 03:59:59 +0000</pubDate>
+      <category>Engagements</category>
+      <category>Presenting Venue</category>
+      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
+<div>
+  <p>Engagements: Apr 01, 2027 to Apr 02, 2027</p>
+  <p>Location: Hershey Theatre</p>
+  <p>Price: Not supplied by this source; check event details</p>
+  <p>Taylor Tomlinson 4/1/2027 - 4/2/2027 7:00 PM pin iconHershey Theatre Tickets for Taylor Tomlinson on 4/1/2027 Info about Taylor Tomlinson on 4/1-2/2027</p>
+  <p>This is an advertised run or a group of repeated dates, not a continuous activity. The range may be clipped to the discovery window. Check the source for the complete performance schedule.</p>
+  <p>Apr 01, 2027 — date listed; check opening/performance times</p>
+  <p>
+    <a href="https://www.hersheyentertainment.com/hershey-theatre/events/taylor-tomlinson/">Details: Hershey Theatre</a>
+  </p>
+  <p>Matched interests: Selected direct source: Hershey Theatre</p>
+  <p>First detected: Jan 01, 2027 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
+</div>
+]]></description>
+    </item>
+    <item>
       <title>Mar 31, 2027 — 📍 Hershey Theatre · The Wild Kratts Live!</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/the-wild-kratts-live/</link>
       <guid isPermaLink="false">lancaster:discovery-6e41e8ce3102f490888b0f16e3f16a27</guid>
-      <pubDate>Wed, 30 Dec 2026 03:59:59 +0000</pubDate>
+      <pubDate>Mon, 28 Dec 2026 03:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -522,7 +555,7 @@
       <title>Mar 27, 2027 — 📍 Hershey Theatre · Zarna Garg</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/zarna-garg/</link>
       <guid isPermaLink="false">lancaster:discovery-dd303a2b25fd09899438c677aafbfd42</guid>
-      <pubDate>Sat, 26 Dec 2026 03:59:59 +0000</pubDate>
+      <pubDate>Thu, 24 Dec 2026 03:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -544,7 +577,7 @@
       <title>Mar 27, 2027 — 📍 Appell Center · CAPLIVE: GAELIC STORM – Another Night at P.J. Murphy’s</title>
       <link>https://appellcenter.org/show/caplive-gaelic-storm-another-night-at-p-j-murphys/</link>
       <guid isPermaLink="false">lancaster:discovery-a8fe92522febfa47bc94627c35101f17</guid>
-      <pubDate>Fri, 25 Dec 2026 23:30:00 +0000</pubDate>
+      <pubDate>Wed, 23 Dec 2026 23:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -569,7 +602,7 @@
       <title>Mar 26, 2027 — 📍 Appell Center · DISENCHANTED! The Hit Musical Comedy</title>
       <link>https://appellcenter.org/show/disenchanted/</link>
       <guid isPermaLink="false">lancaster:discovery-934a5dc5ac2183a18fd9595af5a16695</guid>
-      <pubDate>Thu, 24 Dec 2026 23:30:00 +0000</pubDate>
+      <pubDate>Tue, 22 Dec 2026 23:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -594,7 +627,7 @@
       <title>Jan 24, 2027 to Mar 21, 2027 — 📍 Appell Center · IMPROV JAM</title>
       <link>https://appellcenter.org/show/improv-jam-3/</link>
       <guid isPermaLink="false">lancaster:discovery-14b9c79b2946e62e79cfa54c19f75fe2</guid>
-      <pubDate>Sat, 19 Dec 2026 19:00:00 +0000</pubDate>
+      <pubDate>Thu, 17 Dec 2026 19:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -623,7 +656,7 @@
       <title>Mar 20, 2027 — 📍 Appell Center · CAPLIVE: LOW CUT CONNIE (SOLO)</title>
       <link>https://appellcenter.org/show/caplive-low-cut-connie-solo/</link>
       <guid isPermaLink="false">lancaster:discovery-f5b9260297d3d18e9ecaf8f888f3c7ac</guid>
-      <pubDate>Fri, 18 Dec 2026 23:30:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -648,7 +681,7 @@
       <title>Mar 20, 2027 — 📍 Appell Center · HAVANA NIGHT with LUIS SANTIAGO</title>
       <link>https://appellcenter.org/show/havana-night-with-luis-santiago/</link>
       <guid isPermaLink="false">lancaster:discovery-34de4710c89d2a7ddce79cbe08276e69</guid>
-      <pubDate>Fri, 18 Dec 2026 23:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 23:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -673,7 +706,7 @@
       <title>Mar 20, 2027 — 📍 Appell Center · BILLY GOATS GRUFF AND OTHER TALES</title>
       <link>https://appellcenter.org/show/billy-goats-gruff-and-other-tales/</link>
       <guid isPermaLink="false">lancaster:discovery-1bf5c20d648336326c2ea392730c9ee3</guid>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <pubDate>Wed, 16 Dec 2026 15:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -698,7 +731,7 @@
       <title>Mar 18, 2027 — 📍 Hershey Theatre · Theresa Caputo</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/theresa-caputo/</link>
       <guid isPermaLink="false">lancaster:discovery-836b016a65be82743e91be33615f658a</guid>
-      <pubDate>Thu, 17 Dec 2026 03:59:59 +0000</pubDate>
+      <pubDate>Tue, 15 Dec 2026 03:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -720,7 +753,7 @@
       <title>Mar 16, 2027 — 📍 Hershey Theatre · The Rock Orchestra by Candlelight</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/the-rock-orchestra-by-candlelight/</link>
       <guid isPermaLink="false">lancaster:discovery-73473dce9ab62dd68d096ce51e4211a2</guid>
-      <pubDate>Tue, 15 Dec 2026 03:59:59 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 03:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -742,7 +775,7 @@
       <title>Mar 15, 2027 — 📍 Hershey Theatre · Dark Star Orchestra</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/dark-star-orchestra/</link>
       <guid isPermaLink="false">lancaster:discovery-4e74875029b4793101c9310c5c417932</guid>
-      <pubDate>Mon, 14 Dec 2026 03:59:59 +0000</pubDate>
+      <pubDate>Sat, 12 Dec 2026 03:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -764,7 +797,7 @@
       <title>Mar 14, 2027 — 📍 Hershey Theatre · Sonic Live in Concert</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/sonic-live-in-concert/</link>
       <guid isPermaLink="false">lancaster:discovery-0666230cff9257598b0c215215f4e331</guid>
-      <pubDate>Sun, 13 Dec 2026 03:59:59 +0000</pubDate>
+      <pubDate>Fri, 11 Dec 2026 03:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -786,7 +819,7 @@
       <title>Jan 14, 2027 to Mar 11, 2027 — 📍 Appell Center · THE OUTLET: MUSIC &amp; POETRY OPEN MIC plus WRITING WORKSHOP</title>
       <link>https://appellcenter.org/show/the-outlet-plus-writing-workshop-jan-14/</link>
       <guid isPermaLink="false">lancaster:discovery-cdc624545998f379e8c592d0fbc86651</guid>
-      <pubDate>Wed, 09 Dec 2026 23:45:00 +0000</pubDate>
+      <pubDate>Mon, 07 Dec 2026 23:45:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -815,7 +848,7 @@
       <title>Mar 06, 2027 — 📍 Hershey Theatre · Jay Leno</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/jay-leno/</link>
       <guid isPermaLink="false">lancaster:discovery-a9f0754c826f8590e0bf52113a2d82e5</guid>
-      <pubDate>Sat, 05 Dec 2026 04:59:59 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -837,7 +870,7 @@
       <title>Mar 06, 2027 — 📍 Appell Center · CAPLIVE: THE SECRET SISTERS</title>
       <link>https://appellcenter.org/show/caplive-the-secret-sisters/</link>
       <guid isPermaLink="false">lancaster:discovery-175ee71542d6a54b5b44397dbe322dee</guid>
-      <pubDate>Sat, 05 Dec 2026 00:30:00 +0000</pubDate>
+      <pubDate>Thu, 03 Dec 2026 00:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -862,7 +895,7 @@
       <title>Jan 16, 2027 to Mar 06, 2027 — 📍 Appell Center · TOT ROCK</title>
       <link>https://appellcenter.org/show/tot-rock-2/</link>
       <guid isPermaLink="false">lancaster:discovery-9744a4c4d7f448db4081a868d262c448</guid>
-      <pubDate>Fri, 04 Dec 2026 15:00:00 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 15:00:00 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -900,7 +933,7 @@
       <title>Mar 05, 2027 — 📍 GIANT Center · Breaking Benjamin</title>
       <link>https://www.hersheyentertainment.com/giant-center/events/breaking-benjamin/</link>
       <guid isPermaLink="false">lancaster:discovery-b83b2c669c8483f6738b70f782f24aeb</guid>
-      <pubDate>Fri, 04 Dec 2026 04:59:59 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -922,7 +955,7 @@
       <title>Mar 05, 2027 — 📍 Hershey Theatre · Zach Williams</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/zach-williams/</link>
       <guid isPermaLink="false">lancaster:discovery-02e69d324a1e38f94459f429dddf9d65</guid>
-      <pubDate>Fri, 04 Dec 2026 04:59:59 +0000</pubDate>
+      <pubDate>Wed, 02 Dec 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -944,7 +977,7 @@
       <title>Mar 02, 2027 — 📍 Appell Center · APPELL CENTER JAZZ ENSEMBLE – SPRING SESSION</title>
       <link>https://appellcenter.org/show/appell-center-jazz-ensemble/</link>
       <guid isPermaLink="false">lancaster:discovery-ae7500e3e3697fc769ba39ad593715d1</guid>
-      <pubDate>Mon, 30 Nov 2026 23:30:00 +0000</pubDate>
+      <pubDate>Sat, 28 Nov 2026 23:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -969,7 +1002,7 @@
       <title>Feb 26, 2027 — 📍 Hershey Theatre · Daughtry</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/daughtry/</link>
       <guid isPermaLink="false">lancaster:discovery-b2081a9c399083077f041318712af32b</guid>
-      <pubDate>Fri, 27 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Wed, 25 Nov 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -991,7 +1024,7 @@
       <title>Feb 24, 2027 — 📍 Hershey Theatre · Joe Bonamassa</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/joe-bonamassa/</link>
       <guid isPermaLink="false">lancaster:discovery-c4748bed027670809c92b6edb40dc2c2</guid>
-      <pubDate>Wed, 25 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1013,7 +1046,7 @@
       <title>Feb 23, 2027 to Feb 24, 2027 — 📍 Appell Center · THE BOOK OF MORMON – Glatfelter Insurance Broadway Series</title>
       <link>https://appellcenter.org/show/the-book-of-mormon-2027-1/</link>
       <guid isPermaLink="false">lancaster:discovery-2b60eecd47643ac27d52663e18cb3caa</guid>
-      <pubDate>Wed, 25 Nov 2026 00:30:00 +0000</pubDate>
+      <pubDate>Mon, 23 Nov 2026 00:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1042,7 +1075,7 @@
       <title>Feb 21, 2027 — 📍 Hershey Theatre · Twilight In Concert</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/twilight-in-concert/</link>
       <guid isPermaLink="false">lancaster:discovery-585b7b195a1a8d98bb1e863d1dd84e39</guid>
-      <pubDate>Sun, 22 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Fri, 20 Nov 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1064,7 +1097,7 @@
       <title>Jan 16, 2027 to Feb 20, 2027 — 📍 Appell Center · ANTONIO’S IMAGINATION HOUR</title>
       <link>https://appellcenter.org/show/antonios-imagination-hour-6/</link>
       <guid isPermaLink="false">lancaster:discovery-78d9229b3ac83ede27b8473bdb126f8c</guid>
-      <pubDate>Fri, 20 Nov 2026 15:45:00 +0000</pubDate>
+      <pubDate>Wed, 18 Nov 2026 15:45:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1093,7 +1126,7 @@
       <title>Feb 16, 2027 to Feb 18, 2027 — 📍 Hershey Theatre · Riverdance</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/riverdance/</link>
       <guid isPermaLink="false">lancaster:discovery-17d19be8e4f6b4a1ced170ba0a788e76</guid>
-      <pubDate>Thu, 19 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 17 Nov 2026 04:59:59 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1116,7 +1149,7 @@
       <title>Feb 18, 2027 — 📍 Appell Center · Flagship Music Productions Presents: ALL YOU NEED IS JOHN: A Celebration of the Music, Vision &amp; Legacy of John Lennon</title>
       <link>https://appellcenter.org/show/all-you-need-is-john/</link>
       <guid isPermaLink="false">lancaster:discovery-39b306a9e7db5d1fdbbc1da883db4c02</guid>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1141,7 +1174,7 @@
       <title>Feb 17, 2027 — 📍 GIANT Center · Dancing with the Stars Live</title>
       <link>https://www.hersheyentertainment.com/giant-center/events/dancing-with-the-stars-live-2027-02-17/</link>
       <guid isPermaLink="false">lancaster:discovery-1d99111f6389c1ae69e1ff0f18222de7</guid>
-      <pubDate>Wed, 18 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Mon, 16 Nov 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1163,7 +1196,7 @@
       <title>Feb 17, 2027 — 📍 Appell Center · WXPN Welcomes PUNCH BROTHERS &amp; JEFF TWEEDY: PB&amp;J 2027 Tour – LOW TICKET ALERT!</title>
       <link>https://appellcenter.org/show/punch-brothers-jeff-tweedy/</link>
       <guid isPermaLink="false">lancaster:discovery-1d98e0d238da7c7898c342a87ee0d892</guid>
-      <pubDate>Wed, 18 Nov 2026 00:30:00 +0000</pubDate>
+      <pubDate>Mon, 16 Nov 2026 00:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1188,7 +1221,7 @@
       <title>Feb 13, 2027 — 📍 Hershey Theatre · Richard Thomas in MARK TWAIN TONIGHT!</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/richard-thomas-in-mark-twain-tonight/</link>
       <guid isPermaLink="false">lancaster:discovery-5b7e08646ca273aa183d5a4d852a90f8</guid>
-      <pubDate>Sat, 14 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Thu, 12 Nov 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1210,7 +1243,7 @@
       <title>Feb 13, 2027 — 📍 Appell Center · YORK COUNTY STUDENT MUSIC FESTIVAL 2027</title>
       <link>https://appellcenter.org/show/york-county-student-music-festival/</link>
       <guid isPermaLink="false">lancaster:discovery-06c3e819947300885b776d449344861f</guid>
-      <pubDate>Fri, 13 Nov 2026 23:00:00 +0000</pubDate>
+      <pubDate>Wed, 11 Nov 2026 23:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1235,7 +1268,7 @@
       <title>Feb 11, 2027 — 📍 Hershey Theatre · Gregory Alan Isakov</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/gregory-alan-isakov/</link>
       <guid isPermaLink="false">lancaster:discovery-56a48433ab4c9fb3720c0001209e585b</guid>
-      <pubDate>Thu, 12 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 10 Nov 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1257,7 +1290,7 @@
       <title>Feb 11, 2027 — 📍 Appell Center · THE OUTLET: MUSIC &amp; POETRY OPEN MIC</title>
       <link>https://appellcenter.org/show/the-outlet-feb-11/</link>
       <guid isPermaLink="false">lancaster:discovery-79a68f06fefe403148b79f4916cd7f80</guid>
-      <pubDate>Wed, 11 Nov 2026 23:45:00 +0000</pubDate>
+      <pubDate>Mon, 09 Nov 2026 23:45:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1282,7 +1315,7 @@
       <title>Feb 03, 2027 to Feb 07, 2027 — 📍 Hershey Theatre · The Notebook</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/the-notebook/</link>
       <guid isPermaLink="false">lancaster:discovery-33ece364f974be5594d94715a4baeb34</guid>
-      <pubDate>Sun, 08 Nov 2026 04:59:59 +0000</pubDate>
+      <pubDate>Fri, 06 Nov 2026 04:59:59 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1305,7 +1338,7 @@
       <title>Feb 06, 2027 — 📍 Appell Center · CAPLIVE: THE TULL PROJECT</title>
       <link>https://appellcenter.org/show/caplive-the-tull-project/</link>
       <guid isPermaLink="false">lancaster:discovery-24099ff0c512a64e2fe4a03d6049c504</guid>
-      <pubDate>Sat, 07 Nov 2026 00:30:00 +0000</pubDate>
+      <pubDate>Thu, 05 Nov 2026 00:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1330,7 +1363,7 @@
       <title>Feb 02, 2027 to Feb 03, 2027 — 📍 Appell Center · CREATIVE CAREERS!</title>
       <link>https://appellcenter.org/show/creative-careers-2/</link>
       <guid isPermaLink="false">lancaster:discovery-d423a43937f2c50270f529d17367967e</guid>
-      <pubDate>Tue, 03 Nov 2026 14:00:00 +0000</pubDate>
+      <pubDate>Sun, 01 Nov 2026 14:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1359,7 +1392,7 @@
       <title>Jan 30, 2027 — 📍 West Shore Theatre · Class Act featuring Rita with Magnificent Men Tribute</title>
       <link>https://www.westshoretheatre.org/tickets/#class</link>
       <guid isPermaLink="false">lancaster:discovery-d79e2cfefdac4343265504a69244060f</guid>
-      <pubDate>Sat, 31 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Thu, 29 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1381,7 +1414,7 @@
       <title>Jan 30, 2027 — 📍 Hershey Theatre · Get the Led Out</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/get-the-led-out/</link>
       <guid isPermaLink="false">lancaster:discovery-144beb598fe61a1f04842a26d051cc62</guid>
-      <pubDate>Sat, 31 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Thu, 29 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1403,7 +1436,7 @@
       <title>Jan 30, 2027 — 📍 Appell Center · Pace Live Venues Presents: A TASTE OF IRELAND – The Irish Music &amp; Dance Sensation</title>
       <link>https://appellcenter.org/show/a-taste-of-ireland/</link>
       <guid isPermaLink="false">lancaster:discovery-3511dc5d9943b98fcc1fc92f712003db</guid>
-      <pubDate>Sat, 31 Oct 2026 00:30:00 +0000</pubDate>
+      <pubDate>Thu, 29 Oct 2026 00:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1428,7 +1461,7 @@
       <title>Jan 29, 2027 — 📍 West Shore Theatre · An Olde Towne Evening with Shea Quinn &amp; Friends</title>
       <link>https://www.westshoretheatre.org/tickets/#shea</link>
       <guid isPermaLink="false">lancaster:discovery-ae51acf3b6d07188a60800ed67d4e5aa</guid>
-      <pubDate>Fri, 30 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Wed, 28 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1450,7 +1483,7 @@
       <title>Jan 29, 2027 — 📍 Appell Center · BOTH SIDES NOW: A Joni Mitchell &amp; Leonard Cohen Story Concert</title>
       <link>https://appellcenter.org/show/both-sides-now/</link>
       <guid isPermaLink="false">lancaster:discovery-81552d782234efad3ee856594b3dbd45</guid>
-      <pubDate>Fri, 30 Oct 2026 00:30:00 +0000</pubDate>
+      <pubDate>Wed, 28 Oct 2026 00:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1475,7 +1508,7 @@
       <title>Jan 22, 2027 to Jan 28, 2027 — 📍 West Shore Theatre · I Play Rocky</title>
       <link>https://www.westshoretheatre.org/tickets/#rocky</link>
       <guid isPermaLink="false">lancaster:discovery-fdfc28805801efbe077fbc840177ed01</guid>
-      <pubDate>Thu, 29 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 27 Oct 2026 04:59:59 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1498,7 +1531,7 @@
       <title>Jan 27, 2027 — 📍 Hershey Theatre · Grace Potter</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/grace-potter/</link>
       <guid isPermaLink="false">lancaster:discovery-93d87d046f3ff833d1770502e1d66e67</guid>
-      <pubDate>Wed, 28 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Mon, 26 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1520,7 +1553,7 @@
       <title>Jan 25, 2027 — 📍 Appell Center · ADULT IMPROV with Chris Myers</title>
       <link>https://appellcenter.org/show/adult-improv-class-with-chris-myers/</link>
       <guid isPermaLink="false">lancaster:discovery-b654dbdbad88a4fb1634dbf073bd9e4f</guid>
-      <pubDate>Mon, 26 Oct 2026 01:00:00 +0000</pubDate>
+      <pubDate>Sat, 24 Oct 2026 01:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1545,7 +1578,7 @@
       <title>Jan 25, 2027 — 📍 Appell Center · MONDAY NIGHT ACTING CLASS with Ángel Nuñez</title>
       <link>https://appellcenter.org/show/monday-night-scene-study/</link>
       <guid isPermaLink="false">lancaster:discovery-f900ff785de9c0811357dcac5df7da0c</guid>
-      <pubDate>Sun, 25 Oct 2026 23:00:00 +0000</pubDate>
+      <pubDate>Fri, 23 Oct 2026 23:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1570,7 +1603,7 @@
       <title>Jan 25, 2027 — 📍 Appell Center · MONDAY NIGHT IMPROV CLASS with Chris Myers</title>
       <link>https://appellcenter.org/show/monday-night-improv-class-with-chris-myers-2/</link>
       <guid isPermaLink="false">lancaster:discovery-7336a11ddc1452e7dbd9b810f886acf7</guid>
-      <pubDate>Sun, 25 Oct 2026 23:00:00 +0000</pubDate>
+      <pubDate>Fri, 23 Oct 2026 23:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1595,7 +1628,7 @@
       <title>Jan 24, 2027 — 📍 Appell Center · EXTREMITY REUNION: Celebrating 40 Years</title>
       <link>https://appellcenter.org/show/extremity-reunion/</link>
       <guid isPermaLink="false">lancaster:discovery-634eeb33f9f34190b88763af8b521885</guid>
-      <pubDate>Sat, 24 Oct 2026 21:00:00 +0000</pubDate>
+      <pubDate>Thu, 22 Oct 2026 21:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1620,7 +1653,7 @@
       <title>Jan 23, 2027 — 📍 Hershey Theatre · Beyond the Footlights: A Wine &amp; Cheese Cabaret</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/beyond-the-footlights-a-wine-and-cheese-cabaret/</link>
       <guid isPermaLink="false">lancaster:discovery-4470b700a62859e4ee2cd52a1f50492c</guid>
-      <pubDate>Sat, 24 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Thu, 22 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1642,7 +1675,7 @@
       <title>Jan 22, 2027 — 📍 Hershey Theatre · Gary Owen</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/gary-owen/</link>
       <guid isPermaLink="false">lancaster:discovery-d3f13d9683c7a993b5ce43efc5bfc436</guid>
-      <pubDate>Fri, 23 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Wed, 21 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1664,7 +1697,7 @@
       <title>Jan 15, 2027 to Jan 21, 2027 — 📍 West Shore Theatre · The Odyssey</title>
       <link>https://www.westshoretheatre.org/tickets/#odyssey</link>
       <guid isPermaLink="false">lancaster:discovery-f99b927b958fd780abb1350ad5c01673</guid>
-      <pubDate>Thu, 22 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 20 Oct 2026 04:59:59 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1687,7 +1720,7 @@
       <title>Jan 21, 2027 — 📍 Hershey Theatre · Romeo + Juliet in Concert</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/romeo-juliet-in-concert/</link>
       <guid isPermaLink="false">lancaster:discovery-00fea7529cb0dcab220bc28a7c9c8039</guid>
-      <pubDate>Thu, 22 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 20 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1709,7 +1742,7 @@
       <title>Jan 18, 2027 — 📍 Hershey Theatre · Swan Lake by The United European Ballet Company</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/swan-lake-by-the-united-european-ballet-company/</link>
       <guid isPermaLink="false">lancaster:discovery-0f32c603654d134999acac5161516857</guid>
-      <pubDate>Mon, 19 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Sat, 17 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1731,7 +1764,7 @@
       <title>Jan 15, 2027 to Jan 17, 2027 — 📍 Appell Center · OTHELLO Presented by OrangeMite Shakespeare Company</title>
       <link>https://appellcenter.org/show/othello-orangemite-27/</link>
       <guid isPermaLink="false">lancaster:discovery-47c5c4cc7e6aaea0e308d058e1dea99c</guid>
-      <pubDate>Sat, 17 Oct 2026 20:00:00 +0000</pubDate>
+      <pubDate>Thu, 15 Oct 2026 20:00:00 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1765,7 +1798,7 @@
       <title>Jan 14, 2027 — 📍 Hershey Theatre · Rob Thomas</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/rob-thomas/</link>
       <guid isPermaLink="false">lancaster:discovery-958ef03fc9aa0c03087e37e155a368af</guid>
-      <pubDate>Thu, 15 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 13 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1787,7 +1820,7 @@
       <title>Jan 12, 2027 — 📍 West Shore Theatre · Harrisburg Jazz Collective</title>
       <link>https://www.westshoretheatre.org/tickets/#jazz</link>
       <guid isPermaLink="false">lancaster:discovery-733d962fd27401cb74e016d80f5446c4</guid>
-      <pubDate>Tue, 13 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Sun, 11 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1809,7 +1842,7 @@
       <title>Jan 08, 2027 to Jan 10, 2027 — 📍 West Shore Theatre · Baz Luhrmann’s EPiC: Elvis Presley in Concert (Film)</title>
       <link>https://www.westshoretheatre.org/tickets/#baz</link>
       <guid isPermaLink="false">lancaster:discovery-82eecfb9a58c8a116413798d3db65ae0</guid>
-      <pubDate>Sun, 11 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Fri, 09 Oct 2026 04:59:59 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1832,7 +1865,7 @@
       <title>Jan 09, 2027 — 📍 Hershey Theatre · Colin Mochrie &amp; Brad Sherwood</title>
       <link>https://www.hersheyentertainment.com/hershey-theatre/events/colin-mochrie-and-brad-sherwood/</link>
       <guid isPermaLink="false">lancaster:discovery-fc378a5d3398cfd6b7cb950c4994d5d2</guid>
-      <pubDate>Sat, 10 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Thu, 08 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1854,7 +1887,7 @@
       <title>Jan 09, 2027 — 📍 Appell Center · Unstoppable You Ministries Presents LOOK AGAIN</title>
       <link>https://appellcenter.org/show/uym-look-again/</link>
       <guid isPermaLink="false">lancaster:discovery-3841435a2cd772d20e95be6487b75860</guid>
-      <pubDate>Fri, 09 Oct 2026 20:00:00 +0000</pubDate>
+      <pubDate>Wed, 07 Oct 2026 20:00:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1879,7 +1912,7 @@
       <title>Jan 08, 2027 — 📍 Appell Center · JAZZ IN THE CITY: BUENA VISTA SOCIAL CLUB – Concert &amp; Film Screening</title>
       <link>https://appellcenter.org/show/jazz-in-the-city-buena-vista/</link>
       <guid isPermaLink="false">lancaster:discovery-aec196cb51b7b525f354a5e16daf86c1</guid>
-      <pubDate>Thu, 08 Oct 2026 22:30:00 +0000</pubDate>
+      <pubDate>Tue, 06 Oct 2026 22:30:00 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1904,7 +1937,7 @@
       <title>Dec 25, 2026 to Jan 07, 2027 — 📍 West Shore Theatre · Jumanji: Open World</title>
       <link>https://www.westshoretheatre.org/tickets/#jumanji</link>
       <guid isPermaLink="false">lancaster:discovery-c6cc366fca55c9f5e9ce53058a91de3d</guid>
-      <pubDate>Thu, 08 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Tue, 06 Oct 2026 04:59:59 +0000</pubDate>
       <category>Engagements</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1927,7 +1960,7 @@
       <title>Jan 05, 2027 — 📍 West Shore Theatre · Warren Miller’s 77th Film, Days Off</title>
       <link>https://www.westshoretheatre.org/tickets/#days</link>
       <guid isPermaLink="false">lancaster:discovery-03a002c10272978b51734bd9d44923fd</guid>
-      <pubDate>Tue, 06 Oct 2026 04:59:59 +0000</pubDate>
+      <pubDate>Sun, 04 Oct 2026 04:59:59 +0000</pubDate>
       <category>Events</category>
       <category>Presenting Venue</category>
       <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
@@ -1942,50 +1975,6 @@
   </p>
   <p>Matched interests: Selected direct source: West Shore Theatre</p>
   <p>First detected: Dec 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 31, 2026 — 📍 West Shore Theatre · Countdown to Noon with The Artificial Wizards</title>
-      <link>https://www.westshoretheatre.org/tickets/#wizards</link>
-      <guid isPermaLink="false">lancaster:discovery-f1049a0d2afd400ed8f1d6e68a51d84c</guid>
-      <pubDate>Thu, 01 Oct 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 31, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>Countdown to Noon with The Artificial Wizards Thursday, December 31 10:30 a.m. 10:30 a.m. Tickets</p>
-  <p>Dec 31, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#wizards">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
-</div>
-]]></description>
-    </item>
-    <item>
-      <title>Dec 31, 2026 — 📍 West Shore Theatre · New Year’s Eve with The Martini Bros. and Opener Eli Gibb</title>
-      <link>https://www.westshoretheatre.org/tickets/#martini</link>
-      <guid isPermaLink="false">lancaster:discovery-e0e626f9ee0d24d9fbd3484e335bd4b5</guid>
-      <pubDate>Thu, 01 Oct 2026 04:59:59 +0000</pubDate>
-      <category>Events</category>
-      <category>Presenting Venue</category>
-      <description><![CDATA[<?xml version="1.0" encoding="UTF-8"?>
-<div>
-  <p>Events: Dec 31, 2026</p>
-  <p>Location: West Shore Theatre</p>
-  <p>Price: Not supplied by this source; check event details</p>
-  <p>New Year’s Eve with The Martini Bros. and Opener Eli Gibb Thursday, December 31 7:30 p.m. 7:30 p.m. Tickets</p>
-  <p>Dec 31, 2026 — date listed; check opening/performance times</p>
-  <p>
-    <a href="https://www.westshoretheatre.org/tickets/#martini">Details: West Shore Theatre</a>
-  </p>
-  <p>Matched interests: Selected direct source: West Shore Theatre</p>
-  <p>First detected: Nov 29, 2026 · Adding a calendar item does not book a ticket. Imported calendar items do not automatically update.</p>
 </div>
 ]]></description>
     </item>
