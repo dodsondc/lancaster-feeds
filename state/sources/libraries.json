@@ -1,5 +1,5 @@
 {
-  "checked_at": 1798829512.85768,
+  "checked_at": 1798911279.54413,
   "events": [
     {
       "source": "Lancaster Libraries",
@@ -19,30 +19,6 @@
         "Everyone"
       ],
       "program_types": [],
-      "branch": "Manheim Township"
-    },
-    {
-      "source": "Lancaster Libraries",
-      "source_id": "214125",
-      "series": "https://calendar.lancasterlibraries.org/series/pinochle-club-manheim-township",
-      "title": "Pinochle Club!",
-      "description": "Ready to bid, meld, and take tricks? Join the library’s new Pinochle Club! This is a casual drop-in meetup for players looking for some friendly competition. Registration is encouraged!",
-      "categories": "Community, Gaming",
-      "url": "https://calendar.lancasterlibraries.org/event/pinochle-club-214125",
-      "location": "Manheim Township Library, MTP Morgan Center C, 595 Granite Run Drive,  Lancaster, PA, 17601",
-      "price": "Free",
-      "start": 1798815600,
-      "end": 1798830000,
-      "all_day": false,
-      "status": "CANCELLED",
-      "age_groups": [
-        "Adults",
-        "Seniors"
-      ],
-      "program_types": [
-        "Community",
-        "Gaming"
-      ],
       "branch": "Manheim Township"
     },
     {
@@ -4977,6 +4953,29 @@
         "Book Club"
       ],
       "branch": "Lancaster"
+    },
+    {
+      "source": "Lancaster Libraries",
+      "source_id": "213971",
+      "series": "https://calendar.lancasterlibraries.org/series/common-thread-crafting-club-manheim-township",
+      "title": "Common Thread Crafting Club",
+      "description": "Unravel your creativity and connect at Common Thread Crafting Club! Whether you’re a master of the needles or just starting your first row, join our bimonthly gathering for all things crafty. From knitting and crochet to felting and cross-stitch, bring your current project and enjoy an afternoon of shared patterns, helpful tips, and great conversation. No matter your craft, we’re all tied together by a love for making. Drop in anytime, registration is not required!",
+      "categories": "Arts & Crafts",
+      "url": "https://calendar.lancasterlibraries.org/event/common-thread-crafting-club-213971",
+      "location": "Manheim Township Library, MTP Morgan Center A, 595 Granite Run Drive,  Lancaster, PA, 17601",
+      "price": "Not supplied by this calendar; check event details",
+      "start": 1806674400,
+      "end": 1806681600,
+      "all_day": false,
+      "status": "CONFIRMED",
+      "age_groups": [
+        "Adults",
+        "Seniors"
+      ],
+      "program_types": [
+        "Arts & Crafts"
+      ],
+      "branch": "Manheim Township"
     }
   ],
   "scheduled": false

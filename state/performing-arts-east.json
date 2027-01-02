@@ -5496,6 +5496,67 @@
       "updated_at": 1798570389.58151,
       "sequence": 0,
       "signature": "{\"title\":\"Beginnings\",\"description\":\"A Celebration of the Music of Chicago March 4 @ 8:00 PM\",\"occurrences\":[{\"source\":\"Uptown! Knauer Performing Arts Center\",\"source_id\":\"https://uptownwestchester.org/pf/beginnings/ beginnings\",\"series\":\"https://uptownwestchester.org/pf/beginnings/ beginnings\",\"title\":\"Beginnings\",\"url\":\"https://uptownwestchester.org/pf/beginnings/\",\"description\":\"A Celebration of the Music of Chicago March 4 @ 8:00 PM\",\"categories\":\"\",\"start\":1804136400,\"end\":1804222799,\"location\":\"Uptown! Knauer Performing Arts Center\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"interest\":\"Selected direct source: Uptown! Knauer Performing Arts Center\",\"venue_key\":\"uptown knauer performing arts center\"}],\"sources\":[{\"name\":\"Uptown! Knauer Performing Arts Center\",\"url\":\"https://uptownwestchester.org/pf/beginnings/\"}],\"price\":\"Not supplied by this source; check event details\"}"
+    },
+    "discovery-f687541ae74ec65aeae7b6f0122a1b75": {
+      "source": "Miller Center for the Arts",
+      "source_id": "https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo",
+      "series": "https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo",
+      "title": "Berks Jazz Fest Logo",
+      "url": "https://millercenter.racc.edu/berks-jazz-fest",
+      "description": "Friday, April 2, 2027 - Sunday, April 11, 2027",
+      "categories": "",
+      "start": 1806638400,
+      "end": 1807502399,
+      "location": "Miller Center for the Arts",
+      "price": "Not supplied by this source; check event details",
+      "all_day": true,
+      "end_known": true,
+      "status": "CONFIRMED",
+      "direct": true,
+      "arts_role": "venue",
+      "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/BJF27_1080x680.jpg?h=de7e5f9d&itok=xQbFOclB",
+      "interest": "Selected direct source: Miller Center for the Arts",
+      "venue_key": "miller center for the arts",
+      "arts_organization": "Miller Center for the Arts",
+      "covered_company": false,
+      "id": "discovery-f687541ae74ec65aeae7b6f0122a1b75",
+      "member_keys": [
+        "Miller Center for the Arts|https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo"
+      ],
+      "kind": "Engagements",
+      "occurrences": [
+        {
+          "source": "Miller Center for the Arts",
+          "source_id": "https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo",
+          "series": "https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo",
+          "title": "Berks Jazz Fest Logo",
+          "url": "https://millercenter.racc.edu/berks-jazz-fest",
+          "description": "Friday, April 2, 2027 - Sunday, April 11, 2027",
+          "categories": "",
+          "start": 1806638400,
+          "end": 1807502399,
+          "location": "Miller Center for the Arts",
+          "price": "Not supplied by this source; check event details",
+          "all_day": true,
+          "end_known": true,
+          "status": "CONFIRMED",
+          "direct": true,
+          "arts_role": "venue",
+          "poster": "https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/BJF27_1080x680.jpg?h=de7e5f9d&itok=xQbFOclB",
+          "interest": "Selected direct source: Miller Center for the Arts",
+          "venue_key": "miller center for the arts"
+        }
+      ],
+      "sources": [
+        {
+          "name": "Miller Center for the Arts",
+          "url": "https://millercenter.racc.edu/berks-jazz-fest"
+        }
+      ],
+      "first_seen": 1798911501.63588,
+      "updated_at": 1798911501.63588,
+      "sequence": 0,
+      "signature": "{\"title\":\"Berks Jazz Fest Logo\",\"description\":\"Friday, April 2, 2027 - Sunday, April 11, 2027\",\"occurrences\":[{\"source\":\"Miller Center for the Arts\",\"source_id\":\"https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo\",\"series\":\"https://millercenter.racc.edu/berks-jazz-fest berks jazz fest logo\",\"title\":\"Berks Jazz Fest Logo\",\"url\":\"https://millercenter.racc.edu/berks-jazz-fest\",\"description\":\"Friday, April 2, 2027 - Sunday, April 11, 2027\",\"categories\":\"\",\"start\":1806638400,\"end\":1807502399,\"location\":\"Miller Center for the Arts\",\"price\":\"Not supplied by this source; check event details\",\"all_day\":true,\"end_known\":true,\"status\":\"CONFIRMED\",\"direct\":true,\"arts_role\":\"venue\",\"poster\":\"https://millercenter.racc.edu/sites/default/files/styles/flexslider_full/public/2026-12/BJF27_1080x680.jpg?h=de7e5f9d&itok=xQbFOclB\",\"interest\":\"Selected direct source: Miller Center for the Arts\",\"venue_key\":\"miller center for the arts\"}],\"sources\":[{\"name\":\"Miller Center for the Arts\",\"url\":\"https://millercenter.racc.edu/berks-jazz-fest\"}],\"price\":\"Not supplied by this source; check event details\"}"
     }
   }
 }

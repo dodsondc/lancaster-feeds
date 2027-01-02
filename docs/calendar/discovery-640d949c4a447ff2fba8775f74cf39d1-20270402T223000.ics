@@ -1,0 +1,33 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Lancaster Community Feeds//Conservancy Events//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:discovery-640d949c4a447ff2fba8775f74cf39d1-20270402T223000@lancaster-fe
+ eds.dodsondc.github.io
+DTSTAMP:20270102T173439Z
+LAST-MODIFIED:20270102T173439Z
+SEQUENCE:0
+DTSTART:20270402T223000Z
+SUMMARY:The UnSinkables – FREE
+DESCRIPTION:Make the Ware Center part of your Lancaster First Friday route!
+  6:30 pm • Steinman Hall The UnSinkables return to the Ware Center for a
+ n unforgettable performance! The inclusive ensemble\, composed of teens an
+ d young adults who have received services at Schreiber Center for Pediatri
+ c Development\, is focused on transforming lives through music. Join us fo
+ r a joyful evening of popular music that celebrates creativity\, confidenc
+ e\, and belonging. Admission: Free and open to the public!\n\nPrice: Not s
+ upplied by this source\; check event details\n\nSchedule listed: Apr 02\, 
+ 2027 · 06:30 PM EDT — end time not published\n\nSchedule supplied by Wa
+ re / Millersville\n\nTimes converted from America/New_York to UTC for cale
+ ndar compatibility.\n\nNo ending time is published\; your calendar may app
+ ly its own default duration.\n\nRegistration: https://artsmu.com/event/the
+ -unsinkables/the-ware-center/\n\nAdding this calendar item does not regist
+ er you. Check the original listing for changes\; imported events do not au
+ tomatically stay in sync.
+LOCATION:The Ware Center
+URL:https://artsmu.com/event/the-unsinkables/the-ware-center/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
